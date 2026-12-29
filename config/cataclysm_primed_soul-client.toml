@@ -1,0 +1,7 @@
+
+[shaders]
+	enableAllShaders = true
+	enableIgnisPrimeShader = true
+	enableMaledictusPrimeShader = true
+	enableLavateinShader = true
+

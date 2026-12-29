@@ -1,0 +1,283 @@
+{
+  "inicio": {
+    "definition": "inicio",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "reservatorio": {
+    "definition": "reservatorio",
+    "x": -84,
+    "y": -40
+  },
+  "fluxo": {
+    "definition": "fluxo",
+    "x": -126,
+    "y": -64
+  },
+  "dominio": {
+    "definition": "dominio",
+    "x": -168,
+    "y": -88
+  },
+  "arquimago": {
+    "definition": "arquimago",
+    "x": -210,
+    "y": -112
+  },
+  "golpe": {
+    "definition": "golpe",
+    "x": 84,
+    "y": -40
+  },
+  "cadencia": {
+    "definition": "cadencia",
+    "x": 126,
+    "y": -64
+  },
+  "lamina": {
+    "definition": "lamina",
+    "x": 168,
+    "y": -88
+  },
+  "duelista": {
+    "definition": "duelista",
+    "x": 210,
+    "y": -112
+  },
+  "arqueiro": {
+    "definition": "arqueiro",
+    "x": 84,
+    "y": 40
+  },
+  "corda": {
+    "definition": "corda",
+    "x": 126,
+    "y": 64
+  },
+  "batedor": {
+    "definition": "batedor",
+    "x": 168,
+    "y": 88
+  },
+  "atirador": {
+    "definition": "atirador",
+    "x": 210,
+    "y": 112
+  },
+  "vigor": {
+    "definition": "vigor",
+    "x": -84,
+    "y": 40
+  },
+  "armadura": {
+    "definition": "armadura",
+    "x": -126,
+    "y": 64
+  },
+  "veterano": {
+    "definition": "veterano",
+    "x": -168,
+    "y": 88
+  },
+  "guardiao": {
+    "definition": "guardiao",
+    "x": -210,
+    "y": 112
+  },
+  "precisao": {
+    "definition": "precisao",
+    "x": 0,
+    "y": -43
+  },
+  "ponto_fraco": {
+    "definition": "ponto_fraco",
+    "x": 0,
+    "y": -92
+  },
+  "pericia": {
+    "definition": "pericia",
+    "x": 0,
+    "y": -141
+  },
+  "circulo_passo": {
+    "definition": "circulo_passo",
+    "x": -85,
+    "y": -108
+  },
+  "circulo_gesto": {
+    "definition": "circulo_gesto",
+    "x": -125,
+    "y": -157
+  },
+  "circulo_recarga": {
+    "definition": "circulo_recarga",
+    "x": -174,
+    "y": -197
+  },
+  "circulo_vinculo": {
+    "definition": "circulo_vinculo",
+    "x": -215,
+    "y": -43
+  },
+  "circulo_legiao": {
+    "definition": "circulo_legiao",
+    "x": -271,
+    "y": -48
+  },
+  "circulo_folego": {
+    "definition": "circulo_folego",
+    "x": -266,
+    "y": -121
+  },
+  "circulo_mestre": {
+    "definition": "circulo_mestre",
+    "x": -286,
+    "y": -193
+  },
+  "lamina_passada": {
+    "definition": "lamina_passada",
+    "x": 85,
+    "y": -108
+  },
+  "lamina_compasso": {
+    "definition": "lamina_compasso",
+    "x": 125,
+    "y": -157
+  },
+  "lamina_resposta": {
+    "definition": "lamina_resposta",
+    "x": 174,
+    "y": -197
+  },
+  "lamina_fenda": {
+    "definition": "lamina_fenda",
+    "x": 215,
+    "y": -43
+  },
+  "lamina_cerco": {
+    "definition": "lamina_cerco",
+    "x": 271,
+    "y": -48
+  },
+  "lamina_sustento": {
+    "definition": "lamina_sustento",
+    "x": 266,
+    "y": -121
+  },
+  "lamina_mestre": {
+    "definition": "lamina_mestre",
+    "x": 286,
+    "y": -193
+  },
+  "farol_passada": {
+    "definition": "farol_passada",
+    "x": 85,
+    "y": 108
+  },
+  "farol_rapidez": {
+    "definition": "farol_rapidez",
+    "x": 125,
+    "y": 157
+  },
+  "farol_curta": {
+    "definition": "farol_curta",
+    "x": 174,
+    "y": 197
+  },
+  "farol_trajetoria": {
+    "definition": "farol_trajetoria",
+    "x": 215,
+    "y": 43
+  },
+  "farol_alcance": {
+    "definition": "farol_alcance",
+    "x": 271,
+    "y": 48
+  },
+  "farol_mira": {
+    "definition": "farol_mira",
+    "x": 266,
+    "y": 121
+  },
+  "farol_mestre": {
+    "definition": "farol_mestre",
+    "x": 286,
+    "y": 193
+  },
+  "muralha_firme": {
+    "definition": "muralha_firme",
+    "x": -85,
+    "y": 108
+  },
+  "muralha_placas": {
+    "definition": "muralha_placas",
+    "x": -125,
+    "y": 157
+  },
+  "muralha_ritual": {
+    "definition": "muralha_ritual",
+    "x": -174,
+    "y": 197
+  },
+  "muralha_renovo": {
+    "definition": "muralha_renovo",
+    "x": -215,
+    "y": 43
+  },
+  "muralha_recupero": {
+    "definition": "muralha_recupero",
+    "x": -271,
+    "y": 48
+  },
+  "muralha_baluarte": {
+    "definition": "muralha_baluarte",
+    "x": -266,
+    "y": 121
+  },
+  "muralha_mestre": {
+    "definition": "muralha_mestre",
+    "x": -286,
+    "y": 193
+  },
+  "critico_tempo": {
+    "definition": "critico_tempo",
+    "x": -39,
+    "y": -205
+  },
+  "critico_leitura": {
+    "definition": "critico_leitura",
+    "x": 40,
+    "y": -205
+  },
+  "critico_apice": {
+    "definition": "critico_apice",
+    "x": 0,
+    "y": -257
+  },
+  "viagem_ritmo": {
+    "definition": "viagem_ritmo",
+    "x": 0,
+    "y": 59
+  },
+  "viagem_mina": {
+    "definition": "viagem_mina",
+    "x": -46,
+    "y": 112
+  },
+  "viagem_saque": {
+    "definition": "viagem_saque",
+    "x": 46,
+    "y": 112
+  },
+  "viagem_refugio": {
+    "definition": "viagem_refugio",
+    "x": -24,
+    "y": 170
+  },
+  "viagem_guiar": {
+    "definition": "viagem_guiar",
+    "x": 29,
+    "y": 183
+  }
+}

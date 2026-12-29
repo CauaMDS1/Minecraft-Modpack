@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "vitoria": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "poisondragons:poison_dragon"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "novo_vigilia:xp/chefes/poisondragons/poison_dragon"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "vitoria": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "dreadlands:dread_queen"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "novo_vigilia:xp/chefes/dreadlands/dread_queen"
+  }
+}

@@ -1,0 +1,240 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aprendizes"
+	group: ""
+	icon: "irons_spellbooks:copper_spell_book"
+	id: "64B7081D453F558E"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Fabrique o Flimsy Journal pelo JEI. Equipe o livro, encontre um pergaminho e leve os dois à Mesa de Inscrição para gravar a magia. Confira em Controles a tecla de selecionar e lançar feitiços."
+				""
+				"Pré-requisitos: Caminhos da Aventura"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:copper_spell_book"
+			id: "2896E0787EC40CAD"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "44FCB585EBEA7683"
+					item: "irons_spellbooks:inscription_table"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23E4877FF4A365BA"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "3A092B9FE4A1F341"
+				item: "irons_spellbooks:copper_spell_book"
+				type: "item"
+			}]
+			title: "Seu primeiro grimório"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2896E0787EC40CAD"]
+			description: [
+				"Procure um pergaminho nos baús de estruturas ou com um comerciante de magia. Leia a escola, o custo de mana e o nível. Use a Mesa de Inscrição para preservar o feitiço no livro."
+				""
+				"Pré-requisitos: Seu primeiro grimório"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:scroll"
+			id: "500FEEB2C79F076B"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 12
+					id: "4E2C17A1073B5458"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5E6D64BB7111D606"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "5E363CE8767C426E"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "Da tinta ao feitiço"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Monte a Forja de Pergaminhos. Escolha uma magia e prepare tinta e os ingredientes indicados. O nível da tinta limita a força do pergaminho."
+				""
+				"Pré-requisitos: Da tinta ao feitiço"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:scroll_forge"
+			id: "7CB386D94052C008"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "7C7685997430D4C9"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "50341D0195B5451F"
+					item: "irons_spellbooks:blank_rune"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "708355B3F6F83137"
+				item: "irons_spellbooks:scroll_forge"
+				type: "item"
+			}]
+			title: "Escreva suas próprias magias"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Explore o Apprentice’s Codex. Use o JEI para descobrir as ferramentas, runas e itens de mago desse addon. Compare uma magia do Codex com a sua primeira magia antes de trocar no grimório."
+				""
+				"Pré-requisitos: Da tinta ao feitiço"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "apprenticecodex:apprentice_desk"
+			id: "1A2BB7D029652032"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "340220845498719B"
+					item: "apprenticecodex:crude_ink"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7A3EC6AA82C66CF2"
+					item: "irons_spellbooks:magic_cloth"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "4B4ACC2B2BF8EE55"
+				item: "apprenticecodex:apprentice_desk"
+				type: "item"
+			}]
+			title: "Mesa de um aprendiz"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Consulte o Tome of Familiar Alignment. Os familiares do Alshanex têm itens de vínculo próprios. Use o guia e o JEI para descobrir o item do familiar que encontrar antes de se aproximar."
+				""
+				"Pré-requisitos: Da tinta ao feitiço · Marque o caminho de volta"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "alshanex_familiars:familiar_spellbook"
+			id: "09CDAEE7D78AC1BF"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "128D45070F767CB6"
+					item: "alshanex_familiars:mage_trinket"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "1541CB03061BB4D9"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "09AD3DA999EFA4CC"
+				item: "alshanex_familiars:familiar_spellbook"
+				type: "item"
+			}]
+			title: "Um aliado de quatro patas"
+			x: 8.8d
+			y: 0.0d
+		}
+		{
+			description: [
+				"A Bigorna Arcana trabalha com pergaminhos e melhorias. Monte um grimório com ataque, fuga ou controle, e guarde mana para se recuperar quando a luta apertar."
+				""
+				"Pré-requisitos: Escreva suas próprias magias"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:arcane_anvil"
+			id: "5401609880D12431"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "7EFD3EBFD9D07793"
+					item: "irons_spellbooks:mana_upgrade_orb"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "46FD6C4AFB046FFD"
+					item: "irons_spellbooks:greater_healing_potion"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "520949CB3E24D0B7"
+					item: "irons_spellbooks:arcane_anvil"
+					type: "item"
+				}
+				{
+					id: "6A835D49F3FD2A14"
+					item: "irons_spellbooks:iron_spell_book"
+					type: "item"
+				}
+			]
+			title: "Especialize seu equipamento"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	title: "Oficina de magia"
+}

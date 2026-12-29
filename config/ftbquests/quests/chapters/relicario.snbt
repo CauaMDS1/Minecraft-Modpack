@@ -1,0 +1,681 @@
+{
+	"id": "3F422922A766882B",
+	"filename": "relicario",
+	"title": "Relicário das Três Frentes",
+	"icon": "cataclysm:gauntlet_of_guard",
+	"group": "6E930433623E5591",
+	"order_index": 8,
+	"always_invisible": false,
+	"subtitle": [
+		"Uma coleção de feitos, caçadas e troféus. Os artefatos ficam com o jogador após o registro."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "3074E7593C0FD2D1",
+			"title": "Relicário · O juramento dracônico",
+			"x": 0,
+			"y": -4.3,
+			"icon": "ice_and_fire_spellbooks:dragonmancers_oathbook",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"679C9E854366D567",
+				"0256768BF472F46E"
+			],
+			"description": [
+				"Prove que a forja e a magia dracônica cresceram juntas. O Oathbook conta como peça central desta coleção, e o cajado da recompensa abre outra escolha de elemento.",
+				"",
+				"Pré-requisitos: Bestiário · Três forjas · Biblioteca · Grimório de escamas"
+			],
+			"tasks": [
+				{
+					"id": "0778B46D6FC70D65",
+					"type": "item",
+					"item": "ice_and_fire_spellbooks:dragonmancers_oathbook"
+				},
+				{
+					"id": "3DE7F0429A571269",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_sword"
+				},
+				{
+					"id": "606766665E1B5C2E",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_lightning_ingot"
+				}
+			],
+			"rewards": [
+				{
+					"id": "195961130D706431",
+					"type": "item",
+					"item": "ice_and_fire_spellbooks:thunderous_dragon_priest_staff"
+				},
+				{
+					"id": "62D6B04E1AAA7CE4",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "39684281423A354B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 14
+				}
+			]
+		},
+		{
+			"id": "793524DCF0146632",
+			"title": "Relicário · O aço das cidadelas",
+			"x": 0,
+			"y": -2.15,
+			"icon": "cataclysm:gauntlet_of_guard",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"3D65911C2EEF8B9B",
+				"406AC58BAA5BADC0"
+			],
+			"description": [
+				"Reúna uma relíquia do End, uma do oceano e uma do Nether. Guarde as três para equipar conjuntos diferentes e preparar os confrontos Prime.",
+				"",
+				"Pré-requisitos: Mesa de guerra · O Guardião do End"
+			],
+			"tasks": [
+				{
+					"id": "0774C4D25AFF6F1F",
+					"type": "item",
+					"item": "cataclysm:gauntlet_of_guard"
+				},
+				{
+					"id": "3B20C35B8794C0C4",
+					"type": "item",
+					"item": "cataclysm:tidal_claws"
+				},
+				{
+					"id": "68F0A780E347049A",
+					"type": "item",
+					"item": "cataclysm:monstrous_horn"
+				}
+			],
+			"rewards": [
+				{
+					"id": "2D21D847A2A89FCC",
+					"type": "item",
+					"item": "spartancataclysm:cursium_greatsword"
+				},
+				{
+					"id": "5DE13247A6BA4B17",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 6
+				},
+				{
+					"id": "64A2B7851F3C8881",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 16
+				}
+			]
+		},
+		{
+			"id": "7456D5E679FA4D07",
+			"title": "Relicário · O atlas dos monstros",
+			"x": 0,
+			"y": 0,
+			"icon": "legendary_monsters:soul_great_sword",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"4401EC0B271C98B3",
+				"3B0990386D0B017F"
+			],
+			"description": [
+				"Registre três tesouros de lendas distintas. O broquel é o prêmio por unir mobilidade, combate corpo a corpo e resistência de fim de jogo.",
+				"",
+				"Pré-requisitos: Contrato · Estação sem retorno · Contrato · Fortaleza ancestral"
+			],
+			"tasks": [
+				{
+					"id": "277497093372D090",
+					"type": "item",
+					"item": "legendary_monsters:soul_great_sword"
+				},
+				{
+					"id": "490809285B890A84",
+					"type": "item",
+					"item": "legendary_monsters:atmospheric_boots"
+				},
+				{
+					"id": "50DE69B876609BC5",
+					"type": "item",
+					"item": "legendary_monsters:annihilator_helmet"
+				}
+			],
+			"rewards": [
+				{
+					"id": "3F7253168A1A4E79",
+					"type": "item",
+					"item": "legendary_monsters:buckler_of_annihilation"
+				},
+				{
+					"id": "33641D49511BF9D2",
+					"type": "item",
+					"item": "legendary_monsters:portal_shard",
+					"count": 3
+				},
+				{
+					"id": "6247FA59E265E755",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 18
+				}
+			]
+		},
+		{
+			"id": "391B3D6DEF7D1B78",
+			"title": "Relicário · Coroas e cinzas",
+			"x": 0,
+			"y": 2.15,
+			"icon": "cataclysm_primed_soul:lavatein",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"6DE26414883851A5",
+				"0E464374713693DD",
+				"56110A2F25B68E3A"
+			],
+			"description": [
+				"Reúna a chama de Ignis Prime, a magia de Maledictus e o saber do vazio. Se já cumpriu as lutas, reúna as recompensas anteriores ou refaça os encontros com o recurso do Cataclysm Summons para os chefes compatíveis.",
+				"",
+				"Pré-requisitos: Ignis Prime · Maledictus Prime · Biblioteca · O catálogo do vazio"
+			],
+			"tasks": [
+				{
+					"id": "6FC02D2C4AC45CFB",
+					"type": "item",
+					"item": "cataclysm_primed_soul:lavatein"
+				},
+				{
+					"id": "7CF31C6DC12B8B20",
+					"type": "item",
+					"item": "cataclysm_spellbooks:codex_of_malice_spell_book"
+				},
+				{
+					"id": "6F9E7E7FF7D7A898",
+					"type": "item",
+					"item": "traveloptics:void_manuscript"
+				}
+			],
+			"rewards": [
+				{
+					"id": "4D86B2647E3BFFE9",
+					"type": "item",
+					"item": "traveloptics:amulet_of_spectral_shift"
+				},
+				{
+					"id": "56B55A7ED57DE5FA",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 5
+				},
+				{
+					"id": "3D6F3BDF04DE6B6A",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 22
+				}
+			]
+		},
+		{
+			"id": "02D0C2D6B3FFAF45",
+			"title": "Vitrine · Armas do fundo",
+			"x": 2.65,
+			"y": -2.15,
+			"icon": "cataclysm:tidal_claws",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"793524DCF0146632",
+				"68F4C887D872DE1A"
+			],
+			"description": [
+				"Exiba três maneiras de lutar debaixo d’água. Descubra no JEI os componentes do Tidecaller e deixe cada peça pronta para uma expedição futura.",
+				"",
+				"Pré-requisitos: Relicário · O aço das cidadelas · Biblioteca · A roupa do abismo"
+			],
+			"tasks": [
+				{
+					"id": "35F6BA8973AAA030",
+					"type": "item",
+					"item": "cataclysm:tidal_claws"
+				},
+				{
+					"id": "5521B32243A949D6",
+					"type": "item",
+					"item": "traveloptics:abyssal_tidecaller"
+				},
+				{
+					"id": "22428F09A55D662B",
+					"type": "item",
+					"item": "cataclysm_spellbooks:coral_staff"
+				}
+			],
+			"rewards": [
+				{
+					"id": "7988F2DF9A32730D",
+					"type": "item",
+					"item": "traveloptics:abyssal_spellweave_ingot",
+					"count": 5
+				},
+				{
+					"id": "4BF9C85D36FAEB1C",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 5
+				},
+				{
+					"id": "584405EE9238D67A",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 18
+				}
+			]
+		},
+		{
+			"id": "36F216BF70483D66",
+			"title": "Vitrine · Tesouros da rainha",
+			"x": 0,
+			"y": 4.3,
+			"icon": "iceandfire:dread_queen_sword",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"4A28D5D1EACFC9B6",
+				"1E84543077D71E0E"
+			],
+			"description": [
+				"Guarde espada e cajado e traga evidências da passagem pelas Dread Lands. Se já venceu a Rainha, use as relíquias obtidas ou escolhidas no livro.",
+				"",
+				"Pré-requisitos: A rainha das Dread Lands · Expedição · A muralha da rainha"
+			],
+			"tasks": [
+				{
+					"id": "5C9EEB60FDD1CBD0",
+					"type": "item",
+					"item": "iceandfire:dread_queen_sword"
+				},
+				{
+					"id": "55BDDF651B87420E",
+					"type": "item",
+					"item": "iceandfire:dread_queen_staff"
+				},
+				{
+					"id": "05DA7208EDC38A4E",
+					"type": "item",
+					"item": "dreadlands:soul_fragment",
+					"count": 5
+				}
+			],
+			"rewards": [
+				{
+					"id": "0252C5FF170A3507",
+					"type": "item",
+					"item": "iceandfire:dread_shard",
+					"count": 16
+				},
+				{
+					"id": "5C40938F2B6E95C1",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 5
+				},
+				{
+					"id": "119BE0148046F439",
+					"type": "item",
+					"item": "minecraft:nether_star",
+					"count": 2
+				},
+				{
+					"id": "32DDB2B67081C0CA",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 21
+				}
+			]
+		},
+		{
+			"id": "4D66FCFCA99B732E",
+			"title": "Vitrine · Sacerdotes elementais",
+			"x": 2.65,
+			"y": 0,
+			"icon": "ice_and_fire_spellbooks:crimson_dragon_priest_staff",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"3074E7593C0FD2D1",
+				"5294236E2EE48CD6",
+				"55C7A0A51F9FADA4"
+			],
+			"description": [
+				"Complete a coleção dos três cajados de sacerdote. Compare as magias ligadas a cada elemento e reserve uma alternativa para cada resistência.",
+				"",
+				"Pré-requisitos: Relicário · O juramento dracônico · Biblioteca · Dois catalisadores · Bestiário · Faísca entre linhagens"
+			],
+			"tasks": [
+				{
+					"id": "547994A6E33047DC",
+					"type": "item",
+					"item": "ice_and_fire_spellbooks:crimson_dragon_priest_staff"
+				},
+				{
+					"id": "70457CB25BD9DE90",
+					"type": "item",
+					"item": "ice_and_fire_spellbooks:silver_dragon_priest_staff"
+				},
+				{
+					"id": "1689C40A64B90E5D",
+					"type": "item",
+					"item": "ice_and_fire_spellbooks:thunderous_dragon_priest_staff"
+				}
+			],
+			"rewards": [
+				{
+					"id": "2C7828A54AEAE733",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 5
+				},
+				{
+					"id": "6075CEA503753553",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_ice_ingot",
+					"count": 5
+				},
+				{
+					"id": "1B153961FABBFE88",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_lightning_ingot",
+					"count": 5
+				},
+				{
+					"id": "1116425B6BD67973",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 24
+				}
+			]
+		},
+		{
+			"id": "3B15FDA83B5591E6",
+			"title": "Vitrine · O arsenal da estação",
+			"x": 2.65,
+			"y": 2.15,
+			"icon": "legendary_monsters:atom_splitter",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"7456D5E679FA4D07",
+				"434710E4A278F55E"
+			],
+			"description": [
+				"Mostre a arma, o broquel e munição suficiente para manutenção. Use o equipamento para futuras incursões depois de concluir o Relicário.",
+				"",
+				"Pré-requisitos: Relicário · O atlas dos monstros · Contrato · Coleção da aniquilação"
+			],
+			"tasks": [
+				{
+					"id": "4E297A403CDC4006",
+					"type": "item",
+					"item": "legendary_monsters:atom_splitter"
+				},
+				{
+					"id": "63B8C794CF6BFC67",
+					"type": "item",
+					"item": "legendary_monsters:buckler_of_annihilation"
+				},
+				{
+					"id": "0C737E30DCC4D0D4",
+					"type": "item",
+					"item": "legendary_monsters:bottle_of_annihilation",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "4A73D1CBA17DBFA5",
+					"type": "item",
+					"item": "legendary_monsters:annihilator_leggings"
+				},
+				{
+					"id": "2568CB81C1D54EDA",
+					"type": "item",
+					"item": "legendary_monsters:portal_shard",
+					"count": 4
+				},
+				{
+					"id": "20B2B071772EE378",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 24
+				}
+			]
+		},
+		{
+			"id": "5A8CBD1C30F15D26",
+			"title": "Vitrine · Cartório das raridades",
+			"x": 5.3,
+			"y": 0,
+			"icon": "traveloptics:amulet_of_spectral_shift",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"02D0C2D6B3FFAF45",
+				"36F216BF70483D66",
+				"4D66FCFCA99B732E",
+				"3B15FDA83B5591E6"
+			],
+			"description": [
+				"Cruze magia e relíquias de quatro coleções. A lâmina do vazio é a recompensa por completar este acervo.",
+				"",
+				"Pré-requisitos: Vitrine · Armas do fundo · Vitrine · Tesouros da rainha · Vitrine · Sacerdotes elementais · Vitrine · O arsenal da estação",
+				"Conclusão de capítulo. Concede 1000 XP da árvore de habilidades uma vez por jogador."
+			],
+			"tasks": [
+				{
+					"id": "4B527E55BCCCC9EB",
+					"type": "item",
+					"item": "traveloptics:amulet_of_spectral_shift"
+				},
+				{
+					"id": "29773FFF8EA844B7",
+					"type": "item",
+					"item": "cataclysm_primed_soul:lavatein"
+				},
+				{
+					"id": "267BC8902C714EBB",
+					"type": "item",
+					"item": "ice_and_fire_spellbooks:dragonmancers_oathbook"
+				}
+			],
+			"rewards": [
+				{
+					"id": "1B04821CB224C629",
+					"type": "item",
+					"item": "traveloptics:voidstrike_reaper"
+				},
+				{
+					"id": "0849C05419241C17",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 8
+				},
+				{
+					"id": "6089C56CE64867AB",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 32
+				},
+				{
+					"id": "6973F3D83A3B5F62",
+					"type": "command",
+					"title": "+1000 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/relicario",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": false,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		}
+	]
+}

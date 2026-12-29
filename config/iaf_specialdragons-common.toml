@@ -1,0 +1,32 @@
+
+["World Generation & Spawning"]
+	#Deprecated/unused: Kept for config compatibility. Structure spacing is handled natively by Minecraft structure_set placement.
+	respectIafSpawnRules = false
+	#Deprecated/unused: Spawn-distance blocking was removed to prevent /locate lag and allow natural worldgen.
+	#Range: 0 ~ 100000
+	minDistanceFromSpawn = 0
+	#Deprecated/unused: Nest separation is handled natively by Minecraft structure_set placement.
+	#Range: 0 ~ 10000
+	minNestSeparation = 0
+	#Global spawn probability multiplier for Special Dragon nests (1.0 = normal, 0.5 = half as frequent, 0.0 = disabled).
+	#Range: 0.0 ~ 1.0
+	nestSpawnChance = 1.0
+	#Allow surface dragon nests / roosts to generate.
+	enableSurfaceNests = true
+	#Allow underground dragon dens / caverns / facilities to generate.
+	enableUndergroundNests = true
+
+["Per-Species Nest Toggles"]
+	enableAlienNests = true
+	enableBeeNests = true
+	enableChronoNests = true
+	enableCthulhuNests = true
+	enableEclipseNests = true
+	enableFungalNests = true
+	enableMoonNests = true
+	enableSeraphimNests = true
+	enableSpiderNests = true
+	enablePeashooterNests = true
+	enableSunNests = true
+	enableVampireNests = true
+

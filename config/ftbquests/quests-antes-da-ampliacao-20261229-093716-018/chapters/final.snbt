@@ -1,0 +1,1030 @@
+{
+	"id": "2B831FD9C511E465",
+	"filename": "final",
+	"title": "O fim e as forças antigas",
+	"icon": "minecraft:dragon_head",
+	"group": "6E930433623E5591",
+	"order_index": 9,
+	"always_invisible": false,
+	"subtitle": [
+		"Divida o desfecho em duas frentes. Explore as Dread Lands e os Prime, depois reúna o Relicário para encerrar a campanha."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "1C41C3026FCC9262",
+			"title": "O dragão do End",
+			"x": 0,
+			"y": -2.15,
+			"icon": "irons_spellbooks:netherite_spell_book",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1B842732546B67AE",
+				"0DB33E56448C1132"
+			],
+			"description": [
+				"Encontre a fortaleza reformulada pelo YUNG com Olhos do Ender. Leve arco, água e forma de reduzir dano de queda, quebre os cristais e vença o dragão.",
+				"",
+				"Pré-requisitos: Tecnomancia do Harbinger · A arena de Ignis"
+			],
+			"tasks": [
+				{
+					"id": "56FBC1710524DA92",
+					"type": "kill",
+					"entity": "minecraft:ender_dragon",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "6E7136C589D3421A",
+					"type": "item",
+					"item": "irons_spellbooks:netherite_spell_book"
+				},
+				{
+					"id": "0050EE2C9C70C16F",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "720AD2DA7ECC9779",
+					"type": "item",
+					"item": "waystones:end_stone_waystone"
+				},
+				{
+					"id": "7F7A1A489C762E3C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "406AC58BAA5BADC0",
+			"title": "O Guardião do End",
+			"x": 2.65,
+			"y": -2.15,
+			"icon": "cataclysm:gauntlet_of_guard",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1C41C3026FCC9262"
+			],
+			"description": [
+				"Procure a Ruined Citadel no End com o Eye of Void. Marque o caminho e leve mobilidade para se reposicionar na arena do Ender Guardian.",
+				"",
+				"Pré-requisitos: O dragão do End"
+			],
+			"tasks": [
+				{
+					"id": "20DE9C82B2472A1E",
+					"type": "kill",
+					"entity": "cataclysm:ender_guardian",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "2308DA6CB9FCADE5",
+					"type": "item",
+					"item": "cataclysm:gauntlet_of_guard"
+				},
+				{
+					"id": "1B8DEBD4F0D984AA",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 2
+				},
+				{
+					"id": "248A506C004045A4",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "6DE26414883851A5",
+			"title": "Ignis Prime",
+			"x": 5.3,
+			"y": -3.2249999999999996,
+			"icon": "cataclysm_primed_soul:lavatein",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0DB33E56448C1132",
+				"5F12042E6739679C",
+				"406AC58BAA5BADC0"
+			],
+			"description": [
+				"Use o JEI para consultar Abyssal Ashes do Primed Soul e ofereça-as no Altar of Fire. Prepare armadura, cura e feitiços para uma luta mais longa que a de Ignis.",
+				"",
+				"Pré-requisitos: A arena de Ignis · O Leviatã · O Guardião do End"
+			],
+			"tasks": [
+				{
+					"id": "4CECD3CDAB123A22",
+					"type": "kill",
+					"entity": "cataclysm_primed_soul:ignis_prime",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "5496965BE9323139",
+					"type": "item",
+					"item": "cataclysm_primed_soul:lavatein"
+				},
+				{
+					"id": "06941D19CC83BD1E",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 8
+				},
+				{
+					"id": "2960944EEFD0133E",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "789D595FA0E2B1A6",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "0E464374713693DD",
+			"title": "Maledictus Prime",
+			"x": 5.3,
+			"y": -1.075,
+			"icon": "cataclysm:cursium_ingot",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"6BEB359729330780",
+				"406AC58BAA5BADC0"
+			],
+			"description": [
+				"Consulte as receitas ligadas à espada do cavaleiro no JEI. A oferenda é feita na tumba antiga. Enfrente o cavaleiro e suas armas fantasmagóricas com espaço para se esquivar.",
+				"",
+				"Pré-requisitos: A prisão congelada · O Guardião do End"
+			],
+			"tasks": [
+				{
+					"id": "64EE9C20439CF8BC",
+					"type": "kill",
+					"entity": "cataclysm_primed_soul:maledictus_prime",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "5D313B4481022DD4",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 8
+				},
+				{
+					"id": "370D79AB533B116D",
+					"type": "item",
+					"item": "cataclysm_spellbooks:codex_of_malice_spell_book"
+				},
+				{
+					"id": "435B03B5C2403C21",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "1347D097849FD4CE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "02CE4AF4068ADDFD",
+			"title": "A chave do Gravemaster",
+			"x": 0,
+			"y": 0,
+			"icon": "iceandfire:dread_key",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"6BEB359729330780",
+				"36BFBAC9A0F30A35"
+			],
+			"description": [
+				"Derrote o Gravemaster e recolha a Gravemaster’s Key. Use a chave no Dread Portal para entrar nas Dread Lands. A tarefa da chave valida a posse antes de usá-la.",
+				"",
+				"Pré-requisitos: A prisão congelada · O primeiro Dragonsteel"
+			],
+			"tasks": [
+				{
+					"id": "4197BFBF49A5F5D2",
+					"type": "kill",
+					"entity": "dreadlands:gravemaster",
+					"value": 1L
+				},
+				{
+					"id": "0905A5529EDFA031",
+					"type": "item",
+					"item": "iceandfire:dread_key"
+				}
+			],
+			"rewards": [
+				{
+					"id": "604AED8B22C5BD2A",
+					"type": "item",
+					"item": "irons_spellbooks:frostward_ring"
+				},
+				{
+					"id": "4412AFCA64B83E48",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 6
+				},
+				{
+					"id": "0D82F40ABCD0A0B7",
+					"type": "item",
+					"item": "waystones:waystone"
+				},
+				{
+					"id": "2D20815A08E62BDF",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "4A28D5D1EACFC9B6",
+			"title": "A rainha das Dread Lands",
+			"x": 7.949999999999999,
+			"y": -2.15,
+			"icon": "iceandfire:dread_queen_sword",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"02CE4AF4068ADDFD",
+				"6DE26414883851A5"
+			],
+			"description": [
+				"Nas Dread Lands, explore os assentamentos congelados e procure a cidadela da rainha. Leve cura, pontos de retorno e opções de ataque à distância. A recompensa inclui as duas relíquias da rainha.",
+				"",
+				"Pré-requisitos: A chave do Gravemaster · Ignis Prime"
+			],
+			"tasks": [
+				{
+					"id": "05D194328639A0A1",
+					"type": "kill",
+					"entity": "dreadlands:dread_queen",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "4A57C27D8523B9A8",
+					"type": "item",
+					"item": "iceandfire:dread_queen_sword"
+				},
+				{
+					"id": "194868EA09D35F41",
+					"type": "item",
+					"item": "iceandfire:dread_queen_staff"
+				},
+				{
+					"id": "728DF4E735805E5C",
+					"type": "item",
+					"item": "iceandfire:dread_shard",
+					"count": 8
+				},
+				{
+					"id": "27AC677881E75F26",
+					"type": "item",
+					"item": "minecraft:nether_star",
+					"count": 2
+				},
+				{
+					"id": "336F8591A045AA23",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "5E6338DD14DB2C6F",
+			"title": "A última lição do espelho",
+			"x": 7.949999999999999,
+			"y": 0,
+			"icon": "irons_spellbooks:legendary_ink",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0E464374713693DD",
+				"5401609880D12431"
+			],
+			"description": [
+				"Consulte o ritual do Dark Doppelganger no JEI. Ele copia seu equipamento e convoca aliados. Prepare uma arena e leve magias de ataque, defesa e mobilidade.",
+				"",
+				"Pré-requisitos: Maledictus Prime · Especialize seu equipamento"
+			],
+			"tasks": [
+				{
+					"id": "028CEC5F84808469",
+					"type": "advancement",
+					"advancement": "darkdoppelganger:kill"
+				}
+			],
+			"rewards": [
+				{
+					"id": "0A912A4BDB050A02",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 4
+				},
+				{
+					"id": "4A17132D713E5DA3",
+					"type": "item",
+					"item": "irons_spellbooks:cooldown_upgrade_orb"
+				},
+				{
+					"id": "556807AA0CC905AE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "57A1A07E47AC704A",
+			"title": "Lenda do Novo",
+			"x": 10.6,
+			"y": 0,
+			"icon": "cataclysm:ignitium_elytra_chestplate",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"4A28D5D1EACFC9B6",
+				"0E464374713693DD",
+				"5E6338DD14DB2C6F",
+				"5AEE41319A92481D"
+			],
+			"description": [
+				"Você dominou magia, forjou Dragonsteel, atravessou o End e venceu as ameaças da campanha. Resgate sua recompensa e abra o mapa para escolher o próximo covil, templo ou expedição.",
+				"",
+				"Pré-requisitos: A rainha das Dread Lands · Maledictus Prime · A última lição do espelho · O Obliterator"
+			],
+			"tasks": [
+				{
+					"id": "6D5F88679FC706A6",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "467BF79BA68BDE4F",
+					"type": "item",
+					"item": "cataclysm:ignitium_elytra_chestplate"
+				},
+				{
+					"id": "57370EBAE565DD81",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 8
+				},
+				{
+					"id": "1D724785914BA6F2",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 5
+				},
+				{
+					"id": "2A518B15E7F3213B",
+					"type": "item",
+					"item": "minecraft:nether_star",
+					"count": 3
+				},
+				{
+					"id": "71BC2C2D5D220FEA",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "0B25C0C5C6956F9A",
+			"title": "Expedição · Além do Dread Portal",
+			"x": 2.65,
+			"y": 0,
+			"icon": "waystones:waystone",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"02CE4AF4068ADDFD",
+				"149ADAD202E40629"
+			],
+			"description": [
+				"Acenda o portal com a chave obtida do Gravemaster, atravesse e encontre uma torre de vigia. Marque no Xaero o portal e a rota para a torre.",
+				"",
+				"Pré-requisitos: A chave do Gravemaster · Licença de campo"
+			],
+			"tasks": [
+				{
+					"id": "25A81AE383AF5F36",
+					"type": "dimension",
+					"dimension": "dreadlands:dread_lands"
+				},
+				{
+					"id": "57DF082F6BCF596C",
+					"type": "structure",
+					"structure": "dreadlands:dread_watchtower"
+				}
+			],
+			"rewards": [
+				{
+					"id": "4DF80055FC063523",
+					"type": "item",
+					"item": "waystones:waystone",
+					"count": 2
+				},
+				{
+					"id": "33AAAD8184C3363B",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 6
+				},
+				{
+					"id": "243440404BB64A8F",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12
+				}
+			]
+		},
+		{
+			"id": "57108F086868D5D8",
+			"title": "Expedição · O sepulcro do rei",
+			"x": 5.3,
+			"y": 1.075,
+			"icon": "dreadlands:soul_fragment",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0B25C0C5C6956F9A"
+			],
+			"description": [
+				"Entre no túmulo do Lich King. Separe mana e cura para as invocações antes de avançar até a câmara principal.",
+				"",
+				"Pré-requisitos: Expedição · Além do Dread Portal"
+			],
+			"tasks": [
+				{
+					"id": "71724A15FEB47083",
+					"type": "structure",
+					"structure": "dreadlands:lich_tomb"
+				},
+				{
+					"id": "4E345E76742B250D",
+					"type": "kill",
+					"entity": "dreadlands:lich_king",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "4C1D804E14D7F7E2",
+					"type": "item",
+					"item": "dreadlands:soul_fragment",
+					"count": 6
+				},
+				{
+					"id": "082C36CCCDD691FF",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "475FD63BA89C19D0",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "1E84543077D71E0E",
+			"title": "Expedição · A muralha da rainha",
+			"x": 7.949999999999999,
+			"y": 2.15,
+			"icon": "dreadlands:soul_fragment",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"57108F086868D5D8"
+			],
+			"description": [
+				"Reconheça o castelo da Rainha e retorne com fragmentos. Estabeleça o ponto de retorno antes de entrar na arena principal.",
+				"",
+				"Pré-requisitos: Expedição · O sepulcro do rei"
+			],
+			"tasks": [
+				{
+					"id": "4B2FBDD94B2B935A",
+					"type": "structure",
+					"structure": "dreadlands:dread_queen_castle"
+				},
+				{
+					"id": "2BDCCACF1AF943A8",
+					"type": "item",
+					"item": "dreadlands:soul_fragment",
+					"count": 3
+				}
+			],
+			"rewards": [
+				{
+					"id": "5F0A77493504E760",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 8
+				},
+				{
+					"id": "6BF3B38D3D814A0C",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 4
+				},
+				{
+					"id": "39F3A035CB132965",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "27ECF032F0B31EAB",
+			"title": "Expedição · O vigia da catedral",
+			"x": 0,
+			"y": 2.15,
+			"icon": "traveloptics:void_manuscript",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"793524DCF0146632",
+				"56110A2F25B68E3A"
+			],
+			"description": [
+				"Procure a Void Cathedral no End com a Explorer’s Compass. Leve feitiços de escolas diferentes e liberte o Nightwarden. Observe os ataques antes de gastar toda a mana.",
+				"",
+				"Pré-requisitos: Relicário · O aço das cidadelas · Biblioteca · O catálogo do vazio"
+			],
+			"tasks": [
+				{
+					"id": "5EEF978F24572A34",
+					"type": "advancement",
+					"advancement": "traveloptics:visit_void_cathedral"
+				},
+				{
+					"id": "451595654E43A587",
+					"type": "advancement",
+					"advancement": "traveloptics:free_the_nightwarden"
+				}
+			],
+			"rewards": [
+				{
+					"id": "308E17159644E6FD",
+					"type": "item",
+					"item": "traveloptics:void_manuscript"
+				},
+				{
+					"id": "78DF38849CDF19F9",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "07BC4F5009E2000B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "7DCD34FB94CD9564",
+			"title": "Expedição · O laboratório apagado",
+			"x": 2.65,
+			"y": 2.15,
+			"icon": "irons_spellbooks:greater_healing_potion",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"27ECF032F0B31EAB"
+			],
+			"description": [
+				"A próxima pista do T.O Magic ’n Extras é o Ancient Laboratory. Registre a entrada na estrutura e leve Counterspell na barra antes de tentar o confronto.",
+				"",
+				"Pré-requisitos: Expedição · O vigia da catedral"
+			],
+			"tasks": [
+				{
+					"id": "1B247957941EB721",
+					"type": "advancement",
+					"advancement": "traveloptics:visit_ancient_laboratory"
+				}
+			],
+			"rewards": [
+				{
+					"id": "52A343F5BB48F461",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 8
+				},
+				{
+					"id": "4ED01FB6E5EB69B4",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 4
+				},
+				{
+					"id": "3DBBE298CFDFDBB3",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12
+				}
+			]
+		},
+		{
+			"id": "170EFBE980EAB4EF",
+			"title": "Expedição · Zaevorath",
+			"x": 5.3,
+			"y": 3.2249999999999996,
+			"icon": "traveloptics:catalytic_weapon_parts",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"7DCD34FB94CD9564"
+			],
+			"description": [
+				"Varie o elemento dos ataques para quebrar os escudos de Zaevorath. Guarde Counterspell para a janela em que ela tenta puxar e devorar o alvo.",
+				"",
+				"Pré-requisitos: Expedição · O laboratório apagado"
+			],
+			"tasks": [
+				{
+					"id": "35EEAD84F77949CE",
+					"type": "advancement",
+					"advancement": "traveloptics:slay_zaevorath"
+				}
+			],
+			"rewards": [
+				{
+					"id": "2633D6C1AF3BBC06",
+					"type": "item",
+					"item": "traveloptics:catalytic_weapon_parts",
+					"count": 3
+				},
+				{
+					"id": "68857F5F031C7029",
+					"type": "item",
+					"item": "traveloptics:scale_of_ruined_reverie",
+					"count": 3
+				},
+				{
+					"id": "3007B6EC19069F39",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 4
+				},
+				{
+					"id": "1F38A3CD3AD080C8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 22
+				}
+			]
+		},
+		{
+			"id": "7DA6737A9D2F05F6",
+			"title": "A Última Vigília",
+			"x": 13.25,
+			"y": 0,
+			"icon": "iceandfire:dread_queen_sword",
+			"shape": "diamond",
+			"size": 1.25,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"57A1A07E47AC704A",
+				"1E84543077D71E0E",
+				"170EFBE980EAB4EF",
+				"3074E7593C0FD2D1",
+				"793524DCF0146632",
+				"7456D5E679FA4D07",
+				"391B3D6DEF7D1B78"
+			],
+			"description": [
+				"O conselho reúne provas das frentes dracônica, abissal e das Dread Lands. Traga as três relíquias da vitória. O mercado especial passa a aceitar encomendas finais.",
+				"",
+				"Pré-requisitos: Lenda do Novo · Expedição · A muralha da rainha · Expedição · Zaevorath · Relicário · O juramento dracônico · Relicário · O aço das cidadelas · Relicário · O atlas dos monstros · Relicário · Coroas e cinzas"
+			],
+			"tasks": [
+				{
+					"id": "3E45F86BF490B71A",
+					"type": "item",
+					"item": "iceandfire:dread_queen_sword"
+				},
+				{
+					"id": "368E5AC7E776BD7F",
+					"type": "item",
+					"item": "iceandfire:dread_queen_staff"
+				},
+				{
+					"id": "0522B1554927D314",
+					"type": "item",
+					"item": "cataclysm_primed_soul:lavatein"
+				}
+			],
+			"rewards": [
+				{
+					"id": "17997F287749CB06",
+					"type": "item",
+					"item": "traveloptics:reckoning_of_the_eternal_hunger"
+				},
+				{
+					"id": "07A41060D425A937",
+					"type": "item",
+					"item": "legendary_monsters:annihilator_chestplate"
+				},
+				{
+					"id": "2702E83126CE5DAD",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 12
+				},
+				{
+					"id": "7B701280420F2DB4",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 8
+				},
+				{
+					"id": "34476E13FB83F162",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 32
+				}
+			]
+		}
+	]
+}

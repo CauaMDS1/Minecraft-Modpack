@@ -1,0 +1,15 @@
+
+#サンナンのドラゴン - サウンド設定（各プレイヤーが自分で設定します）。
+[sound]
+	#ボステーマ（「Gothic Dark」PeriTune 作、蝕の騎士は「Dominus Deus」KK 作）の音量（パーセント）：0 = オフ、100 = 最大
+	#ボスの住処やこのMODのボスとの戦闘中に流れ、ゲームのマスター音量に従います。
+	#Range: 0 ~ 100
+	bossThemeVolume = 50
+	#血の池の音楽の音量（パーセント）：0 = オフ、100 = 最大
+	#血の池にいる間ずっと流れ、ゲームのマスター音量に従います。
+	#Range: 0 ~ 100
+	biomeMusicVolume = 60
+	#ソングテーマ：true = Minecraftの音楽の代わりにこのMODの曲（OpenTracks）が流れます。雪のバイオームでは雪の曲も加わります。
+	#false = Minecraftの音楽に戻ります。音量はゲームの「音楽」の音量に従います。
+	songThemes = true
+

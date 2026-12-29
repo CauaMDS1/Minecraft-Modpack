@@ -1,0 +1,1186 @@
+{
+	"id": "483D9F9441C28A45",
+	"filename": "expedicoes",
+	"title": "A estrada e as ruínas",
+	"icon": "explorerscompass:explorerscompass",
+	"group": "4B2B4CB83E70B928",
+	"order_index": 1,
+	"always_invisible": false,
+	"subtitle": [
+		"O Atlas da Vigília marca lugares visitados de verdade. Entre nas estruturas para registrar cada descoberta."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "67481D66A062FF43",
+			"title": "Primeira expedição",
+			"x": 0,
+			"y": -2.15,
+			"icon": "waystones:warp_stone",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1585A785534FBB49",
+				"500FEEB2C79F076B"
+			],
+			"description": [
+				"Localize uma masmorra do YUNG ou uma torre do When Dungeons Arise. Marque a entrada, faça uma rota de fuga e traga o saque de volta. Use a caixa de verificação após a expedição.",
+				"",
+				"Pré-requisitos: Marque o caminho de volta · Da tinta ao feitiço"
+			],
+			"tasks": [
+				{
+					"id": "0968B7E90102A036",
+					"type": "kill",
+					"entity": "minecraft:spider",
+					"value": 4L
+				},
+				{
+					"id": "14E3E1F5FED48973",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "42644CBC18250A3F",
+					"type": "item",
+					"item": "waystones:warp_stone"
+				},
+				{
+					"id": "33FFE9B7631F9B7A",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "268FB9F9F775AA9D",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "1824ED6BFD132C8E",
+			"title": "Um mundo de biomas",
+			"x": 0,
+			"y": 0,
+			"icon": "waystones:waystone",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1585A785534FBB49"
+			],
+			"description": [
+				"Use a Nature’s Compass para visitar um bioma de Regions Unexplored, como Maple Forest. Marque uma rota navegável no World Map e compare a vegetação com a da sua base.",
+				"",
+				"Pré-requisitos: Marque o caminho de volta"
+			],
+			"tasks": [
+				{
+					"id": "75F451403585A81B",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "0D3DAE69D96C0467",
+					"type": "item",
+					"item": "waystones:waystone",
+					"count": 2
+				},
+				{
+					"id": "13F087C528317920",
+					"type": "item",
+					"item": "sophisticatedbackpacks:backpack"
+				},
+				{
+					"id": "12B9072E6C1B79B8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "1D3568C96BF42C07",
+			"title": "O templo corrompido",
+			"x": 2.65,
+			"y": -4.3,
+			"icon": "irons_spellbooks:epic_ink",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43",
+				"5401609880D12431"
+			],
+			"description": [
+				"Procure o Tainted Temple de Dungeons and Minecraft. Enfrente o Defiled Wizard e examine o saque. Algumas magias desse addon exigem componentes no inventário.",
+				"",
+				"Pré-requisitos: Primeira expedição · Especialize seu equipamento"
+			],
+			"tasks": [
+				{
+					"id": "0BC4A3A996B952FC",
+					"type": "kill",
+					"entity": "dnmmod:defiled_wizard",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "1B0D923DB605503B",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				},
+				{
+					"id": "7828888FD88E947D",
+					"type": "item",
+					"item": "dnmmod:tainted_staff"
+				},
+				{
+					"id": "6C7281179AB8D65C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "0DCD6A66306946AD",
+			"title": "Uma passagem para o Nether",
+			"x": 2.65,
+			"y": -2.15,
+			"icon": "irons_spellbooks:fireward_ring",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43"
+			],
+			"description": [
+				"Faça o portal do Nether. Leve blocos, coloque uma Waystone em um local protegido e fotografe ou marque no mapa o caminho de volta antes de explorar fortalezas.",
+				"",
+				"Pré-requisitos: Primeira expedição"
+			],
+			"tasks": [
+				{
+					"id": "02C2A142DC51A04F",
+					"type": "advancement",
+					"advancement": "minecraft:story/enter_the_nether"
+				}
+			],
+			"rewards": [
+				{
+					"id": "6805EC4B657998A3",
+					"type": "item",
+					"item": "irons_spellbooks:fireward_ring"
+				},
+				{
+					"id": "43C6CAB2077226E0",
+					"type": "item",
+					"item": "waystones:waystone",
+					"count": 2
+				},
+				{
+					"id": "722022F75CF8B532",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "54EC1EA329B97E5F",
+			"title": "A Estrela do Nether",
+			"x": 5.3,
+			"y": -5.375,
+			"icon": "cataclysm:mech_eye",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0DCD6A66306946AD",
+				"5401609880D12431"
+			],
+			"description": [
+				"Cace esqueletos Wither nas fortalezas reformuladas pelo YUNG. Monte o Wither com quatro blocos de areia das almas e três crânios em uma arena longe da base. Guarde a Estrela do Nether para despertar o Harbinger.",
+				"",
+				"Pré-requisitos: Uma passagem para o Nether · Especialize seu equipamento"
+			],
+			"tasks": [
+				{
+					"id": "2051A347D5623828",
+					"type": "kill",
+					"entity": "minecraft:wither",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "3DC850E1DF649136",
+					"type": "item",
+					"item": "cataclysm:mech_eye"
+				},
+				{
+					"id": "5859F94436014A26",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				},
+				{
+					"id": "66957CEF167D91E9",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "6B3C8BE23BB968A2",
+			"title": "Casco de ametista",
+			"x": 2.65,
+			"y": 0,
+			"icon": "cataclysm:amethyst_crab_shell",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43"
+			],
+			"description": [
+				"Use a Explorer’s Compass para procurar o templo do Caranguejo de Ametista em cavernas exuberantes. Recorra ao Cataclysmic Crab Spawn se já tiver o item de invocação.",
+				"",
+				"Pré-requisitos: Primeira expedição"
+			],
+			"tasks": [
+				{
+					"id": "2BA6F788746E712F",
+					"type": "kill",
+					"entity": "cataclysm:amethyst_crab",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "0560752DCD6A4C00",
+					"type": "item",
+					"item": "cataclysm:amethyst_crab_shell",
+					"count": 4
+				},
+				{
+					"id": "22BF126A567560C8",
+					"type": "item",
+					"item": "irons_spellbooks:rare_ink",
+					"count": 2
+				},
+				{
+					"id": "758FD50AE0BDF8B1",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "45E7407AFC8E8A49",
+			"title": "Cartografia · Galerias perdidas",
+			"x": 2.65,
+			"y": 2.15,
+			"icon": "minecraft:rail",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43"
+			],
+			"description": [
+				"Procure a variante de carvalho da mina abandonada do YUNG (Oak Mineshaft) com a Explorer’s Compass. Desça até as galerias e reúna trilhos e teias para a coleção do posto.",
+				"",
+				"Pré-requisitos: Primeira expedição"
+			],
+			"tasks": [
+				{
+					"id": "4E9A92232499987B",
+					"type": "structure",
+					"structure": "bettermineshafts:mineshaft_oak"
+				},
+				{
+					"id": "6AC807C4797581DA",
+					"type": "item",
+					"item": "minecraft:rail",
+					"count": 8
+				},
+				{
+					"id": "295C990D3706582C",
+					"type": "item",
+					"item": "minecraft:cobweb",
+					"count": 2
+				}
+			],
+			"rewards": [
+				{
+					"id": "76FAB5B3A823E0CF",
+					"type": "item",
+					"item": "create:shaft",
+					"count": 8
+				},
+				{
+					"id": "0B306349272AEF20",
+					"type": "item",
+					"item": "irons_spellbooks:common_ink",
+					"count": 3
+				},
+				{
+					"id": "22D10E6F191EA421",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "3D7DB242D376B5C4",
+			"title": "Cartografia · Catacumbas arcanas",
+			"x": 2.65,
+			"y": 4.3,
+			"icon": "irons_spellbooks:rare_ink",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43",
+				"500FEEB2C79F076B"
+			],
+			"description": [
+				"As catacumbas do Iron’s Spells guardam magia antiga. Use a Explorer’s Compass e atravesse a entrada para registrar o avanço.",
+				"",
+				"Pré-requisitos: Primeira expedição · Da tinta ao feitiço"
+			],
+			"tasks": [
+				{
+					"id": "3D87E028C18A2609",
+					"type": "advancement",
+					"advancement": "irons_spellbooks:irons_spellbooks/enter_catacombs"
+				}
+			],
+			"rewards": [
+				{
+					"id": "6B801F03197780C2",
+					"type": "item",
+					"item": "irons_spellbooks:rare_ink",
+					"count": 3
+				},
+				{
+					"id": "5969FD5B313B6838",
+					"type": "item",
+					"item": "irons_spellbooks:ancient_knowledge_fragment"
+				},
+				{
+					"id": "3AE63A492C08A8DE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "21FF80052766C1C5",
+			"title": "Cartografia · Dois templos",
+			"x": 5.3,
+			"y": -3.2249999999999996,
+			"icon": "irons_spellbooks:rare_ink",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"45E7407AFC8E8A49",
+				"1824ED6BFD132C8E"
+			],
+			"description": [
+				"Marque os templos do deserto e da selva reformulados pelo YUNG. Entre nos dois e trate alavancas e placas como possíveis armadilhas.",
+				"",
+				"Pré-requisitos: Cartografia · Galerias perdidas · Um mundo de biomas"
+			],
+			"tasks": [
+				{
+					"id": "7E3610E65131A1C3",
+					"type": "structure",
+					"structure": "betterdeserttemples:desert_temple"
+				},
+				{
+					"id": "7DB6E2AFC68F5432",
+					"type": "structure",
+					"structure": "betterjungletemples:jungle_temple"
+				}
+			],
+			"rewards": [
+				{
+					"id": "02E35436039A001C",
+					"type": "item",
+					"item": "irons_spellbooks:rare_ink",
+					"count": 3
+				},
+				{
+					"id": "593DB6C2FDED9841",
+					"type": "item",
+					"item": "waystones:waystone",
+					"count": 2
+				},
+				{
+					"id": "3D195CED56466C6B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "04E23F385AE87686",
+			"title": "Cartografia · Sal e prismarinho",
+			"x": 5.3,
+			"y": -1.075,
+			"icon": "minecraft:prismarine_shard",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"45E7407AFC8E8A49"
+			],
+			"description": [
+				"Localize um monumento oceânico e entre com respiração aquática. Os fragmentos de prismarinho comprovam que você aproveitou o saque.",
+				"",
+				"Pré-requisitos: Cartografia · Galerias perdidas"
+			],
+			"tasks": [
+				{
+					"id": "60E5E3476BF9DF39",
+					"type": "structure",
+					"structure": "betteroceanmonuments:ocean_monument"
+				},
+				{
+					"id": "7B9EA1F715FE4FA3",
+					"type": "item",
+					"item": "minecraft:prismarine_shard",
+					"count": 12
+				}
+			],
+			"rewards": [
+				{
+					"id": "108AB4E72EF60A1A",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "4D6BA43B5CC0E8BC",
+					"type": "item",
+					"item": "minecraft:heart_of_the_sea"
+				},
+				{
+					"id": "4AB967BD7D6F5518",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "0F8E90735AD3210A",
+			"title": "Cartografia · Fortaleza de cinzas",
+			"x": 5.3,
+			"y": 1.075,
+			"icon": "irons_spellbooks:fire_rune",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0DCD6A66306946AD"
+			],
+			"description": [
+				"Visite a fortaleza do Nether do YUNG e recupere materiais de Blazes. Leve resistência ao fogo e use corredores fechados para controlar os inimigos.",
+				"",
+				"Pré-requisitos: Uma passagem para o Nether"
+			],
+			"tasks": [
+				{
+					"id": "2F6DD0E6AE5F4744",
+					"type": "structure",
+					"structure": "betterfortresses:fortress"
+				},
+				{
+					"id": "02D1178F68518640",
+					"type": "kill",
+					"entity": "minecraft:blaze",
+					"value": 4L
+				}
+			],
+			"rewards": [
+				{
+					"id": "48D575B43082E919",
+					"type": "item",
+					"item": "irons_spellbooks:fire_rune",
+					"count": 2
+				},
+				{
+					"id": "2D5B088886E96D91",
+					"type": "item",
+					"item": "minecraft:blaze_rod",
+					"count": 4
+				},
+				{
+					"id": "384EA2B135154FEE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "59AB080C587D66B6",
+			"title": "Relatório · Cidade submersa",
+			"x": 7.949999999999999,
+			"y": -2.15,
+			"icon": "cataclysm:abyssal_sacrifice",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"04E23F385AE87686",
+				"0A720FB860A83A10"
+			],
+			"description": [
+				"Use o Eye of Abyss, entre na cidade e prepare a oferenda do Leviatã. O cajado da recompensa pode equipar a incursão submersa.",
+				"",
+				"Pré-requisitos: Cartografia · Sal e prismarinho · Predador do oceano profundo"
+			],
+			"tasks": [
+				{
+					"id": "15B18C1A878A0E94",
+					"type": "advancement",
+					"advancement": "cataclysm:find_sunken_city"
+				},
+				{
+					"id": "7AA0F9720573A95E",
+					"type": "item",
+					"item": "cataclysm:abyssal_sacrifice"
+				}
+			],
+			"rewards": [
+				{
+					"id": "28779C808E93161B",
+					"type": "item",
+					"item": "cataclysm_spellbooks:coral_staff"
+				},
+				{
+					"id": "1B1EE643562DE6D4",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				},
+				{
+					"id": "5528E2CB864B2E09",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
+		},
+		{
+			"id": "7315E6252FB9CDA4",
+			"title": "Cartografia · Ilhas exteriores",
+			"x": 0,
+			"y": 2.15,
+			"icon": "minecraft:shulker_shell",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1C41C3026FCC9262"
+			],
+			"description": [
+				"Atravesse um portal do End pequeno depois da vitória contra o dragão. Explore uma cidade do End e caçe Shulkers para ampliar seu armazenamento.",
+				"",
+				"Pré-requisitos: O dragão do End"
+			],
+			"tasks": [
+				{
+					"id": "46DDF9DA83FB8D36",
+					"type": "structure",
+					"structure": "minecraft:end_city"
+				},
+				{
+					"id": "6542ABD4940774E1",
+					"type": "kill",
+					"entity": "minecraft:shulker",
+					"value": 2L
+				}
+			],
+			"rewards": [
+				{
+					"id": "129D32609EDA4A1A",
+					"type": "item",
+					"item": "minecraft:shulker_shell",
+					"count": 4
+				},
+				{
+					"id": "1D89487EE6E5092D",
+					"type": "item",
+					"item": "waystones:end_stone_waystone",
+					"count": 2
+				},
+				{
+					"id": "2EDFF1BBE8764855",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9
+				}
+			]
+		},
+		{
+			"id": "5F8B035192668912",
+			"title": "Atlas · Túmulos da superfície",
+			"x": 5.3,
+			"y": 3.2249999999999996,
+			"icon": "iceandfire:manuscript",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"45E7407AFC8E8A49",
+				"38F479D82003DDB9"
+			],
+			"description": [
+				"Entre em um cemitério do Ice and Fire. Use o mapa para marcar a saída e recolha pistas para o Bestiário.",
+				"",
+				"Pré-requisitos: Cartografia · Galerias perdidas · O bestiário"
+			],
+			"tasks": [
+				{
+					"id": "58EC3C666C8A7D7B",
+					"type": "structure",
+					"structure": "iceandfire:graveyard"
+				},
+				{
+					"id": "1FF84394270E0CDC",
+					"type": "kill",
+					"entity": "minecraft:skeleton",
+					"value": 4L
+				}
+			],
+			"rewards": [
+				{
+					"id": "54D9384AC31C2561",
+					"type": "item",
+					"item": "iceandfire:manuscript",
+					"count": 8
+				},
+				{
+					"id": "102DFBC090746855",
+					"type": "item",
+					"item": "irons_spellbooks:magic_cloth",
+					"count": 4
+				},
+				{
+					"id": "263C314FCC632127",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "238813FF0E6CB1F5",
+			"title": "Atlas · Ruínas de ametista",
+			"x": 7.949999999999999,
+			"y": 0,
+			"icon": "cataclysm:amethyst_crab_shell",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"21FF80052766C1C5",
+				"6B3C8BE23BB968A2"
+			],
+			"description": [
+				"Registre o templo em cavernas exuberantes e o material do caranguejo. Os dois objetivos podem ser cumpridos em expedições diferentes.",
+				"",
+				"Pré-requisitos: Cartografia · Dois templos · Casco de ametista"
+			],
+			"tasks": [
+				{
+					"id": "40384EA5501A95B0",
+					"type": "structure",
+					"structure": "cataclysm_amethyst_crab_temple:ametyst_crab_temple"
+				},
+				{
+					"id": "3517D70A23DAC03D",
+					"type": "item",
+					"item": "cataclysm:amethyst_crab_shell",
+					"count": 4
+				}
+			],
+			"rewards": [
+				{
+					"id": "529206B730C99E4A",
+					"type": "item",
+					"item": "cataclysm:amethyst_crab_shell",
+					"count": 5
+				},
+				{
+					"id": "6C03F81B4BE061ED",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				},
+				{
+					"id": "05940DE4603C9BC0",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9
+				}
+			]
+		},
+		{
+			"id": "2166FC62AC0A3B55",
+			"title": "Atlas · O morro sem árvores",
+			"x": 5.3,
+			"y": 5.375,
+			"icon": "irons_spellbooks:rare_ink",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"3D7DB242D376B5C4"
+			],
+			"description": [
+				"Procure Bald Hill com a Explorer’s Compass. A expedição leva uma amostra de tinta para registrar as anotações de Dungeons and Minecraft.",
+				"",
+				"Pré-requisitos: Cartografia · Catacumbas arcanas"
+			],
+			"tasks": [
+				{
+					"id": "0BA1672E89EBB174",
+					"type": "structure",
+					"structure": "dnmmod:bald_hill"
+				},
+				{
+					"id": "75CDD87CC8DB1C1C",
+					"type": "item",
+					"item": "irons_spellbooks:rare_ink",
+					"count": 3
+				}
+			],
+			"rewards": [
+				{
+					"id": "4C5FF4ED616A04BB",
+					"type": "item",
+					"item": "dnmmod:crystallized_lightning"
+				},
+				{
+					"id": "1090F1CAD9336135",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 3
+				},
+				{
+					"id": "0346F455E6583DCE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "1133A92FDC53DCC2",
+			"title": "Atlas · Na sala dos guardiões",
+			"x": 7.949999999999999,
+			"y": 2.15,
+			"icon": "minecraft:prismarine_crystals",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"04E23F385AE87686"
+			],
+			"description": [
+				"Depois de localizar o monumento, limpe corredores laterais e procure o Guardião Ancião. Leve baldes ou poções que ajudem a aguentar a submersão.",
+				"",
+				"Pré-requisitos: Cartografia · Sal e prismarinho"
+			],
+			"tasks": [
+				{
+					"id": "184BE68DC4B86395",
+					"type": "kill",
+					"entity": "minecraft:guardian",
+					"value": 6L
+				},
+				{
+					"id": "72C5280035248977",
+					"type": "kill",
+					"entity": "minecraft:elder_guardian",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "19B62AEFCCAB0918",
+					"type": "item",
+					"item": "minecraft:prismarine_crystals",
+					"count": 18
+				},
+				{
+					"id": "40EDBA67EBA275FE",
+					"type": "item",
+					"item": "cataclysm_spellbooks:coral_staff"
+				},
+				{
+					"id": "69C626AFC2E50809",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "4485BD6A1E92562E",
+			"title": "Atlas · Carta dos quatro territórios",
+			"x": 10.6,
+			"y": 0,
+			"icon": "minecraft:filled_map",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5F8B035192668912",
+				"2166FC62AC0A3B55",
+				"1133A92FDC53DCC2",
+				"0F8E90735AD3210A",
+				"7315E6252FB9CDA4"
+			],
+			"description": [
+				"Reúna os relatórios de ruínas, mar, Nether e End. Guarde um mapa preenchido como cópia da sua primeira rota completa.",
+				"",
+				"Pré-requisitos: Atlas · Túmulos da superfície · Atlas · O morro sem árvores · Atlas · Na sala dos guardiões · Cartografia · Fortaleza de cinzas · Cartografia · Ilhas exteriores"
+			],
+			"tasks": [
+				{
+					"id": "340C01BFC17D63F2",
+					"type": "item",
+					"item": "minecraft:filled_map"
+				},
+				{
+					"id": "2728D399056E23E2",
+					"type": "item",
+					"item": "minecraft:compass"
+				},
+				{
+					"id": "551E762044BED85B",
+					"type": "item",
+					"item": "waystones:warp_stone"
+				}
+			],
+			"rewards": [
+				{
+					"id": "2163DF93FF259364",
+					"type": "xp",
+					"xp": 120
+				},
+				{
+					"id": "2B82BD838914778D",
+					"type": "item",
+					"item": "waystones:end_stone_waystone",
+					"count": 2
+				},
+				{
+					"id": "1666CAE7131FF22A",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "20AD6EC8E47E9CE5",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 18
+				}
+			]
+		}
+	]
+}

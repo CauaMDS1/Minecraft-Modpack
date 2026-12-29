@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "vitoria": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "cataclysm_primed_soul:maledictus_prime"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "novo_vigilia:xp/chefes/cataclysm_primed_soul/maledictus_prime"
+  }
+}

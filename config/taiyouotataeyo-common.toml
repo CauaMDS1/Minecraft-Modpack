@@ -1,0 +1,96 @@
+
+#サンナンのドラゴン - バランス設定。バイオームと構造物はそれぞれ専用のファイル
+#（taiyouotataeyo-biomes.toml、taiyouotataeyo-structures.toml）、ドラゴンの能力値は taiyouotataeyo-dragons.toml にあります。
+[balance]
+	#ダスクレイスの広間の下の岩に眠る鉱石の量（1.0 = 標準、0.0 = なし、5.0 = 5倍）
+	#Range: 0.0 ~ 5.0
+	duskwraithHoardOres = 1.0
+	#洞窟にいる野生のステージ5ブラッドストームの追加体力（通常のステージ5ドラゴンに上乗せ）
+	#Range: 0.0 ~ 2000.0
+	bloodstormBonusHealth = 150.0
+	#夜が天の川の夜になる確率。オーロウィングが舞い降りる唯一の機会です
+	#（0.03 = 約33夜に1回。0 = 起こらない）
+	#Chance for a night to become a Milky Way Night - the only time an Aurorwing comes down (0.03 = about one night in 33; 0 = never).
+	#Range: 0.0 ~ 1.0
+	milkyWayNightChance = 0.03
+	#天の川の夜は、ワールドがこの日数（マインクラフトの日）を過ぎてから起こります
+	#A Milky Way Night can only happen once the world is at least this many Minecraft days old (counted in time played, /time set does not change it).
+	#Range: 0 ~ 100000
+	milkyWayNightMinWorldDays = 30
+	#エーテルゲイルの繁殖で産まれた卵の、およそ何個に1個が古き血の卵になるか（70 = 約70個に1個、1 = 必ず、0 = 起こらない）
+	#One bred Aethergale egg in this many is Elder-born (70 = about one in 70; 1 = always; 0 = never). The rarer the dragon, the rarer this.
+	#Range: 0 ~ 1000000
+	elderBornAethergaleOneIn = 70
+	#ダスクレイスの繁殖で産まれた卵の、およそ何個に1個が古き血の卵になるか（100 = 約100個に1個、1 = 必ず、0 = 起こらない）
+	#One bred Duskwraith egg in this many is Elder-born (100 = about one in 100; 1 = always; 0 = never). The rarer the dragon, the rarer this.
+	#Range: 0 ~ 1000000
+	elderBornDuskwraithOneIn = 100
+	#トリプルラッシュの繁殖で産まれた卵の、およそ何個に1個が古き血の卵になるか（150 = 約150個に1個、1 = 必ず、0 = 起こらない）
+	#One bred Triplelash egg in this many is Elder-born (150 = about one in 150; 1 = always; 0 = never). The rarer the dragon, the rarer this.
+	#Range: 0 ~ 1000000
+	elderBornTriplelashOneIn = 150
+	#リフトウィングの繁殖で産まれた卵の、およそ何個に1個が古き血の卵になるか（200 = 約200個に1個、1 = 必ず、0 = 起こらない）
+	#One bred Riftwing egg in this many is Elder-born (200 = about one in 200; 1 = always; 0 = never). The rarer the dragon, the rarer this.
+	#Range: 0 ~ 1000000
+	elderBornRiftwingOneIn = 200
+	#ブラッドストームの繁殖で産まれた卵の、およそ何個に1個が古き血の卵になるか（60 = 約60個に1個、1 = 必ず、0 = 起こらない）
+	#One bred Bloodstorm egg in this many is Elder-born (60 = about one in 60; 1 = always; 0 = never). The rarer the dragon, the rarer this.
+	#Range: 0 ~ 1000000
+	elderBornBloodstormOneIn = 60
+	#このModの野生のドラゴンと、ふつうの卵から孵るドラゴンの、およそ何頭に1頭がアルビノになるか（40 = 約40頭に1頭、1 = 必ず、0 = 起こらない）
+	#One of this mod's dragons in this many, wild or hatched from an ordinary egg, is an albino (40 = about one in 40; 1 = always; 0 = never).
+	#Range: 0 ~ 1000000
+	albinoOneIn = 40
+	#イベントの報酬としてもらえる卵の、およそ何個に1個がアルビノの卵になるか（5 = 約5個に1個、1 = 必ず、0 = 起こらない）
+	#One dragon egg given by an event in this many is an albino egg (5 = about one in 5; 1 = always; 0 = never).
+	#Range: 0 ~ 1000000
+	albinoEventEggOneIn = 5
+	#ゲーム内の100日のうち、ニンブラス（山のような竜）が現れる日数。天気は関係なし（前回から3日間は現れない。0 = 現れない）
+	#Of a hundred days in the world, how many bring Nimbrath, the dragon as large as a mountain, in any weather (never within three days of the last time; 0 = never).
+	#Range: 0 ~ 100
+	nimbrathDaysInHundred = 8
+	#ニンブラスの背に乗っていられる時間（分）。最後の1分で急降下します
+	#How many minutes one may stay on Nimbrath's back; in the last of them it dives.
+	#Range: 3 ~ 60
+	nimbrathRideMinutes = 15
+	#花の咲くバイオームで一晩を過ごしたとき、サウザンドウィング（千の蝶の竜）が集まってくる確率（％、0 = 現れない）
+	#The chance in percent that a Thousandwing, the dragon made of butterflies, gathers in a night spent in a biome of flowers (0 = never).
+	#Range: 0 ~ 100
+	thousandwingNightPercent = 60
+	#森で一晩を過ごしたとき、赤い鳥居の列が現れ、九尾が待っている確率（％、0 = 現れない）
+	#The chance in percent that a row of red gates stands in the forest in a night spent there, and that the Nine-Tails waits at its end (0 = never).
+	#Range: 0 ~ 100
+	ninetailsNightPercent = 25
+	#ヴェスパーが討たれるか解き放たれてから、同じ場所で別のヴェスパーが眠るまでの日数（0 = 戻らない）
+	#How many days after a Vesper was killed or set free another one sleeps in the same place (0 = never).
+	#Range: 0 ~ 1000
+	vesperDays = 8
+	#アマニタの島の大きなキノコの輪の中で、きのこの竜アマニタが眠っている確率（％、0 = いない）
+	#The chance in percent that an Amanita sleeps in the ring of great mushrooms on its island (0 = never).
+	#Range: 0 ~ 100
+	amanitaIslePercent = 100
+	#歌舞伎の芝居小屋で、役者の竜「隈取」が花をもらってから次の公演までの日数（0 = 公演なし）
+	#How many days after he was given a flower Kumadori plays in his theatre again (0 = he never plays).
+	#Range: 0 ~ 1000
+	kumadoriDays = 4
+	#大百足が討たれてから、ふたたび山を下りてくるまでの日数（0 = 下りてこない）
+	#How many days after it was slain the great centipede comes down its mountain again (0 = never).
+	#Range: 0 ~ 1000
+	omukadeDays = 6
+	#天狗が頭を下げて飛び去ってから、ふたたび柱の上に立つまでの日数（0 = 戻らない）
+	#How many days after he has bowed and flown away the tengu stands on his pole again (0 = never).
+	#Range: 0 ~ 1000
+	tenguDays = 5
+	#大晦日の催し：true = 12月31日と1月1日の夜、花火の竜ハナビが空で花火を見せ、番号つきの卵を残していきます
+	#New Year's Eve: true = on the 31st of December and the 1st of January the Hanabi, the dragon of fireworks, flies its show over the players at night and leaves each a numbered egg.
+	silvesterEvent = true
+	#このModの野生のドラゴンと孵化するドラゴンのうち、いつもと違う色（どの種にも3色）になる割合（％）（60 = 100頭に60頭、0 = いつもの色だけ）
+	#Of a hundred of this mod's dragons, wild or hatched, how many come in one of their three other colours (60; 0 = only their usual one).
+	#Range: 0 ~ 100
+	dragonColoursPercent = 60
+	#ドラゴンの性格：true = 手なずけたドラゴンとシーサーペントは、いつ眠り、休み、歩き回り、主のそばにいるかを自分で決めます。
+	#false = Ice and Fire の通常の動作に戻ります（命令したとおりに、座る・うろつく・ついてくる）。
+	#Dragon personalities: true = tame dragons and sea serpents decide for themselves when to sleep, rest, roam or stay near you.
+	#false = they only do what you order, as in plain Ice and Fire.
+	dragonPersonalities = true
+

@@ -1,0 +1,31 @@
+
+[Breeding]
+	#Chance (0.0 to 1.0) of two vanilla Ice and Fire Fire Dragons producing a Magma Dragon egg upon breeding.
+	#Range: 0.0 ~ 1.0
+	magmaBreedingChance = 0.1
+	#Chance (0.0 to 1.0) of two vanilla Ice and Fire Lightning Dragons producing a Pikachu Dragon egg upon breeding.
+	#Range: 0.0 ~ 1.0
+	pikachuBreedingChance = 0.1
+	#Chance (0.0 to 1.0) of two vanilla Ice and Fire Fire Dragons (or Fire and Magma) producing a Charizard Dragon egg upon breeding (Default: 0.10 = 10%).
+	#Range: 0.0 ~ 1.0
+	charizardBreedingChance = 0.1
+	#Chance (0.0 to 1.0) of two vanilla Ice and Fire Ice Dragons producing an Articuno Dragon egg upon breeding (Default: 0.10 = 10%).
+	#Range: 0.0 ~ 1.0
+	articunoBreedingChance = 0.1
+
+[Eggs]
+	#Time in ticks required for a hybrid dragon egg to hatch under proper environmental conditions (1200 ticks = 60 seconds).
+	#Range: 20 ~ 72000
+	eggHatchTicks = 1200
+
+[Dragons]
+	#Health multiplier applied to all hybrid dragons.
+	#Range: 0.1 ~ 10.0
+	dragonHealthMultiplier = 1.0
+	#Attack damage multiplier applied to all hybrid dragons.
+	#Range: 0.1 ~ 10.0
+	dragonAttackMultiplier = 1.0
+	#Maximum growth stage for Apex Dragons (default: 7).
+	#Range: 5 ~ 10
+	apexMaxStage = 7
+

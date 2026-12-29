@@ -1,0 +1,250 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lendas"
+	group: ""
+	icon: "legendary_monsters:ancient_spike"
+	id: "38CD6E5B7691A7BE"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Primeira caçada do Legendary Monsters. Explore biomas vegetados e avance de escudo levantado ao encontrar o Mossy Golem. Use o JEI para conferir os usos dos itens da caça."
+				""
+				"Pré-requisitos: Primeira expedição"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "legendary_monsters:totem_of_moss"
+			id: "25A1F786879DB470"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "3F02FF708B792EA2"
+					item: "legendary_monsters:totem_of_moss"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "36FB3438EB92E484"
+					item: "irons_spellbooks:greater_healing_potion"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "legendary_monsters:mossy_golem"
+				id: "61F220710C5DE1AD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O guardião de musgo"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36BFBAC9A0F30A35"]
+			description: [
+				"Consulte as receitas do Ancient Detonator e procure pistas no deserto. A recompensa inclui um cabo de âncora extra e fragmentos de arenito para aproveitar na fabricação."
+				""
+				"Pré-requisitos: O guardião de musgo · O primeiro Dragonsteel"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "legendary_monsters:anchor_handle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "03B0A5E9AB7B78B4"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2AD73CE9D1FDB0B7"
+					item: {
+						Count: 1
+						id: "legendary_monsters:anchor_handle"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "55C349BEF6FCCE17"
+					item: "legendary_monsters:ancient_sandstone_shard"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "legendary_monsters:ancient_guardian"
+				id: "3D2DF60B32726C44"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Guardião Ancestral"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03B0A5E9AB7B78B4"]
+			description: [
+				"Prepare Queda Suave, ataques à distância e um caminho de retorno antes de enfrentar Cumulonimbus. A recompensa inclui as botas atmosféricas e runas de ar."
+				""
+				"Pré-requisitos: O Guardião Ancestral"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "legendary_monsters:atmospheric_boots"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "14BC5C08CF83E3A0"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "765E8AAEE8DCD247"
+					item: {
+						Count: 1
+						id: "legendary_monsters:atmospheric_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "146F04868E9AEE94"
+					item: "legendary_monsters:air_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "legendary_monsters:cloud_golem"
+				id: "51C2FB6511A7B3E5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A batalha de Cumulonimbus"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DB33E56448C1132"]
+			description: [
+				"Enfrente o Possessed Paladin com equipamento de alto nível. Use as janelas entre ataques; a espada da recompensa permite aparar e contra-atacar."
+				""
+				"Pré-requisitos: A batalha de Cumulonimbus · A arena de Ignis"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "legendary_monsters:soul_great_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5C975C33A2FED579"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2BDF263D37FFE255"
+					item: {
+						Count: 1
+						id: "legendary_monsters:soul_great_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4D027982041BF1AF"
+					item: "legendary_monsters:corrupted_soul"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				id: "6BD4829709CAA072"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O último juramento do paladino"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C975C33A2FED579"]
+			description: [
+				"Traga cura, mobilidade e um caminho de retorno. Examine no JEI as receitas ligadas aos fragmentos de portal e ao equipamento Annihilator. Esta é a última caçada deste capítulo."
+				""
+				"Pré-requisitos: O último juramento do paladino · O dragão do End"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "legendary_monsters:portal_shard"
+			id: "5AEE41319A92481D"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 3
+					id: "3FFB9326EE5EEF74"
+					item: "legendary_monsters:portal_shard"
+					type: "item"
+				}
+				{
+					id: "46513956C540A68D"
+					item: {
+						Count: 1
+						id: "legendary_monsters:annihilator_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "744AE3F7109D3F53"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "legendary_monsters:the_obliterator"
+				id: "246B2D22C5405E86"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Obliterator"
+			x: 8.8d
+			y: 0.0d
+		}
+	]
+	title: "Caçadas lendárias"
+}

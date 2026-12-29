@@ -1,0 +1,259 @@
+
+[general]
+	#Range: 1.0 ~ 1000000.0
+	maxHealth = 600.0
+	#Range: 1.0 ~ 10000.0
+	attackDamage = 13.33
+	#Range: 0.0 ~ 100.0
+	armor = 12.0
+	#Range: 0.01 ~ 10.0
+	movementSpeed = 0.35
+	#Range: 0.0 ~ 1.0
+	knockbackResistance = 1.0
+	#Range: 10.0 ~ 1000.0
+	targetingRange = 100.0
+	#Range: 0 ~ 1000000
+	xpReward = 1000
+	#Range: 0.0 ~ 100000.0
+	naturalHealAmount = 50.0
+	#Range: 0.0 ~ 100000.0
+	damageCap = 30.0
+	#Range: 0 ~ 100
+	customIFrameDuration = 0
+
+[phase]
+	#Range: 0.001 ~ 0.99
+	phase2HealthThreshold = 0.01
+	#Range: 1 ~ 1200
+	phase2DrainInterval = 20
+	#Range: 0.0 ~ 1.0
+	phase2DrainPercent = 0.01
+	#Range: 0.01 ~ 0.99
+	halfHpThreshold = 0.5
+
+[cooldowns]
+	#Range: 0 ~ 12000
+	jabCooldown = 60
+	#Range: 0 ~ 12000
+	dashCooldown = 160
+	#Range: 0 ~ 12000
+	jumpCooldown = 260
+	#Range: 0 ~ 12000
+	catchCooldown = 400
+	#Range: 0 ~ 12000
+	overheadCooldown = 200
+	#Range: 0 ~ 72000
+	guardCooldown = 1200
+	#Range: 0 ~ 72000
+	ultCooldown = 1200
+
+[combat]
+
+	[combat.jab]
+		#Range: 0.0 ~ 100.0
+		damageMult1 = 0.67
+		#Range: 0.0 ~ 100.0
+		damageMult2 = 0.67
+		#Range: 0.0 ~ 100.0
+		damageMult3 = 1.33
+		#Range: 0.0 ~ 10.0
+		knockback1 = 0.4
+		#Range: 0.0 ~ 10.0
+		knockback2 = 0.4
+		#Range: 0.0 ~ 10.0
+		knockback3 = 0.8
+
+	[combat.uppercut]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.2
+		#Range: 0.0 ~ 10.0
+		knockback = 0.55
+		#Range: 0.0 ~ 20.0
+		verticalImpulse = 1.8
+		#Range: 0.0 ~ 100.0
+		horizDamageMult = 1.0
+		#Range: 0.0 ~ 10.0
+		horizKnockback = 1.1
+		#Range: 0.0 ~ 100.0
+		vertDamageMult = 1.33
+		#Range: 0.0 ~ 10.0
+		vertKnockback = 0.15
+
+	[combat.charge_shockwave]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.67
+		#Range: 0.0 ~ 10.0
+		knockback = 1.5
+
+	[combat.power_slam]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.33
+		#Range: 0.0 ~ 10.0
+		knockback = 1.2
+
+	[combat.catch]
+		#Range: 0.0 ~ 10000.0
+		damage1 = 6.67
+		#Range: 0.0 ~ 10000.0
+		damage2 = 6.67
+		#Range: 0.0 ~ 10000.0
+		damage3 = 10.0
+		#Range: 0.0 ~ 10000.0
+		damageFinal = 13.33
+
+	[combat.dash_upper]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.67
+		#Range: 0.0 ~ 10.0
+		knockback = 0.3
+		#Range: 0 ~ 1200
+		slowdownTicks = 40
+		#Range: 0 ~ 255
+		slowdownLevel = 2
+
+	[combat.guard_counter]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.33
+		#Range: 0.0 ~ 10.0
+		knockback = 1.5
+
+	[combat.jab_ex]
+		#Range: 0.0 ~ 100.0
+		damage1 = 1.0
+		#Range: 0.0 ~ 10.0
+		knockback1 = 0.5
+		#Range: 0.0 ~ 100.0
+		damage2 = 1.67
+		#Range: 0.0 ~ 10.0
+		knockback2 = 1.0
+
+	[combat.overhead]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.67
+		#Range: 0.0 ~ 10.0
+		knockback = 1.5
+
+	[combat.jump_land]
+		#Range: 0.0 ~ 100.0
+		damageMult = 1.67
+		#Range: 0.0 ~ 10.0
+		knockback = 1.6
+
+	[combat.ultracharge]
+		#Range: 0.0 ~ 100.0
+		areaDamageMult = 2.33
+		#Range: 0.0 ~ 100.0
+		areaKnockback = 4.0
+
+	[combat.combo_rush]
+		#Range: 0.0 ~ 100.0
+		rush1Jab1Damage = 1.0
+		#Range: 0.0 ~ 10.0
+		rush1Jab1Knockback = 0.5
+		#Range: 0.0 ~ 100.0
+		rush1Jab2Damage = 1.67
+		#Range: 0.0 ~ 10.0
+		rush1Jab2Knockback = 1.0
+		#Range: 0.0 ~ 100.0
+		rush2Damage = 1.0
+		#Range: 0.0 ~ 10.0
+		rush2Knockback = 1.1
+		#Range: 0.0 ~ 100.0
+		rush3Damage = 1.67
+		#Range: 0.0 ~ 10.0
+		rush3Knockback = 1.5
+
+	[combat.dash_attack_combo]
+		#Range: 0.0 ~ 100.0
+		hit1Damage = 1.0
+		#Range: 0.0 ~ 10.0
+		hit1Knockback = 0.4
+		#Range: 0.0 ~ 100.0
+		hit2Damage = 1.2
+		#Range: 0.0 ~ 10.0
+		hit2Knockback = 0.4
+		#Range: 0.0 ~ 100.0
+		hit3Damage = 1.67
+		#Range: 0.0 ~ 10.0
+		hit3Knockback = 1.2
+
+[guard]
+	#Range: 1 ~ 1000
+	maxAxeHits = 3
+	#Range: 1.0 ~ 100000.0
+	maxDamagePlayer = 120.0
+	#Range: 1.0 ~ 100000.0
+	maxDamageNonPlayer = 400.0
+
+[debuff]
+	#Range: 1.0 ~ 1000.0
+	range = 50.0
+	#Range: -1.0 ~ 0.0
+	armorLevel1 = -0.2
+	#Range: -1.0 ~ 0.0
+	armorLevel2 = -0.45
+	#Range: -1.0 ~ 0.0
+	armorLevel3 = -0.75
+	#Range: -1.0 ~ 0.0
+	toughnessLevel2 = -0.2
+	#Range: -1.0 ~ 0.0
+	toughnessLevel3 = -0.4
+
+[heal_block]
+	#Range: 0 ~ 72000
+	durationTicks = 120
+	#Range: 0.0 ~ 1.0
+	reductionRate = 0.4
+
+[ai]
+	#Range: 0.0 ~ 1000.0
+	dashMinDistance = 8.0
+	#Range: 1.0 ~ 1000.0
+	dashMaxDistance = 35.0
+	#Range: 0.0 ~ 1.0
+	dashChanceNear = 0.22
+	#Range: 0.0 ~ 1.0
+	dashChanceFar = 0.35
+	#Range: 0.0 ~ 1000.0
+	jumpMinDistance = 5.0
+	#Range: 1.0 ~ 1000.0
+	jumpMaxDistance = 24.0
+	#Range: 0.0 ~ 1.0
+	jumpChanceNear = 0.12
+	#Range: 0.0 ~ 1.0
+	jumpChanceFar = 0.25
+	#Range: 0.0 ~ 1.0
+	ultrachargeChance = 0.05
+	#Range: 0 ~ 10000
+	catchMinAttacks = 10
+	#Range: 0 ~ 10000
+	powerSlamForceAttacks = 6
+	#Range: 0 ~ 10000
+	overheadForceAttacks = 8
+	#Range: 1 ~ 100
+	jabExComboCount = 2
+	#Range: 1.0 ~ 100000.0
+	recentDamageGuardThreshold = 200.0
+	#Range: 0 ~ 12000
+	targetShieldingThreshold = 60
+
+[flame_strike]
+	#Range: 0.0 ~ 10000.0
+	damage = 4.53
+	#Range: 0.0 ~ 10000.0
+	hpDamage = 4.0
+	#Range: 0.0 ~ 10000.0
+	soulDamage = 3.33
+	#Range: 0.0 ~ 10000.0
+	soulHpDamage = 2.0
+	#Range: 0.0 ~ 100000.0
+	tectonicWavePhase0Damage = 18.0
+	#Range: 0.0 ~ 100000.0
+	tectonicWavePhase1Damage = 24.0
+	#Range: 0.0 ~ 100000.0
+	tectonicWavePhase2Damage = 32.0
+	#Range: 0.0 ~ 100000.0
+	phase2AreaBurstDamage = 25.0
+	#Range: 0.0 ~ 1000.0
+	dashBlinkDistance = 3.5
+

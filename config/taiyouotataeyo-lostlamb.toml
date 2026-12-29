@@ -1,0 +1,77 @@
+
+#The rare encounter: a wild wolf raising a Lost Lamb.
+[encounter]
+	#Whether new encounters can appear at all. Existing pairs are never touched.
+	enabled = true
+	#Chance for each naturally spawned wild wolf to be the guardian of a Lost Lamb.
+	#Wolves come in packs of about four, so the chance per pack is roughly four times this. 0.006 = about one pack in forty.
+	#Range: 0.0 ~ 1.0
+	chancePerWolf = 0.006
+	#At least this many Minecraft days pass between two encounters in the same dimension.
+	#Range: 0.0 ~ 10000.0
+	minDaysBetween = 3.0
+	#No new encounter within this many blocks of an existing lamb or grown ram.
+	#Range: 0 ~ 4096
+	minDistance = 256
+	#Remote places only: no encounter if more than this many other animals (wolves not counted) are within 24 blocks.
+	#Range: 0 ~ 1000
+	maxNearbyAnimals = 6
+
+#Where: biomes in the tag taiyouotataeyo:lost_lamb_encounter (forests, taigas, mountains). Change it with a datapack.
+#Lost Lambs among sheep: born to a ewe, they keep to her until they stray; then a wolf or a player may find them.
+[sheep]
+	#Chance for each naturally spawned wild sheep to have a Lost Lamb at her side. 0.002 = about one flock in 125.
+	#Range: 0.0 ~ 1.0
+	chancePerSheep = 0.002
+	#Chance that the lamb two sheep have is a Lost Lamb.
+	#Range: 0.0 ~ 1.0
+	birthChance = 0.05
+	#On average, how many Minecraft days such a lamb stays with its mother before it strays and is lost (0 = it never strays).
+	#Range: 0.0 ~ 10000.0
+	daysUntilLost = 1.0
+	#Chance that a handful of wheat wins a lost lamb over (a hay bale always does).
+	#Range: 0.0 ~ 1.0
+	tameChance = 0.33
+
+#Growing up.
+[growth]
+	#Minecraft days from newborn lamb to grown ram (three equal stages). A sheep needs one day.
+	#Range: 0.05 ~ 10000.0
+	daysToAdult = 12.0
+	#How fast a lamb grows while it is alone - no wolf of its own, mother or owner near (1 = as fast as with them, 0 = not at all).
+	#Range: 0.0 ~ 1.0
+	growthWithoutGuardian = 0.25
+
+#The Shepherd Wolf (what the wild wolf becomes when it takes the lamb in).
+[guardian]
+	#The wolf attacks whatever threatens its companion within this many blocks of it.
+	#Range: 4.0 ~ 64.0
+	protectRange = 16.0
+	#How far the two let each other get before one goes after the other (blocks).
+	#Range: 2.0 ~ 32.0
+	followDistance = 6.0
+	#Health of the Shepherd Wolf (a wild wolf has 8).
+	#Range: 1.0 ~ 2048.0
+	health = 24.0
+	#Damage of its bite (a wild wolf does 2).
+	#Range: 0.0 ~ 2048.0
+	attackDamage = 6.0
+
+#The grown ram.
+[adult]
+	#Range: 1.0 ~ 2048.0
+	health = 60.0
+	#Damage of its horn blow.
+	#Range: 0.0 ~ 2048.0
+	attackDamage = 9.0
+	#Movement speed (a sheep has 0.23).
+	#Range: 0.05 ~ 2.0
+	movementSpeed = 0.3
+	#Range: 0.0 ~ 30.0
+	armor = 8.0
+	#Range: 0.0 ~ 1.0
+	knockbackResistance = 0.6
+	#A charge hits this many times harder than a horn blow.
+	#Range: 0.0 ~ 10.0
+	chargeMultiplier = 1.6
+

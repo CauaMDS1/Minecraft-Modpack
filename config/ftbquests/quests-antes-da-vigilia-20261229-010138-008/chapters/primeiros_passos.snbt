@@ -1,0 +1,241 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "primeiros_passos"
+	group: ""
+	icon: "minecraft:campfire"
+	id: "0E2D02C44DC1C86C"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Abra os capítulos para ver toda a jornada. O cadeado indica quais missões precisam ser concluídas primeiro."
+				"Pegue as recompensas pelo próprio livro. As tarefas de item reconhecem o inventário sem gastar os recursos. Para chefes, participe diretamente da derrota quando a missão estiver disponível."
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "minecraft:bread"
+			id: "60A42287F699F2FF"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 8
+					id: "253D19B45FA8C2C2"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "732A2951EED65546"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "0CAAF21E518C5EE6"
+				type: "checkmark"
+			}]
+			title: "O Livro da Aventura"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60A42287F699F2FF"]
+			description: [
+				"Monte um abrigo e equipe-se. No JEI, passe o mouse sobre um item e pressione R para ver a receita ou U para ver seus usos."
+				""
+				"Pré-requisitos: O Livro da Aventura"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "minecraft:crafting_table"
+			id: "7D9D392D6FEA9ABB"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 8
+					id: "766C2A275296E2A0"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6D064982A6E73B15"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "4636F1E41C8D923A"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+				{
+					id: "2C192C0FD2633B5B"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0B7CA6970DBF6AB4"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+			]
+			title: "Abrigo antes do anoitecer"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Um escudo protege durante a exploração. Equipe a mochila no slot de costas ou use-a segurando na mão. Separe comida, tochas e materiais de combate."
+				""
+				"Pré-requisitos: Abrigo antes do anoitecer"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3C0367359B92DEA5"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "680E10E09CFD14A6"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4ABC6410BB4DEA49"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "37ECE5C4D77C9C11"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E0578E881EE63AD"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Sobreviver ao primeiro combate"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C0367359B92DEA5"]
+			description: [
+				"Pressione K e use os dois pontos iniciais. Escolha magia, espada, arco ou defesa conforme sua arma. Derrote criaturas para ganhar experiência na árvore e volte ao menu para investir novos pontos."
+				"A caixa de verificação confirma que você abriu a árvore. As três derrotas são contadas pelo livro."
+				""
+				"Pré-requisitos: Sobreviver ao primeiro combate"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:mana_ring"
+			id: "05740215309E3E7F"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "427AAF0170D70C1D"
+					item: "irons_spellbooks:mana_ring"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "719F31D998499035"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "0C7B5430EE57BCCE"
+					type: "kill"
+					value: 3L
+				}
+				{
+					id: "03CF078C074AAFB1"
+					type: "checkmark"
+				}
+			]
+			title: "Caminhos da Aventura"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C0367359B92DEA5"]
+			description: [
+				"Pressione M para abrir o World Map e B para criar um ponto de referência. A Nature’s Compass procura biomas, e a Explorer’s Compass procura estruturas. Coloque a Waystone na base e interaja para ativá-la."
+				""
+				"Pré-requisitos: Sobreviver ao primeiro combate"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "naturescompass:naturescompass"
+			id: "1585A785534FBB49"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "236D1FDF85E02EAD"
+					item: "explorerscompass:explorerscompass"
+					type: "item"
+				}
+				{
+					id: "5BD19F968A3A31A6"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "5C2916000DE20B20"
+				item: "naturescompass:naturescompass"
+				type: "item"
+			}]
+			title: "Marque o caminho de volta"
+			x: 8.8d
+			y: 0.0d
+		}
+	]
+	title: "Primeiros passos"
+}

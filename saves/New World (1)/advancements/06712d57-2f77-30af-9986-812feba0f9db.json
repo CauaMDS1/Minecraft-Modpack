@@ -1,0 +1,259 @@
+{
+  "explorerscompass:explorers_compass_cracked_stone_bricks": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_log": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_sapling": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:repair_explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:repair_natures_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-28 23:09:39 -0300"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/root": {
+    "criteria": {
+      "tick": "2026-12-28 23:11:13 -0300"
+    },
+    "done": true
+  },
+  "waterdragons:inf_expansion": {
+    "criteria": {
+      "tick": "2026-12-28 23:11:13 -0300"
+    },
+    "done": true
+  },
+  "dungeons_arise:wda_root": {
+    "criteria": {
+      "WDA": "2026-12-28 23:11:13 -0300"
+    },
+    "done": true
+  },
+  "yungscavebiomes:root": {
+    "criteria": {
+      "always": "2026-12-28 23:11:13 -0300"
+    },
+    "done": true
+  },
+  "iaf_hybrids:root": {
+    "criteria": {
+      "tick": "2026-12-28 23:11:13 -0300"
+    },
+    "done": true
+  },
+  "betterdungeons:root": {
+    "criteria": {
+      "always": "2026-12-28 23:11:13 -0300"
+    },
+    "done": true
+  },
+  "hexcasting:grant_patchi_book": {
+    "criteria": {
+      "tick": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "darkdoppelganger:root": {
+    "criteria": {
+      "get_scroll": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "betterdeserttemples:root": {
+    "criteria": {
+      "always": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "traveloptics:root": {
+    "criteria": {
+      "custom_test_name": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "cataclysm:root": {
+    "criteria": {
+      "custom_test_name": "2026-12-28 23:11:14 -0300"
+    },
+    "done": true
+  },
+  "regions_unexplored:regions_explored": {
+    "criteria": {
+      "pine_taiga": "2026-12-28 23:14:06 -0300",
+      "blackwood_taiga": "2026-12-28 23:24:10 -0300",
+      "mountains": "2026-12-29 15:29:41 -0300",
+      "temperate_grove": "2026-12-28 23:11:17 -0300",
+      "pine_slopes": "2026-12-29 15:29:39 -0300",
+      "golden_boreal_taiga": "2026-12-29 15:29:36 -0300"
+    },
+    "done": false
+  },
+  "regions_unexplored:pioneer": {
+    "criteria": {
+      "pine_taiga": "2026-12-28 23:14:06 -0300",
+      "blackwood_taiga": "2026-12-28 23:24:10 -0300",
+      "mountains": "2026-12-29 15:29:41 -0300",
+      "temperate_grove": "2026-12-28 23:11:17 -0300",
+      "pine_slopes": "2026-12-29 15:29:39 -0300",
+      "golden_boreal_taiga": "2026-12-29 15:29:36 -0300"
+    },
+    "done": false
+  },
+  "regions_unexplored:parent": {
+    "criteria": {
+      "load_in_world": "2026-12-28 23:11:17 -0300"
+    },
+    "done": true
+  },
+  "taiyouotataeyo:the_ride_never_dies": {
+    "criteria": {
+      "joined": "2026-12-28 23:11:33 -0300"
+    },
+    "done": true
+  },
+  "taiyouotataeyo:discover/ember_bloom": {
+    "criteria": {
+      "b": "2026-12-28 23:14:09 -0300"
+    },
+    "done": true
+  },
+  "taiyouotataeyo:discover/elder_template": {
+    "criteria": {
+      "elder_upgrade_template": "2026-12-28 23:16:08 -0300"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/tame_an_animal": {
+    "criteria": {
+      "tamed_animal": "2026-12-28 23:20:52 -0300"
+    },
+    "done": true
+  },
+  "dragonvariants:ultimate_dragonlord": {
+    "criteria": {
+      "gray_ashen": "2026-12-28 23:20:54 -0300"
+    },
+    "done": false
+  },
+  "taiyouotataeyo:discover/first_ride": {
+    "criteria": {
+      "ride": "2026-12-28 23:20:57 -0300"
+    },
+    "done": true
+  },
+  "taiyouotataeyo:discover/sky_and_sea": {
+    "criteria": {
+      "sky": "2026-12-28 23:20:57 -0300"
+    },
+    "done": false
+  },
+  "taiyouotataeyo:discover/grown": {
+    "criteria": {
+      "grown": "2026-12-28 23:20:58 -0300"
+    },
+    "done": true
+  },
+  "taiyouotataeyo:discover/first_bond": {
+    "criteria": {
+      "bond": "2026-12-28 23:20:58 -0300"
+    },
+    "done": true
+  },
+  "minecraft:story/smelt_iron": {
+    "criteria": {
+      "iron": "2026-12-28 23:22:27 -0300"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_diamond": {
+    "criteria": {
+      "diamond": "2026-12-28 23:22:28 -0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:dark_forest": "2026-12-28 23:22:29 -0300"
+    },
+    "done": false
+  },
+  "dnmmod:root": {
+    "criteria": {
+      "requirement": "2026-12-28 23:23:41 -0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-12-28 23:23:41 -0300"
+    },
+    "done": true
+  },
+  "legendary_monsters:end_root": {
+    "criteria": {
+      "custom_test_name": "2026-12-29 00:30:21 -0300"
+    },
+    "done": true
+  },
+  "legendary_monsters:legendary_monsters_root": {
+    "criteria": {
+      "custom_test_name": "2026-12-29 00:30:21 -0300"
+    },
+    "done": true
+  },
+  "legendary_monsters:nether_root": {
+    "criteria": {
+      "custom_test_name": "2026-12-29 00:30:21 -0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

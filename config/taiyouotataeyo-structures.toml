@@ -1,0 +1,219 @@
+
+#サンナンのドラゴン - 構造物。このMODのすべての構造物。
+#enabled = false：生成されません。
+#chance = 候補地のうち、実際に生成される割合（1.0 = すべて、0.5 = 半分、0.0 = なし）- 低いほどまれになります。
+#変更はその後に生成されるチャンクにのみ反映されます。ゲーム内でも変更できます：MOD - サンナンのドラゴン - 設定。
+[structures]
+
+	#以下のすべての構造物に一度に適用されます
+	[structures.all_structures]
+		#false = このMODの構造物はひとつも生成されません
+		enabled = true
+		#すべての構造物の確率に掛けられます（0.5 = すべて半分の頻度に）
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#クリムゾンクローの洞窟
+	[structures.cave_crimsonclaw]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#クリムゾンクローの巣
+	[structures.roost_crimsonclaw]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#パープライズドの洞窟
+	[structures.cave_purpelized]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#パープライズドの巣
+	[structures.roost_purpelized]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#マグマリーパーの洞窟
+	[structures.cave_magma_reaper]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#マグマリーパーの巣
+	[structures.roost_magma_reaper]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ルビードラゴンの洞窟
+	[structures.cave_ruby]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ルビードラゴンの巣
+	[structures.roost_ruby]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ブラッドストームの洞窟（地下、ステージ5のブラッドストーム）
+	[structures.cave_bloodstorm]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#サウンドドラゴンの水晶洞窟
+	[structures.cave_sound]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#トリプルラッシュの巣窟
+	[structures.cave_triplelash]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#鏡の湖（ミラーミア）
+	[structures.mirror_lake]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ヴェスパーが眠る場所（とても大きな洞窟、張り出した岩、巨大な古木）
+	[structures.vesper_roost]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#歌舞伎の芝居小屋（隈取）
+	[structures.kabuki_theatre]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#大百足の山
+	[structures.omukade_mountain]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#天狗の門
+	[structures.tengu_gate]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#リフトウィングの山頂の巣
+	[structures.aerie_riftwing]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#エーテルゲイルの空の岩礁
+	[structures.skyreef_aethergale]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#各エンバーブルームの中心にあるエンバーグールの巣の木
+	[structures.emberbloom_emberghoul]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#スターワームの流星クレーター
+	[structures.crater_starwyrm]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#各毒の荒野の中心にあるトキシックナイトメアの汚泥クレーター
+	[structures.wastes_toxic]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#深紅の領域5つに1つの中心にあるヴァルカス卿の深紅の城
+	[structures.crimson_castle]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#フロストベインの氷の城塞
+	[structures.citadel_frostbane]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ドレッド城（非常にまれ、平らな平原に出現）
+	[structures.dread_castle]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ヴァイオレットプルームワームの群生地（一部の紫の窪地の洞窟バイオーム内）
+	[structures.hollow_plumed]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ダスクレイスの迷宮
+	[structures.cave_duskwraith]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#アースドラゴンの草に覆われた洞窟
+	[structures.cave_earth]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#苔むしたアースドラゴンの洞窟
+	[structures.cave_mossy]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#ブルームアースドラゴンの洞窟
+	[structures.cave_bloom]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#アースドラゴンの地上の巣
+	[structures.nest_earth]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#吸血鬼の集会所
+	[structures.vampire_coven]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#スフィンクスドラゴンの大ピラミッド（砂漠）
+	[structures.great_pyramid]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#フリムフォークの村
+	[structures.hrim_village]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+
+	#東洋ドラゴンの天空の聖域
+	[structures.celestial_sanctuary]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		chance = 1.0
+

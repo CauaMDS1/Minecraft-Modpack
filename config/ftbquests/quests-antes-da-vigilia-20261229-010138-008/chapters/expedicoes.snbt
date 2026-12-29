@@ -1,0 +1,253 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "expedicoes"
+	group: ""
+	icon: "explorerscompass:explorerscompass"
+	id: "483D9F9441C28A45"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Localize uma masmorra do YUNG ou uma torre do When Dungeons Arise. Marque a entrada, faça uma rota de fuga e traga o saque de volta. Use a caixa de verificação após a expedição."
+				""
+				"Pré-requisitos: Marque o caminho de volta · Da tinta ao feitiço"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "waystones:warp_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "67481D66A062FF43"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "42644CBC18250A3F"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "33FFE9B7631F9B7A"
+					item: "irons_spellbooks:greater_healing_potion"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					entity: "minecraft:spider"
+					id: "0968B7E90102A036"
+					type: "kill"
+					value: 4L
+				}
+				{
+					id: "14E3E1F5FED48973"
+					type: "checkmark"
+				}
+			]
+			title: "Primeira expedição"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Use a Nature’s Compass para visitar um bioma de Regions Unexplored, como Maple Forest. Marque uma rota navegável no World Map e compare a vegetação com a da sua base."
+				""
+				"Pré-requisitos: Marque o caminho de volta"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "waystones:waystone"
+			id: "1824ED6BFD132C8E"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 2
+					id: "0D3DAE69D96C0467"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "13F087C528317920"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "75F451403585A81B"
+				type: "checkmark"
+			}]
+			title: "Um mundo de biomas"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Procure o Tainted Temple de Dungeons and Minecraft. Enfrente o Defiled Wizard e examine o saque. Algumas magias desse addon exigem componentes no inventário."
+				""
+				"Pré-requisitos: Primeira expedição · Especialize seu equipamento"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:epic_ink"
+			id: "1D3568C96BF42C07"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 2
+					id: "1B0D923DB605503B"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					id: "7828888FD88E947D"
+					item: "dnmmod:tainted_staff"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "dnmmod:defiled_wizard"
+				id: "0BC4A3A996B952FC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O templo corrompido"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Faça o portal do Nether. Leve blocos, coloque uma Waystone em um local protegido e fotografe ou marque no mapa o caminho de volta antes de explorar fortalezas."
+				""
+				"Pré-requisitos: Primeira expedição"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:fireward_ring"
+			id: "0DCD6A66306946AD"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6805EC4B657998A3"
+					item: "irons_spellbooks:fireward_ring"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "43C6CAB2077226E0"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				advancement: "minecraft:story/enter_the_nether"
+				criterion: ""
+				id: "02C2A142DC51A04F"
+				type: "advancement"
+			}]
+			title: "Uma passagem para o Nether"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DCD6A66306946AD"]
+			description: [
+				"Cace esqueletos Wither nas fortalezas reformuladas pelo YUNG. Monte o Wither com quatro blocos de areia das almas e três crânios em uma arena longe da base. Guarde a Estrela do Nether para despertar o Harbinger."
+				""
+				"Pré-requisitos: Uma passagem para o Nether · Especialize seu equipamento"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:mech_eye"
+			id: "54EC1EA329B97E5F"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "3DC850E1DF649136"
+					item: "cataclysm:mech_eye"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5859F94436014A26"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "2051A347D5623828"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A Estrela do Nether"
+			x: 8.8d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Use a Explorer’s Compass para procurar o templo do Caranguejo de Ametista em cavernas exuberantes. Recorra ao Cataclysmic Crab Spawn se já tiver o item de invocação."
+				""
+				"Pré-requisitos: Primeira expedição"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:amethyst_crab_shell"
+			id: "6B3C8BE23BB968A2"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "0560752DCD6A4C00"
+					item: "cataclysm:amethyst_crab_shell"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22BF126A567560C8"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:amethyst_crab"
+				id: "2BA6F788746E712F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Casco de ametista"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	title: "A estrada e as ruínas"
+}

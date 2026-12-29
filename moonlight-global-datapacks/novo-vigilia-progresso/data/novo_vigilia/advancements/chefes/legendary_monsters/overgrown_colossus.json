@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "vitoria": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "legendary_monsters:overgrown_colossus"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "novo_vigilia:xp/chefes/legendary_monsters/overgrown_colossus"
+  }
+}

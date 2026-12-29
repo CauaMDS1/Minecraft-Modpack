@@ -1,0 +1,1568 @@
+{
+  "inicio": {
+    "definition": "inicio",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "reservatorio": {
+    "definition": "reservatorio",
+    "x": 62,
+    "y": -91
+  },
+  "fluxo": {
+    "definition": "fluxo",
+    "x": 97,
+    "y": -143
+  },
+  "dominio": {
+    "definition": "dominio",
+    "x": 133,
+    "y": -195
+  },
+  "arquimago": {
+    "definition": "arquimago",
+    "x": 168,
+    "y": -247
+  },
+  "golpe": {
+    "definition": "golpe",
+    "x": 0,
+    "y": 105
+  },
+  "cadencia": {
+    "definition": "cadencia",
+    "x": 0,
+    "y": 165
+  },
+  "lamina": {
+    "definition": "lamina",
+    "x": 0,
+    "y": 225
+  },
+  "duelista": {
+    "definition": "duelista",
+    "x": 0,
+    "y": 285
+  },
+  "arqueiro": {
+    "definition": "arqueiro",
+    "x": 107,
+    "y": 52
+  },
+  "corda": {
+    "definition": "corda",
+    "x": 169,
+    "y": 82
+  },
+  "batedor": {
+    "definition": "batedor",
+    "x": 230,
+    "y": 112
+  },
+  "atirador": {
+    "definition": "atirador",
+    "x": 291,
+    "y": 142
+  },
+  "vigor": {
+    "definition": "vigor",
+    "x": -62,
+    "y": 91
+  },
+  "armadura": {
+    "definition": "armadura",
+    "x": -97,
+    "y": 143
+  },
+  "veterano": {
+    "definition": "veterano",
+    "x": -133,
+    "y": 195
+  },
+  "guardiao": {
+    "definition": "guardiao",
+    "x": -168,
+    "y": 247
+  },
+  "precisao": {
+    "definition": "precisao",
+    "x": -107,
+    "y": -53
+  },
+  "ponto_fraco": {
+    "definition": "ponto_fraco",
+    "x": -169,
+    "y": -83
+  },
+  "pericia": {
+    "definition": "pericia",
+    "x": -230,
+    "y": -113
+  },
+  "circulo_passo": {
+    "definition": "circulo_passo",
+    "x": 90,
+    "y": -211
+  },
+  "circulo_gesto": {
+    "definition": "circulo_gesto",
+    "x": 124,
+    "y": -262
+  },
+  "circulo_recarga": {
+    "definition": "circulo_recarga",
+    "x": 159,
+    "y": -314
+  },
+  "circulo_vinculo": {
+    "definition": "circulo_vinculo",
+    "x": 206,
+    "y": -222
+  },
+  "circulo_legiao": {
+    "definition": "circulo_legiao",
+    "x": 241,
+    "y": -274
+  },
+  "circulo_folego": {
+    "definition": "circulo_folego",
+    "x": 204,
+    "y": -299
+  },
+  "circulo_mestre": {
+    "definition": "circulo_mestre",
+    "x": 239,
+    "y": -351
+  },
+  "lamina_passada": {
+    "definition": "lamina_passada",
+    "x": 47,
+    "y": 221
+  },
+  "lamina_compasso": {
+    "definition": "lamina_compasso",
+    "x": 47,
+    "y": 280
+  },
+  "lamina_resposta": {
+    "definition": "lamina_resposta",
+    "x": 47,
+    "y": 339
+  },
+  "lamina_fenda": {
+    "definition": "lamina_fenda",
+    "x": -47,
+    "y": 280
+  },
+  "lamina_cerco": {
+    "definition": "lamina_cerco",
+    "x": -47,
+    "y": 339
+  },
+  "lamina_sustento": {
+    "definition": "lamina_sustento",
+    "x": 0,
+    "y": 345
+  },
+  "lamina_mestre": {
+    "definition": "lamina_mestre",
+    "x": 0,
+    "y": 405
+  },
+  "farol_passada": {
+    "definition": "farol_passada",
+    "x": 249,
+    "y": 76
+  },
+  "farol_rapidez": {
+    "definition": "farol_rapidez",
+    "x": 310,
+    "y": 105
+  },
+  "farol_curta": {
+    "definition": "farol_curta",
+    "x": 370,
+    "y": 135
+  },
+  "farol_trajetoria": {
+    "definition": "farol_trajetoria",
+    "x": 263,
+    "y": 175
+  },
+  "farol_alcance": {
+    "definition": "farol_alcance",
+    "x": 323,
+    "y": 204
+  },
+  "farol_mira": {
+    "definition": "farol_mira",
+    "x": 353,
+    "y": 172
+  },
+  "farol_mestre": {
+    "definition": "farol_mestre",
+    "x": 414,
+    "y": 202
+  },
+  "muralha_firme": {
+    "definition": "muralha_firme",
+    "x": -90,
+    "y": 211
+  },
+  "muralha_placas": {
+    "definition": "muralha_placas",
+    "x": -124,
+    "y": 262
+  },
+  "muralha_ritual": {
+    "definition": "muralha_ritual",
+    "x": -159,
+    "y": 314
+  },
+  "muralha_renovo": {
+    "definition": "muralha_renovo",
+    "x": -206,
+    "y": 222
+  },
+  "muralha_recupero": {
+    "definition": "muralha_recupero",
+    "x": -241,
+    "y": 274
+  },
+  "muralha_baluarte": {
+    "definition": "muralha_baluarte",
+    "x": -204,
+    "y": 299
+  },
+  "muralha_mestre": {
+    "definition": "muralha_mestre",
+    "x": -239,
+    "y": 351
+  },
+  "critico_tempo": {
+    "definition": "critico_tempo",
+    "x": -310,
+    "y": -105
+  },
+  "critico_leitura": {
+    "definition": "critico_leitura",
+    "x": -202,
+    "y": -145
+  },
+  "critico_apice": {
+    "definition": "critico_apice",
+    "x": -291,
+    "y": -143
+  },
+  "viagem_ritmo": {
+    "definition": "viagem_ritmo",
+    "x": -124,
+    "y": 0
+  },
+  "viagem_mina": {
+    "definition": "viagem_mina",
+    "x": -261,
+    "y": 40
+  },
+  "viagem_saque": {
+    "definition": "viagem_saque",
+    "x": -261,
+    "y": -40
+  },
+  "viagem_refugio": {
+    "definition": "viagem_refugio",
+    "x": -330,
+    "y": 40
+  },
+  "viagem_guiar": {
+    "definition": "viagem_guiar",
+    "x": -330,
+    "y": -40
+  },
+  "const_chama_t0": {
+    "definition": "const_chama_t0",
+    "x": 0,
+    "y": -105
+  },
+  "const_chama_t1": {
+    "definition": "const_chama_t1",
+    "x": 0,
+    "y": -165
+  },
+  "const_chama_t2": {
+    "definition": "const_chama_t2",
+    "x": 0,
+    "y": -225
+  },
+  "const_chama_t3": {
+    "definition": "const_chama_t3",
+    "x": 0,
+    "y": -285
+  },
+  "const_chama_t4": {
+    "definition": "const_chama_t4",
+    "x": 0,
+    "y": -345
+  },
+  "const_chama_t5": {
+    "definition": "const_chama_t5",
+    "x": 0,
+    "y": -405
+  },
+  "const_chama_t6": {
+    "definition": "const_chama_t6",
+    "x": 0,
+    "y": -465
+  },
+  "const_chama_l0": {
+    "definition": "const_chama_l0",
+    "x": -47,
+    "y": -221
+  },
+  "const_chama_l1": {
+    "definition": "const_chama_l1",
+    "x": -47,
+    "y": -280
+  },
+  "const_chama_l2": {
+    "definition": "const_chama_l2",
+    "x": -47,
+    "y": -339
+  },
+  "const_chama_l3": {
+    "definition": "const_chama_l3",
+    "x": -47,
+    "y": -398
+  },
+  "const_chama_l4": {
+    "definition": "const_chama_l4",
+    "x": -47,
+    "y": -457
+  },
+  "const_chama_l5": {
+    "definition": "const_chama_l5",
+    "x": -47,
+    "y": -516
+  },
+  "const_chama_r0": {
+    "definition": "const_chama_r0",
+    "x": 47,
+    "y": -221
+  },
+  "const_chama_r1": {
+    "definition": "const_chama_r1",
+    "x": 47,
+    "y": -280
+  },
+  "const_chama_r2": {
+    "definition": "const_chama_r2",
+    "x": 47,
+    "y": -339
+  },
+  "const_chama_r3": {
+    "definition": "const_chama_r3",
+    "x": 47,
+    "y": -398
+  },
+  "const_chama_r4": {
+    "definition": "const_chama_r4",
+    "x": 47,
+    "y": -457
+  },
+  "const_chama_r5": {
+    "definition": "const_chama_r5",
+    "x": 47,
+    "y": -516
+  },
+  "const_chama_lx0": {
+    "definition": "const_chama_lx0",
+    "x": -94,
+    "y": -394
+  },
+  "const_chama_lx1": {
+    "definition": "const_chama_lx1",
+    "x": -109,
+    "y": -453
+  },
+  "const_chama_lx2": {
+    "definition": "const_chama_lx2",
+    "x": -123,
+    "y": -512
+  },
+  "const_chama_rx0": {
+    "definition": "const_chama_rx0",
+    "x": 94,
+    "y": -394
+  },
+  "const_chama_rx1": {
+    "definition": "const_chama_rx1",
+    "x": 109,
+    "y": -453
+  },
+  "const_chama_rx2": {
+    "definition": "const_chama_rx2",
+    "x": 123,
+    "y": -512
+  },
+  "const_chama_coroa": {
+    "definition": "const_chama_coroa",
+    "x": 0,
+    "y": -530
+  },
+  "const_circulo_t6": {
+    "definition": "const_circulo_t6",
+    "x": 274,
+    "y": -403
+  },
+  "const_circulo_l3": {
+    "definition": "const_circulo_l3",
+    "x": 194,
+    "y": -365
+  },
+  "const_circulo_l4": {
+    "definition": "const_circulo_l4",
+    "x": 229,
+    "y": -416
+  },
+  "const_circulo_l5": {
+    "definition": "const_circulo_l5",
+    "x": 264,
+    "y": -467
+  },
+  "const_circulo_r0": {
+    "definition": "const_circulo_r0",
+    "x": 171,
+    "y": -171
+  },
+  "const_circulo_r3": {
+    "definition": "const_circulo_r3",
+    "x": 276,
+    "y": -325
+  },
+  "const_circulo_r4": {
+    "definition": "const_circulo_r4",
+    "x": 311,
+    "y": -376
+  },
+  "const_circulo_r5": {
+    "definition": "const_circulo_r5",
+    "x": 345,
+    "y": -427
+  },
+  "const_circulo_lx0": {
+    "definition": "const_circulo_lx0",
+    "x": 151,
+    "y": -381
+  },
+  "const_circulo_lx1": {
+    "definition": "const_circulo_lx1",
+    "x": 173,
+    "y": -438
+  },
+  "const_circulo_lx2": {
+    "definition": "const_circulo_lx2",
+    "x": 196,
+    "y": -495
+  },
+  "const_circulo_rx0": {
+    "definition": "const_circulo_rx0",
+    "x": 314,
+    "y": -301
+  },
+  "const_circulo_rx1": {
+    "definition": "const_circulo_rx1",
+    "x": 361,
+    "y": -346
+  },
+  "const_circulo_rx2": {
+    "definition": "const_circulo_rx2",
+    "x": 408,
+    "y": -391
+  },
+  "const_circulo_coroa": {
+    "definition": "const_circulo_coroa",
+    "x": 313,
+    "y": -459
+  },
+  "const_geada_t0": {
+    "definition": "const_geada_t0",
+    "x": 107,
+    "y": -52
+  },
+  "const_geada_t1": {
+    "definition": "const_geada_t1",
+    "x": 169,
+    "y": -82
+  },
+  "const_geada_t2": {
+    "definition": "const_geada_t2",
+    "x": 230,
+    "y": -112
+  },
+  "const_geada_t3": {
+    "definition": "const_geada_t3",
+    "x": 291,
+    "y": -142
+  },
+  "const_geada_t4": {
+    "definition": "const_geada_t4",
+    "x": 353,
+    "y": -172
+  },
+  "const_geada_t5": {
+    "definition": "const_geada_t5",
+    "x": 414,
+    "y": -202
+  },
+  "const_geada_t6": {
+    "definition": "const_geada_t6",
+    "x": 475,
+    "y": -232
+  },
+  "const_geada_l0": {
+    "definition": "const_geada_l0",
+    "x": 202,
+    "y": -145
+  },
+  "const_geada_l1": {
+    "definition": "const_geada_l1",
+    "x": 263,
+    "y": -175
+  },
+  "const_geada_l2": {
+    "definition": "const_geada_l2",
+    "x": 323,
+    "y": -204
+  },
+  "const_geada_l3": {
+    "definition": "const_geada_l3",
+    "x": 383,
+    "y": -234
+  },
+  "const_geada_l4": {
+    "definition": "const_geada_l4",
+    "x": 443,
+    "y": -263
+  },
+  "const_geada_l5": {
+    "definition": "const_geada_l5",
+    "x": 504,
+    "y": -293
+  },
+  "const_geada_r0": {
+    "definition": "const_geada_r0",
+    "x": 249,
+    "y": -76
+  },
+  "const_geada_r1": {
+    "definition": "const_geada_r1",
+    "x": 310,
+    "y": -105
+  },
+  "const_geada_r2": {
+    "definition": "const_geada_r2",
+    "x": 370,
+    "y": -135
+  },
+  "const_geada_r3": {
+    "definition": "const_geada_r3",
+    "x": 430,
+    "y": -164
+  },
+  "const_geada_r4": {
+    "definition": "const_geada_r4",
+    "x": 491,
+    "y": -194
+  },
+  "const_geada_r5": {
+    "definition": "const_geada_r5",
+    "x": 551,
+    "y": -223
+  },
+  "const_geada_lx0": {
+    "definition": "const_geada_lx0",
+    "x": 355,
+    "y": -266
+  },
+  "const_geada_lx1": {
+    "definition": "const_geada_lx1",
+    "x": 409,
+    "y": -306
+  },
+  "const_geada_lx2": {
+    "definition": "const_geada_lx2",
+    "x": 462,
+    "y": -346
+  },
+  "const_geada_rx0": {
+    "definition": "const_geada_rx0",
+    "x": 450,
+    "y": -128
+  },
+  "const_geada_rx1": {
+    "definition": "const_geada_rx1",
+    "x": 517,
+    "y": -147
+  },
+  "const_geada_rx2": {
+    "definition": "const_geada_rx2",
+    "x": 585,
+    "y": -166
+  },
+  "const_geada_coroa": {
+    "definition": "const_geada_coroa",
+    "x": 542,
+    "y": -265
+  },
+  "const_tempestade_t0": {
+    "definition": "const_tempestade_t0",
+    "x": 124,
+    "y": 0
+  },
+  "const_tempestade_t1": {
+    "definition": "const_tempestade_t1",
+    "x": 195,
+    "y": 0
+  },
+  "const_tempestade_t2": {
+    "definition": "const_tempestade_t2",
+    "x": 266,
+    "y": 0
+  },
+  "const_tempestade_t3": {
+    "definition": "const_tempestade_t3",
+    "x": 336,
+    "y": 0
+  },
+  "const_tempestade_t4": {
+    "definition": "const_tempestade_t4",
+    "x": 407,
+    "y": 0
+  },
+  "const_tempestade_t5": {
+    "definition": "const_tempestade_t5",
+    "x": 478,
+    "y": 0
+  },
+  "const_tempestade_t6": {
+    "definition": "const_tempestade_t6",
+    "x": 549,
+    "y": 0
+  },
+  "const_tempestade_l0": {
+    "definition": "const_tempestade_l0",
+    "x": 261,
+    "y": -40
+  },
+  "const_tempestade_l1": {
+    "definition": "const_tempestade_l1",
+    "x": 330,
+    "y": -40
+  },
+  "const_tempestade_l2": {
+    "definition": "const_tempestade_l2",
+    "x": 400,
+    "y": -40
+  },
+  "const_tempestade_l3": {
+    "definition": "const_tempestade_l3",
+    "x": 470,
+    "y": -40
+  },
+  "const_tempestade_l4": {
+    "definition": "const_tempestade_l4",
+    "x": 539,
+    "y": -40
+  },
+  "const_tempestade_l5": {
+    "definition": "const_tempestade_l5",
+    "x": 609,
+    "y": -40
+  },
+  "const_tempestade_r0": {
+    "definition": "const_tempestade_r0",
+    "x": 261,
+    "y": 40
+  },
+  "const_tempestade_r1": {
+    "definition": "const_tempestade_r1",
+    "x": 330,
+    "y": 40
+  },
+  "const_tempestade_r2": {
+    "definition": "const_tempestade_r2",
+    "x": 400,
+    "y": 40
+  },
+  "const_tempestade_r3": {
+    "definition": "const_tempestade_r3",
+    "x": 470,
+    "y": 40
+  },
+  "const_tempestade_r4": {
+    "definition": "const_tempestade_r4",
+    "x": 539,
+    "y": 40
+  },
+  "const_tempestade_r5": {
+    "definition": "const_tempestade_r5",
+    "x": 609,
+    "y": 40
+  },
+  "const_tempestade_lx0": {
+    "definition": "const_tempestade_lx0",
+    "x": 465,
+    "y": -80
+  },
+  "const_tempestade_lx1": {
+    "definition": "const_tempestade_lx1",
+    "x": 535,
+    "y": -92
+  },
+  "const_tempestade_lx2": {
+    "definition": "const_tempestade_lx2",
+    "x": 604,
+    "y": -104
+  },
+  "const_tempestade_rx0": {
+    "definition": "const_tempestade_rx0",
+    "x": 465,
+    "y": 80
+  },
+  "const_tempestade_rx1": {
+    "definition": "const_tempestade_rx1",
+    "x": 535,
+    "y": 92
+  },
+  "const_tempestade_rx2": {
+    "definition": "const_tempestade_rx2",
+    "x": 604,
+    "y": 104
+  },
+  "const_tempestade_coroa": {
+    "definition": "const_tempestade_coroa",
+    "x": 625,
+    "y": 0
+  },
+  "const_farol_t6": {
+    "definition": "const_farol_t6",
+    "x": 475,
+    "y": 232
+  },
+  "const_farol_l3": {
+    "definition": "const_farol_l3",
+    "x": 430,
+    "y": 164
+  },
+  "const_farol_l4": {
+    "definition": "const_farol_l4",
+    "x": 491,
+    "y": 194
+  },
+  "const_farol_l5": {
+    "definition": "const_farol_l5",
+    "x": 551,
+    "y": 223
+  },
+  "const_farol_r0": {
+    "definition": "const_farol_r0",
+    "x": 202,
+    "y": 145
+  },
+  "const_farol_r3": {
+    "definition": "const_farol_r3",
+    "x": 383,
+    "y": 234
+  },
+  "const_farol_r4": {
+    "definition": "const_farol_r4",
+    "x": 443,
+    "y": 263
+  },
+  "const_farol_r5": {
+    "definition": "const_farol_r5",
+    "x": 504,
+    "y": 293
+  },
+  "const_farol_lx0": {
+    "definition": "const_farol_lx0",
+    "x": 450,
+    "y": 128
+  },
+  "const_farol_lx1": {
+    "definition": "const_farol_lx1",
+    "x": 517,
+    "y": 147
+  },
+  "const_farol_lx2": {
+    "definition": "const_farol_lx2",
+    "x": 585,
+    "y": 166
+  },
+  "const_farol_rx0": {
+    "definition": "const_farol_rx0",
+    "x": 355,
+    "y": 266
+  },
+  "const_farol_rx1": {
+    "definition": "const_farol_rx1",
+    "x": 409,
+    "y": 306
+  },
+  "const_farol_rx2": {
+    "definition": "const_farol_rx2",
+    "x": 462,
+    "y": 346
+  },
+  "const_farol_coroa": {
+    "definition": "const_farol_coroa",
+    "x": 542,
+    "y": 265
+  },
+  "const_balistica_t0": {
+    "definition": "const_balistica_t0",
+    "x": 62,
+    "y": 91
+  },
+  "const_balistica_t1": {
+    "definition": "const_balistica_t1",
+    "x": 97,
+    "y": 143
+  },
+  "const_balistica_t2": {
+    "definition": "const_balistica_t2",
+    "x": 133,
+    "y": 195
+  },
+  "const_balistica_t3": {
+    "definition": "const_balistica_t3",
+    "x": 168,
+    "y": 247
+  },
+  "const_balistica_t4": {
+    "definition": "const_balistica_t4",
+    "x": 204,
+    "y": 299
+  },
+  "const_balistica_t5": {
+    "definition": "const_balistica_t5",
+    "x": 239,
+    "y": 351
+  },
+  "const_balistica_t6": {
+    "definition": "const_balistica_t6",
+    "x": 274,
+    "y": 403
+  },
+  "const_balistica_l0": {
+    "definition": "const_balistica_l0",
+    "x": 171,
+    "y": 171
+  },
+  "const_balistica_l1": {
+    "definition": "const_balistica_l1",
+    "x": 206,
+    "y": 222
+  },
+  "const_balistica_l2": {
+    "definition": "const_balistica_l2",
+    "x": 241,
+    "y": 274
+  },
+  "const_balistica_l3": {
+    "definition": "const_balistica_l3",
+    "x": 276,
+    "y": 325
+  },
+  "const_balistica_l4": {
+    "definition": "const_balistica_l4",
+    "x": 311,
+    "y": 376
+  },
+  "const_balistica_l5": {
+    "definition": "const_balistica_l5",
+    "x": 345,
+    "y": 427
+  },
+  "const_balistica_r0": {
+    "definition": "const_balistica_r0",
+    "x": 90,
+    "y": 211
+  },
+  "const_balistica_r1": {
+    "definition": "const_balistica_r1",
+    "x": 124,
+    "y": 262
+  },
+  "const_balistica_r2": {
+    "definition": "const_balistica_r2",
+    "x": 159,
+    "y": 314
+  },
+  "const_balistica_r3": {
+    "definition": "const_balistica_r3",
+    "x": 194,
+    "y": 365
+  },
+  "const_balistica_r4": {
+    "definition": "const_balistica_r4",
+    "x": 229,
+    "y": 416
+  },
+  "const_balistica_r5": {
+    "definition": "const_balistica_r5",
+    "x": 264,
+    "y": 467
+  },
+  "const_balistica_lx0": {
+    "definition": "const_balistica_lx0",
+    "x": 314,
+    "y": 301
+  },
+  "const_balistica_lx1": {
+    "definition": "const_balistica_lx1",
+    "x": 361,
+    "y": 346
+  },
+  "const_balistica_lx2": {
+    "definition": "const_balistica_lx2",
+    "x": 408,
+    "y": 391
+  },
+  "const_balistica_rx0": {
+    "definition": "const_balistica_rx0",
+    "x": 151,
+    "y": 381
+  },
+  "const_balistica_rx1": {
+    "definition": "const_balistica_rx1",
+    "x": 173,
+    "y": 438
+  },
+  "const_balistica_rx2": {
+    "definition": "const_balistica_rx2",
+    "x": 196,
+    "y": 495
+  },
+  "const_balistica_coroa": {
+    "definition": "const_balistica_coroa",
+    "x": 313,
+    "y": 459
+  },
+  "const_lamina_t6": {
+    "definition": "const_lamina_t6",
+    "x": 0,
+    "y": 465
+  },
+  "const_lamina_l3": {
+    "definition": "const_lamina_l3",
+    "x": 47,
+    "y": 398
+  },
+  "const_lamina_l4": {
+    "definition": "const_lamina_l4",
+    "x": 47,
+    "y": 457
+  },
+  "const_lamina_l5": {
+    "definition": "const_lamina_l5",
+    "x": 47,
+    "y": 516
+  },
+  "const_lamina_r0": {
+    "definition": "const_lamina_r0",
+    "x": -47,
+    "y": 221
+  },
+  "const_lamina_r3": {
+    "definition": "const_lamina_r3",
+    "x": -47,
+    "y": 398
+  },
+  "const_lamina_r4": {
+    "definition": "const_lamina_r4",
+    "x": -47,
+    "y": 457
+  },
+  "const_lamina_r5": {
+    "definition": "const_lamina_r5",
+    "x": -47,
+    "y": 516
+  },
+  "const_lamina_lx0": {
+    "definition": "const_lamina_lx0",
+    "x": 94,
+    "y": 394
+  },
+  "const_lamina_lx1": {
+    "definition": "const_lamina_lx1",
+    "x": 109,
+    "y": 453
+  },
+  "const_lamina_lx2": {
+    "definition": "const_lamina_lx2",
+    "x": 123,
+    "y": 512
+  },
+  "const_lamina_rx0": {
+    "definition": "const_lamina_rx0",
+    "x": -94,
+    "y": 394
+  },
+  "const_lamina_rx1": {
+    "definition": "const_lamina_rx1",
+    "x": -109,
+    "y": 453
+  },
+  "const_lamina_rx2": {
+    "definition": "const_lamina_rx2",
+    "x": -123,
+    "y": 512
+  },
+  "const_lamina_coroa": {
+    "definition": "const_lamina_coroa",
+    "x": 0,
+    "y": 530
+  },
+  "const_muralha_t6": {
+    "definition": "const_muralha_t6",
+    "x": -274,
+    "y": 403
+  },
+  "const_muralha_l3": {
+    "definition": "const_muralha_l3",
+    "x": -194,
+    "y": 365
+  },
+  "const_muralha_l4": {
+    "definition": "const_muralha_l4",
+    "x": -229,
+    "y": 416
+  },
+  "const_muralha_l5": {
+    "definition": "const_muralha_l5",
+    "x": -264,
+    "y": 467
+  },
+  "const_muralha_r0": {
+    "definition": "const_muralha_r0",
+    "x": -171,
+    "y": 171
+  },
+  "const_muralha_r3": {
+    "definition": "const_muralha_r3",
+    "x": -276,
+    "y": 325
+  },
+  "const_muralha_r4": {
+    "definition": "const_muralha_r4",
+    "x": -311,
+    "y": 376
+  },
+  "const_muralha_r5": {
+    "definition": "const_muralha_r5",
+    "x": -345,
+    "y": 427
+  },
+  "const_muralha_lx0": {
+    "definition": "const_muralha_lx0",
+    "x": -151,
+    "y": 381
+  },
+  "const_muralha_lx1": {
+    "definition": "const_muralha_lx1",
+    "x": -173,
+    "y": 438
+  },
+  "const_muralha_lx2": {
+    "definition": "const_muralha_lx2",
+    "x": -196,
+    "y": 495
+  },
+  "const_muralha_rx0": {
+    "definition": "const_muralha_rx0",
+    "x": -314,
+    "y": 301
+  },
+  "const_muralha_rx1": {
+    "definition": "const_muralha_rx1",
+    "x": -361,
+    "y": 346
+  },
+  "const_muralha_rx2": {
+    "definition": "const_muralha_rx2",
+    "x": -408,
+    "y": 391
+  },
+  "const_muralha_coroa": {
+    "definition": "const_muralha_coroa",
+    "x": -313,
+    "y": 459
+  },
+  "const_vitalidade_t0": {
+    "definition": "const_vitalidade_t0",
+    "x": -107,
+    "y": 53
+  },
+  "const_vitalidade_t1": {
+    "definition": "const_vitalidade_t1",
+    "x": -169,
+    "y": 83
+  },
+  "const_vitalidade_t2": {
+    "definition": "const_vitalidade_t2",
+    "x": -230,
+    "y": 113
+  },
+  "const_vitalidade_t3": {
+    "definition": "const_vitalidade_t3",
+    "x": -291,
+    "y": 143
+  },
+  "const_vitalidade_t4": {
+    "definition": "const_vitalidade_t4",
+    "x": -353,
+    "y": 173
+  },
+  "const_vitalidade_t5": {
+    "definition": "const_vitalidade_t5",
+    "x": -414,
+    "y": 203
+  },
+  "const_vitalidade_t6": {
+    "definition": "const_vitalidade_t6",
+    "x": -475,
+    "y": 233
+  },
+  "const_vitalidade_l0": {
+    "definition": "const_vitalidade_l0",
+    "x": -202,
+    "y": 145
+  },
+  "const_vitalidade_l1": {
+    "definition": "const_vitalidade_l1",
+    "x": -263,
+    "y": 175
+  },
+  "const_vitalidade_l2": {
+    "definition": "const_vitalidade_l2",
+    "x": -323,
+    "y": 204
+  },
+  "const_vitalidade_l3": {
+    "definition": "const_vitalidade_l3",
+    "x": -383,
+    "y": 234
+  },
+  "const_vitalidade_l4": {
+    "definition": "const_vitalidade_l4",
+    "x": -443,
+    "y": 263
+  },
+  "const_vitalidade_l5": {
+    "definition": "const_vitalidade_l5",
+    "x": -504,
+    "y": 293
+  },
+  "const_vitalidade_r0": {
+    "definition": "const_vitalidade_r0",
+    "x": -249,
+    "y": 76
+  },
+  "const_vitalidade_r1": {
+    "definition": "const_vitalidade_r1",
+    "x": -310,
+    "y": 105
+  },
+  "const_vitalidade_r2": {
+    "definition": "const_vitalidade_r2",
+    "x": -370,
+    "y": 135
+  },
+  "const_vitalidade_r3": {
+    "definition": "const_vitalidade_r3",
+    "x": -430,
+    "y": 164
+  },
+  "const_vitalidade_r4": {
+    "definition": "const_vitalidade_r4",
+    "x": -491,
+    "y": 194
+  },
+  "const_vitalidade_r5": {
+    "definition": "const_vitalidade_r5",
+    "x": -551,
+    "y": 223
+  },
+  "const_vitalidade_lx0": {
+    "definition": "const_vitalidade_lx0",
+    "x": -355,
+    "y": 266
+  },
+  "const_vitalidade_lx1": {
+    "definition": "const_vitalidade_lx1",
+    "x": -409,
+    "y": 306
+  },
+  "const_vitalidade_lx2": {
+    "definition": "const_vitalidade_lx2",
+    "x": -462,
+    "y": 346
+  },
+  "const_vitalidade_rx0": {
+    "definition": "const_vitalidade_rx0",
+    "x": -450,
+    "y": 128
+  },
+  "const_vitalidade_rx1": {
+    "definition": "const_vitalidade_rx1",
+    "x": -517,
+    "y": 147
+  },
+  "const_vitalidade_rx2": {
+    "definition": "const_vitalidade_rx2",
+    "x": -585,
+    "y": 166
+  },
+  "const_vitalidade_coroa": {
+    "definition": "const_vitalidade_coroa",
+    "x": -542,
+    "y": 265
+  },
+  "const_expedicao_t1": {
+    "definition": "const_expedicao_t1",
+    "x": -195,
+    "y": 0
+  },
+  "const_expedicao_t2": {
+    "definition": "const_expedicao_t2",
+    "x": -265,
+    "y": 0
+  },
+  "const_expedicao_t3": {
+    "definition": "const_expedicao_t3",
+    "x": -336,
+    "y": 0
+  },
+  "const_expedicao_t4": {
+    "definition": "const_expedicao_t4",
+    "x": -407,
+    "y": 0
+  },
+  "const_expedicao_t5": {
+    "definition": "const_expedicao_t5",
+    "x": -478,
+    "y": 0
+  },
+  "const_expedicao_t6": {
+    "definition": "const_expedicao_t6",
+    "x": -549,
+    "y": 0
+  },
+  "const_expedicao_l2": {
+    "definition": "const_expedicao_l2",
+    "x": -400,
+    "y": 40
+  },
+  "const_expedicao_l3": {
+    "definition": "const_expedicao_l3",
+    "x": -470,
+    "y": 40
+  },
+  "const_expedicao_l4": {
+    "definition": "const_expedicao_l4",
+    "x": -539,
+    "y": 40
+  },
+  "const_expedicao_l5": {
+    "definition": "const_expedicao_l5",
+    "x": -609,
+    "y": 40
+  },
+  "const_expedicao_r2": {
+    "definition": "const_expedicao_r2",
+    "x": -400,
+    "y": -40
+  },
+  "const_expedicao_r3": {
+    "definition": "const_expedicao_r3",
+    "x": -470,
+    "y": -40
+  },
+  "const_expedicao_r4": {
+    "definition": "const_expedicao_r4",
+    "x": -539,
+    "y": -40
+  },
+  "const_expedicao_r5": {
+    "definition": "const_expedicao_r5",
+    "x": -609,
+    "y": -40
+  },
+  "const_expedicao_lx0": {
+    "definition": "const_expedicao_lx0",
+    "x": -465,
+    "y": 80
+  },
+  "const_expedicao_lx1": {
+    "definition": "const_expedicao_lx1",
+    "x": -535,
+    "y": 92
+  },
+  "const_expedicao_lx2": {
+    "definition": "const_expedicao_lx2",
+    "x": -604,
+    "y": 104
+  },
+  "const_expedicao_rx0": {
+    "definition": "const_expedicao_rx0",
+    "x": -465,
+    "y": -80
+  },
+  "const_expedicao_rx1": {
+    "definition": "const_expedicao_rx1",
+    "x": -535,
+    "y": -92
+  },
+  "const_expedicao_rx2": {
+    "definition": "const_expedicao_rx2",
+    "x": -604,
+    "y": -104
+  },
+  "const_expedicao_coroa": {
+    "definition": "const_expedicao_coroa",
+    "x": -625,
+    "y": 0
+  },
+  "const_precisao_t4": {
+    "definition": "const_precisao_t4",
+    "x": -353,
+    "y": -173
+  },
+  "const_precisao_t5": {
+    "definition": "const_precisao_t5",
+    "x": -414,
+    "y": -203
+  },
+  "const_precisao_t6": {
+    "definition": "const_precisao_t6",
+    "x": -475,
+    "y": -233
+  },
+  "const_precisao_l0": {
+    "definition": "const_precisao_l0",
+    "x": -249,
+    "y": -76
+  },
+  "const_precisao_l2": {
+    "definition": "const_precisao_l2",
+    "x": -370,
+    "y": -135
+  },
+  "const_precisao_l3": {
+    "definition": "const_precisao_l3",
+    "x": -430,
+    "y": -164
+  },
+  "const_precisao_l4": {
+    "definition": "const_precisao_l4",
+    "x": -491,
+    "y": -194
+  },
+  "const_precisao_l5": {
+    "definition": "const_precisao_l5",
+    "x": -551,
+    "y": -223
+  },
+  "const_precisao_r1": {
+    "definition": "const_precisao_r1",
+    "x": -263,
+    "y": -175
+  },
+  "const_precisao_r2": {
+    "definition": "const_precisao_r2",
+    "x": -323,
+    "y": -204
+  },
+  "const_precisao_r3": {
+    "definition": "const_precisao_r3",
+    "x": -383,
+    "y": -234
+  },
+  "const_precisao_r4": {
+    "definition": "const_precisao_r4",
+    "x": -443,
+    "y": -263
+  },
+  "const_precisao_r5": {
+    "definition": "const_precisao_r5",
+    "x": -504,
+    "y": -293
+  },
+  "const_precisao_lx0": {
+    "definition": "const_precisao_lx0",
+    "x": -450,
+    "y": -128
+  },
+  "const_precisao_lx1": {
+    "definition": "const_precisao_lx1",
+    "x": -517,
+    "y": -147
+  },
+  "const_precisao_lx2": {
+    "definition": "const_precisao_lx2",
+    "x": -585,
+    "y": -166
+  },
+  "const_precisao_rx0": {
+    "definition": "const_precisao_rx0",
+    "x": -355,
+    "y": -266
+  },
+  "const_precisao_rx1": {
+    "definition": "const_precisao_rx1",
+    "x": -409,
+    "y": -306
+  },
+  "const_precisao_rx2": {
+    "definition": "const_precisao_rx2",
+    "x": -462,
+    "y": -346
+  },
+  "const_precisao_coroa": {
+    "definition": "const_precisao_coroa",
+    "x": -542,
+    "y": -265
+  },
+  "const_veu_t0": {
+    "definition": "const_veu_t0",
+    "x": -62,
+    "y": -91
+  },
+  "const_veu_t1": {
+    "definition": "const_veu_t1",
+    "x": -97,
+    "y": -143
+  },
+  "const_veu_t2": {
+    "definition": "const_veu_t2",
+    "x": -133,
+    "y": -195
+  },
+  "const_veu_t3": {
+    "definition": "const_veu_t3",
+    "x": -168,
+    "y": -247
+  },
+  "const_veu_t4": {
+    "definition": "const_veu_t4",
+    "x": -204,
+    "y": -299
+  },
+  "const_veu_t5": {
+    "definition": "const_veu_t5",
+    "x": -239,
+    "y": -351
+  },
+  "const_veu_t6": {
+    "definition": "const_veu_t6",
+    "x": -274,
+    "y": -403
+  },
+  "const_veu_l0": {
+    "definition": "const_veu_l0",
+    "x": -171,
+    "y": -171
+  },
+  "const_veu_l1": {
+    "definition": "const_veu_l1",
+    "x": -206,
+    "y": -222
+  },
+  "const_veu_l2": {
+    "definition": "const_veu_l2",
+    "x": -241,
+    "y": -274
+  },
+  "const_veu_l3": {
+    "definition": "const_veu_l3",
+    "x": -276,
+    "y": -325
+  },
+  "const_veu_l4": {
+    "definition": "const_veu_l4",
+    "x": -311,
+    "y": -376
+  },
+  "const_veu_l5": {
+    "definition": "const_veu_l5",
+    "x": -345,
+    "y": -427
+  },
+  "const_veu_r0": {
+    "definition": "const_veu_r0",
+    "x": -90,
+    "y": -211
+  },
+  "const_veu_r1": {
+    "definition": "const_veu_r1",
+    "x": -124,
+    "y": -262
+  },
+  "const_veu_r2": {
+    "definition": "const_veu_r2",
+    "x": -159,
+    "y": -314
+  },
+  "const_veu_r3": {
+    "definition": "const_veu_r3",
+    "x": -194,
+    "y": -365
+  },
+  "const_veu_r4": {
+    "definition": "const_veu_r4",
+    "x": -229,
+    "y": -416
+  },
+  "const_veu_r5": {
+    "definition": "const_veu_r5",
+    "x": -264,
+    "y": -467
+  },
+  "const_veu_lx0": {
+    "definition": "const_veu_lx0",
+    "x": -314,
+    "y": -301
+  },
+  "const_veu_lx1": {
+    "definition": "const_veu_lx1",
+    "x": -361,
+    "y": -346
+  },
+  "const_veu_lx2": {
+    "definition": "const_veu_lx2",
+    "x": -408,
+    "y": -391
+  },
+  "const_veu_rx0": {
+    "definition": "const_veu_rx0",
+    "x": -151,
+    "y": -381
+  },
+  "const_veu_rx1": {
+    "definition": "const_veu_rx1",
+    "x": -173,
+    "y": -438
+  },
+  "const_veu_rx2": {
+    "definition": "const_veu_rx2",
+    "x": -196,
+    "y": -495
+  },
+  "const_veu_coroa": {
+    "definition": "const_veu_coroa",
+    "x": -313,
+    "y": -459
+  }
+}

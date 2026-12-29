@@ -1,0 +1,258 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: ""
+	icon: "cataclysm:monstrous_eye"
+	id: "4748C9E4F09D53AA"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0DCD6A66306946AD"
+				"36BFBAC9A0F30A35"
+			]
+			description: [
+				"Use o Eye of Monstrous para procurar a Soul Black Smith. Leve resistência ao fogo, marque a entrada e prepare uma rota entre a lava. O chifre e as células são materiais de equipamento do Cataclysm."
+				""
+				"Pré-requisitos: Uma passagem para o Nether · O primeiro Dragonsteel"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:monstrous_horn"
+			id: "21DC4C4D854BBDCF"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "60781579F94CCF0A"
+					item: "cataclysm:monstrous_horn"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5F1023C0299DD7DC"
+					item: "cataclysm:lava_power_cell"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "55904A1D04E8496B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A Monstruosidade de Netherite"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"21DC4C4D854BBDCF"
+				"6B3C8BE23BB968A2"
+			]
+			description: [
+				"O Eye of Desert aponta para a Cursed Pyramid. Explore a pirâmide para descobrir como despertar o Ancient Remnant. Leve uma arma de alcance e saia da trajetória das investidas."
+				""
+				"Pré-requisitos: A Monstruosidade de Netherite · Casco de ametista"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:ancient_metal_block"
+			id: "01F3BC506F1D0C1B"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 2
+					id: "53F4B3B55A572FC9"
+					item: "cataclysm:ancient_metal_block"
+					type: "item"
+				}
+				{
+					id: "6783B907FD5EF58F"
+					item: "cataclysm:remnant_skull"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "3B1D62C3C1D09C7E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A pirâmide amaldiçoada"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"21DC4C4D854BBDCF"
+				"54EC1EA329B97E5F"
+			]
+			description: [
+				"Procure a Ancient Factory com o Eye of Mech. Consulte o JEI antes de ir e leve uma Estrela do Nether para o encontro. Após vencer, explore as magias de Tecnomancia do Cataclysm: Spellbooks na Forja de Pergaminhos."
+				""
+				"Pré-requisitos: A Monstruosidade de Netherite · A Estrela do Nether"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:witherite_ingot"
+			id: "1B842732546B67AE"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 6
+					id: "64B84D535960222F"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+				{
+					id: "63319FE33E47E064"
+					item: "cataclysm_spellbooks:technomancy_upgrade_orb"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "430C373FBC0B422C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Tecnomancia do Harbinger"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B842732546B67AE"]
+			description: [
+				"Use o Eye of Abyss para achar a Sunken City. Leve uma Abyssal Sacrifice, respiração aquática e magia que funcione submersa. Enfrente o Leviatã dentro d’água e depois explore a escola Abissal."
+				""
+				"Pré-requisitos: Tecnomancia do Harbinger · Predador do oceano profundo"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:abyssal_egg"
+			id: "5F12042E6739679C"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "781E736A4DDC7673"
+					item: "cataclysm:abyssal_egg"
+					type: "item"
+				}
+				{
+					id: "66B6F04B1425B6CB"
+					item: "cataclysm_spellbooks:abyssal_upgrade_orb"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0F4262ACB9A24C21"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "6E264BC3E25D823F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Leviatã"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21DC4C4D854BBDCF"]
+			description: [
+				"O Eye of Flame aponta para a Burning Arena. Busque Burning Ashes na estrutura para o Altar of Fire. Depois de vencer, leve o Burning Manuscript no inventário à Forja de Pergaminhos para acessar as magias de Ignis."
+				""
+				"Pré-requisitos: A Monstruosidade de Netherite"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:ignitium_ingot"
+			id: "0DB33E56448C1132"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "77295682C23748C0"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					id: "12870949F695281D"
+					item: "cataclysm_spellbooks:burning_manuscript"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "1F2590D4461156F7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A arena de Ignis"
+			x: 8.8d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0DB33E56448C1132"
+				"01F3BC506F1D0C1B"
+			]
+			description: [
+				"Encontre a Frosted Prison com o Eye of Curse. Leve comida, cura e opções à distância. Cursium pode evoluir equipamento na mesa de ferraria ou virar armas do Spartan Weaponry."
+				""
+				"Pré-requisitos: A arena de Ignis · A pirâmide amaldiçoada"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:cursium_ingot"
+			id: "6BEB359729330780"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 5
+					id: "70304A200217379E"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					id: "21C62D3348C184A6"
+					item: "spartancataclysm:cursium_glaive"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "0AF1907B65EFD35A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A prisão congelada"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	title: "Relíquias do Cataclysm"
+}

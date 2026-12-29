@@ -1,0 +1,667 @@
+[
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/pack.mcmeta",
+    "original": null,
+    "updated": "b733fcb6c5b57e42cdfb2770d4af4269761e4cd559141daed574f65cb66f6337"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/primeiros_passos.json",
+    "original": null,
+    "updated": "1a9636b4654c3d5ee686eb6dd6f86afa9f0caa3b60b41434c9ed216287cfafa3"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/primeiros_passos.mcfunction",
+    "original": null,
+    "updated": "d421f374452c28b883228d05499aa15b079eb9cc803fee02395b967459a7e8e0"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/expedicoes.json",
+    "original": null,
+    "updated": "b99b1e5b0743d363bcafa04e91ab83cd47120f7d0b3a7442378287dfcdbff0a6"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/expedicoes.mcfunction",
+    "original": null,
+    "updated": "51c47dfce1731152c7a8d29092f311cbb81b6a91267159988b3058cbe7bb7e12"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/companhias.json",
+    "original": null,
+    "updated": "647c3600ae40290c135c951db4ca7123cf616090d9a46aa666f8f66da44f51df"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/companhias.mcfunction",
+    "original": null,
+    "updated": "7d91ade5d651db7f31936ece8724381af8b12074180022014b06bcf8afb15796"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/aprendizes.json",
+    "original": null,
+    "updated": "b9430b5f1b3bc27d34832bfafd1c8add1e371161ecbffda30e025cd0925c7ef3"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/aprendizes.mcfunction",
+    "original": null,
+    "updated": "0550815592e6afbddd8fca31d883af35e39c4a8ba67f2ce356f5787785857ad3"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/artifices.json",
+    "original": null,
+    "updated": "1d07ac87b8536d01581525ad6eaf3945dee781d8fd06a02537595db24c050e6f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/artifices.mcfunction",
+    "original": null,
+    "updated": "af417018b36a21f712e3724408827bd65c297bb49997113d798b113d280293c2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/dragoes.json",
+    "original": null,
+    "updated": "9746cc7e70af7dbd93b3b2c642ae6e5bd129ffbfc5b327e7df36ba7dfdc0ecf9"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/dragoes.mcfunction",
+    "original": null,
+    "updated": "975d4132d9c1f5b95a824b066801fe6087a157a1fe2c68c1b4b5350758c26fd0"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/cataclysm.json",
+    "original": null,
+    "updated": "8bfa0c541c79c8dea36a190b3008ad5339d78b55c7dd63a3befb4b8cbf561e68"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/cataclysm.mcfunction",
+    "original": null,
+    "updated": "7d647768b9b99e2c1e1e128d5d01a05970cb5b1c2450d8d613fdb047e9271055"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/lendas.json",
+    "original": null,
+    "updated": "d74b5345102fcda3e3d111a6d868824941df9366e2e5ce951f498e69edcc45c2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/lendas.mcfunction",
+    "original": null,
+    "updated": "ed753e462389d0a7e5afce804ebd08e72c876039f719e38e31a855c204f626a2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/relicario.json",
+    "original": null,
+    "updated": "420a7db377d8c980190007c70d66be82a3ed77fdad7b78d9a690ce248ec60a34"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/relicario.mcfunction",
+    "original": null,
+    "updated": "d0942679ef1607c57d3730c6b9f524fa929e558ab327fc2dbb1f7a9c87f0d6b5"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/final.json",
+    "original": null,
+    "updated": "cea63c34400062e2a3e478bacaa63c2e06733ce4ec51d1980fe0099427ef6788"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/final.mcfunction",
+    "original": null,
+    "updated": "705354317cf4899415c557e92b998aa4bace94d61dbebeb3c251c78b3ecb5cbf"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/capitulo/mercado.json",
+    "original": null,
+    "updated": "cf7daf65de6be803c307ddaba43ddb211ad122f68698901b7e6ebe5ca03327c8"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/capitulo/mercado.mcfunction",
+    "original": null,
+    "updated": "0f5013ffd0f8cd402d130133aad7abd57051de4fa1f6cd719f9dd1e8902fc224"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/minecraft/elder_guardian.json",
+    "original": null,
+    "updated": "69c0475a08ac34d64e68ad51fc4911ac950104c4e8e8b782348075aa2fad20da"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/minecraft/elder_guardian.mcfunction",
+    "original": null,
+    "updated": "0b59e589042c8e0cd81e1a5de4c783c670f7d285473821409d64b2bbe130775d"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/minecraft/wither.json",
+    "original": null,
+    "updated": "731b7a3ae19a61247f5f50544008ed086396e63f9dbcb993a75b47c8ba62b52f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/minecraft/wither.mcfunction",
+    "original": null,
+    "updated": "b9c733b7ef9f688c5ea1a678cae0a5b3eea354fcfa28d4bdeda6c78df919a86f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/minecraft/ender_dragon.json",
+    "original": null,
+    "updated": "87aa595959ccfa4f1d28977899e1270280e88ae5b241b67ae4363c8922bf38e0"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/minecraft/ender_dragon.mcfunction",
+    "original": null,
+    "updated": "2fb8ee6772050176843b1384acf3d8afafb035dfe8e1b95467f4e4c649b79403"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/dnmmod/defiled_wizard.json",
+    "original": null,
+    "updated": "ba14c0fb9ce3b1cc7f953ea946a1ec41b9c878dfe91daa4cc43ea20cf9982369"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/dnmmod/defiled_wizard.mcfunction",
+    "original": null,
+    "updated": "afa549422f8617816c0d69059d6aff90f20cbc778400740b3cdb6953605525db"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/irons_spellbooks/fire_boss.json",
+    "original": null,
+    "updated": "62b2407bb627864dc72c32a2967a694835dcf7d98ffd1515d1c063ef111886fa"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/irons_spellbooks/fire_boss.mcfunction",
+    "original": null,
+    "updated": "b81e1ce94b2abfd1319d8faf22c9e3f70fb1d43ebb87e090f12346026e15da56"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/iceandfire/fire_dragon.json",
+    "original": null,
+    "updated": "fe111d8bd8a63d959462f4c8fbf5fd726eee2c7ba8cb42aff4040cc5a5c41b99"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/iceandfire/fire_dragon.mcfunction",
+    "original": null,
+    "updated": "e65c2b236779cf7e6a89c36798f2a411d4f8067489a6e9cf80edabb39b48efbb"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/iceandfire/ice_dragon.json",
+    "original": null,
+    "updated": "3fa5e353fdef92676fa209b62d9b7422bc3068727f4df41aff66e88f91de838d"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/iceandfire/ice_dragon.mcfunction",
+    "original": null,
+    "updated": "995b6006c5bdc04e00da8a4c2873030551e5db3a2a0783170af9ef30ddac457e"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/iceandfire/lightning_dragon.json",
+    "original": null,
+    "updated": "e841402c7d6284058648ccf7f74f15842a089e1f87f99df44619a4d998433074"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/iceandfire/lightning_dragon.mcfunction",
+    "original": null,
+    "updated": "c476368734cc4b8d8b04244ec1e88fdedd55b2f56555769da795e66378ad01ef"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/iceandfire/gorgon.json",
+    "original": null,
+    "updated": "337cd652546459b3a459aabab05324089f4ac68c4cd099e308982d08c8274504"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/iceandfire/gorgon.mcfunction",
+    "original": null,
+    "updated": "bb8ef822f64f037df91734b0e3963898b3c60c3b578153546a2cb20357c5c7fb"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/iceandfire/hydra.json",
+    "original": null,
+    "updated": "6a5513258d372a959dcfc823452de9fd10c0cd6ccd4a2f0d9de880e24e5026e7"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/iceandfire/hydra.mcfunction",
+    "original": null,
+    "updated": "576f4232344ad47fb4654ac13c4a7c6f6a6f029eae8c3c415734f34bb9006474"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/iceandfire/sea_serpent.json",
+    "original": null,
+    "updated": "de96dc3c42df83f10724668eccf7d2292a00ce6d89964accb52978e41266dc1f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/iceandfire/sea_serpent.mcfunction",
+    "original": null,
+    "updated": "2a1fecbbd398f138ab5a504163d3363d9e29d8f973ff7676b4adaa116432a6f5"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/waterdragons/water_dragon.json",
+    "original": null,
+    "updated": "ebf65b96a930f4b5f88dee385a29d4bef5ed5a110d046527823e9dd21e819a5b"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/waterdragons/water_dragon.mcfunction",
+    "original": null,
+    "updated": "0d3ed0d541e796334c0a8dfe837211debf391c5ca94b314ec70cf6b0ef998cd4"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/waterdragons/reaper_dragon.json",
+    "original": null,
+    "updated": "1c90614ccd2c4d11ed9640ff02c42a66637df046832759d56fe5eb739252093b"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/waterdragons/reaper_dragon.mcfunction",
+    "original": null,
+    "updated": "34fc467ddacc47ea2b1b29ff7763218a284f93fb1fde4e74d2b3ff66b644604e"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/waterdragons/abyssal_dragon.json",
+    "original": null,
+    "updated": "756fc363a5888cdeaee534647eadb08a059d7f78dd83996c12974c59285d0737"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/waterdragons/abyssal_dragon.mcfunction",
+    "original": null,
+    "updated": "6303476772a2e96e0081fb922787994a0cba3640574f2c5c59dc4739da2c5921"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/poisondragons/poison_dragon.json",
+    "original": null,
+    "updated": "9328f6f0c72a6a8dd456ac094562ce255b351e0d25fe68f239abdd862218dfc5"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/poisondragons/poison_dragon.mcfunction",
+    "original": null,
+    "updated": "179d4ba638824165afd85b2c2376402cf811374cb9276c8e65ba8a5060f9a7ef"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/amethyst_crab.json",
+    "original": null,
+    "updated": "23525a9612979fce66628610e3fdb71b6d02b3baac22faf31d6a75fd88b102a8"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/amethyst_crab.mcfunction",
+    "original": null,
+    "updated": "054be02841e7952a466074bffe6ccc687c77d667d32cba4e5c0f34cb19eab300"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/netherite_monstrosity.json",
+    "original": null,
+    "updated": "08845fb7bb2a6c7f0f6d53a6992197f171dc827b02745c86e640c8c9fad25089"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/netherite_monstrosity.mcfunction",
+    "original": null,
+    "updated": "ef4c21798debfed7fe30ddbca290987fc04ef863b68f8827bcd70b8be2542345"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/ancient_remnant.json",
+    "original": null,
+    "updated": "cd66f5faa1a868f4fc8cf35f2da4c2b265c64a8295ffda8406fcf513ae045588"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/ancient_remnant.mcfunction",
+    "original": null,
+    "updated": "def27fca721d06468f8b3e7c83742fa735f956d8743d4943815b478cdade8f99"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/the_harbinger.json",
+    "original": null,
+    "updated": "cfd5aede790fd3f8e6bb807a115342c7191d6519bfb03e1df5aa8b8448871340"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/the_harbinger.mcfunction",
+    "original": null,
+    "updated": "aa7d44a29e91e31ee02a03963928d78a2f3e55c3ff1d3975fa897cae31e54b4d"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/the_leviathan.json",
+    "original": null,
+    "updated": "9c2259ba6ac9f0cfdff56efd6793427cf4553e087f83d3bd5658c6f06cd42590"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/the_leviathan.mcfunction",
+    "original": null,
+    "updated": "8fbb28814add52d64fa395f1815875ce8bc0679c12f521bc4332d51e9467fd8e"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/ignis.json",
+    "original": null,
+    "updated": "eb3d6165dd65279f157077a90abb4b71e068f095e4d3ffb4126d91f8ad6c1383"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/ignis.mcfunction",
+    "original": null,
+    "updated": "31f863d06823eaa93865b252a60b531d21f4cd91cc3ae8e645bb94546700718a"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/maledictus.json",
+    "original": null,
+    "updated": "63de78e2851d8e9394e78ebfa1043e35d5ab7717dbd896e061750d5ab0eff8c2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/maledictus.mcfunction",
+    "original": null,
+    "updated": "f92ea5ca7dc8aa43ee57300da3e2a6737f169d3da2930029358e09d1bbbe42f6"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/ender_golem.json",
+    "original": null,
+    "updated": "a3ac234c8f51a9521ed4f957089fab545b24f7ae40adfe5ff26fce707d703c35"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/ender_golem.mcfunction",
+    "original": null,
+    "updated": "da4589a8d93b265470c40fa26b79a85abeff27f2c1b9af0c2c11bf10229f65c2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/ender_guardian.json",
+    "original": null,
+    "updated": "cb40eb696cd918f69009f05e5fbb0dc73f54feafbbcdb8ea4f1c077b8fa0c311"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/ender_guardian.mcfunction",
+    "original": null,
+    "updated": "6b5f98cbdf2525a32ff807aa294a5f88a576fef2b590efb01c7ab78747232d83"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/ignited_revenant.json",
+    "original": null,
+    "updated": "96bbcefe1bcb4aad349d1e81d37376d6449c4ed0f055f897cca27cfdbd2f890b"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/ignited_revenant.mcfunction",
+    "original": null,
+    "updated": "38afdb3b2134d9b044b99155f55efec52fb8850c2f3dd0da3853dbbc4ae6eeec"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/clawdian.json",
+    "original": null,
+    "updated": "8c721f110577ec7f2d432500752c48ba4e9a51bf8ffb0c3068b9715b4041b74f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/clawdian.mcfunction",
+    "original": null,
+    "updated": "c559c47bc799d450fae9d3583bd662cc06136e09a79c68f2f7e23a0e7aaf0f73"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm/scylla.json",
+    "original": null,
+    "updated": "8e3dca1a4e6238b893a31a838fd4e04352b013195848f146905f0c753d1cab60"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm/scylla.mcfunction",
+    "original": null,
+    "updated": "dcfbdbacb7abf5cd28addc18b98a67d8d567ccfce64a63a0a9272526970a2d66"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm_primed_soul/ignis_prime.json",
+    "original": null,
+    "updated": "739738352a806b15bd201c6bbfc2e1e1db0a81b6dee83e393e52afe368b56941"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm_primed_soul/ignis_prime.mcfunction",
+    "original": null,
+    "updated": "7b51b432776928de61b6fdea181fffced4de2f927528c053d83ea24e0da6099d"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/cataclysm_primed_soul/maledictus_prime.json",
+    "original": null,
+    "updated": "54db2696d1e77a0269f23bdacdeecd0fb06142e572bf826ce4ebef15e828bf39"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/cataclysm_primed_soul/maledictus_prime.mcfunction",
+    "original": null,
+    "updated": "76279195fc69f765f5a20d1c5dce6e7f4b5f3c83635c5855c162e126a3271d7d"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/dreadlands/gravemaster.json",
+    "original": null,
+    "updated": "01fff7313804c780b70665c22b73e40669e426e0debd7ca9f71c2d211fd840da"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/dreadlands/gravemaster.mcfunction",
+    "original": null,
+    "updated": "8b1b5276b5548941b5b7a3eed296cd0d3de29023222d361b68954379884b4d47"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/dreadlands/lich_king.json",
+    "original": null,
+    "updated": "bd8c228b2e5d7cba1e9e18ac617f724fcfc8e6a1e5ab1a957f87b7b4c42bdcd0"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/dreadlands/lich_king.mcfunction",
+    "original": null,
+    "updated": "97de8dd3c22496c397efd87f666e3af087ad5296d5b9128d9b85d86d6d6d2efb"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/dreadlands/rime_colossus.json",
+    "original": null,
+    "updated": "be375f30fa1537335740cfe526442181905368178200efdcf16958f8bb986aec"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/dreadlands/rime_colossus.mcfunction",
+    "original": null,
+    "updated": "f8ebd866b0684f5e81026246342c75345e8e45efca6da917f86cc28113205c46"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/dreadlands/dread_queen.json",
+    "original": null,
+    "updated": "c32fb72adde3698c992bb08269ac32fccaa9049258ef357444feaf4bd455984a"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/dreadlands/dread_queen.mcfunction",
+    "original": null,
+    "updated": "a47af4f5b2a1eaf4cb723ad839c3a98b3e9cbe02b308e36153101bfeaf81086d"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/darkdoppelganger/dark_doppelganger.json",
+    "original": null,
+    "updated": "a06fa6b2d98414908c04d326dadf9666e451e48bb630e6c8eafdb32a8d2a2edc"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/darkdoppelganger/dark_doppelganger.mcfunction",
+    "original": null,
+    "updated": "4d0efc2f4bf31a964f3c6380143f0e0e0ee25ab0cd0219a1b78e12f0503735b1"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/traveloptics/the_nightwarden.json",
+    "original": null,
+    "updated": "962574506bd8e167525603e077470722ae069ea6740ea76971f3325b687bd4f4"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/traveloptics/the_nightwarden.mcfunction",
+    "original": null,
+    "updated": "1fa021c048e778ba9ebae0ee7a2d3cee8149108d31776cc533ba121bd73149df"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/traveloptics/zaevorath.json",
+    "original": null,
+    "updated": "177d8cf5876d3c84da07c4e5eae8c5b3686d116823ec615fabdfca55f13a88de"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/traveloptics/zaevorath.mcfunction",
+    "original": null,
+    "updated": "68a2390cd853b9a6f9607d27a1037054fb673948239dad9bffa1c9b727d5e6a1"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/mossy_golem.json",
+    "original": null,
+    "updated": "9aed18bac924499e53507fd148b142a0fd7f375deb3c8c13d38f68cb53df53c9"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/mossy_golem.mcfunction",
+    "original": null,
+    "updated": "64d940b0184e57905404836f8895383de41e00d4408257f4bd3d5de096a370f2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/ancient_guardian.json",
+    "original": null,
+    "updated": "e4728d1c30ee8534b93200d8d15f8f033e83fd7b088e93cb68f42a051b7deb06"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/ancient_guardian.mcfunction",
+    "original": null,
+    "updated": "7e7234509254010626cf64749a3d7915b6a911900cfa3c7b4d684f16bcb0c026"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/cloud_golem.json",
+    "original": null,
+    "updated": "94102d2e350fe6c99a09ff0a884bf6f30a75d159ea9d8edaccff4ab4870a5813"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/cloud_golem.mcfunction",
+    "original": null,
+    "updated": "55846275275c556fa6f49eafbba685969e9cacf7f8d03c7c4b5e567d2dd8c0d0"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/posessed_paladin.json",
+    "original": null,
+    "updated": "ebdc3b4939a3e531bff205d0e7513dc36b070b3016f7a0e80d27d7ccd02a2d15"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/posessed_paladin.mcfunction",
+    "original": null,
+    "updated": "c0c7edcd13390d40b80a7713f0ac6f9469c007d31893d78282a6468029e254cb"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/the_obliterator.json",
+    "original": null,
+    "updated": "f3311780adada4d24fb9bb30a95b41e4c84c9f64d971b9216a453680b5024154"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/the_obliterator.mcfunction",
+    "original": null,
+    "updated": "c1aa0d6e3993aaf9252c238ca883c4180007f76797d868d010ab551750472721"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/overgrown_colossus.json",
+    "original": null,
+    "updated": "8461cf8b612f422fdc05245c186e02c91a953aa20f187c0bf7ed376068fa6028"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/overgrown_colossus.mcfunction",
+    "original": null,
+    "updated": "ac58020b164779b016b4f61b994e39288fab3600766f8cc625f3ba52856d891f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/frostbitten_golem.json",
+    "original": null,
+    "updated": "5fedef6a0a2a20b0331e94972d1e4c3772b5b5624d19bdfb7c12f1e6a74cbea2"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/frostbitten_golem.mcfunction",
+    "original": null,
+    "updated": "23ed31c5da585db750880b9d90a0d99b93ca635a72b3bf9ee1314a5734d43a09"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/beheaded_knight.json",
+    "original": null,
+    "updated": "528eb3483d1f200a710d9c7d0817436113e9587ac6798d56e55b336e651cb4e6"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/beheaded_knight.mcfunction",
+    "original": null,
+    "updated": "f9df5196354e37f0fbb6555988ba7bfeb51dd67f88f0b1c7b14e685694f8fd60"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/ambusher.json",
+    "original": null,
+    "updated": "edbc91ca9c742c33c3d3e1e88469dee6fd8b6ee01a95dfba3ecfb1d93553b477"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/ambusher.mcfunction",
+    "original": null,
+    "updated": "ce59605af5e131fc44165838bea8ed480e8dc67b9ad7191c517b8b431e527f49"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/dune_sentinel.json",
+    "original": null,
+    "updated": "2541b449ecb7b72a8e52bf8229c8c057d60c0a7ba6fbe63054f6a63dd6a85890"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/dune_sentinel.mcfunction",
+    "original": null,
+    "updated": "5f05283d5e5514e355ee544c25e8460466cdfe1c1ecaf2c070a8bd64519b4832"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/warped_fungussus.json",
+    "original": null,
+    "updated": "182e012974fe4855f04737a3a79d74bb6cbbe66702857e60a8db31775a06edd3"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/warped_fungussus.mcfunction",
+    "original": null,
+    "updated": "b17a4328ef8c94aa877f4015b2746f057eb6fbe78788ec61b743d2ee9c8dd7cd"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/lava_eater.json",
+    "original": null,
+    "updated": "57d88c02925ff5beedd4599c6bc3ac6169e10b805822f60316905bef49dde89a"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/lava_eater.mcfunction",
+    "original": null,
+    "updated": "b941e37f166ed70885b06f353b63bcde51dac3b32af51edddcf5e12033cfb0c1"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/advancements/chefes/legendary_monsters/shulker_mimic.json",
+    "original": null,
+    "updated": "c589daa530274de22ab0f7b74f1984f1651eb5e82ccedb3e465bf6365321f89f"
+  },
+  {
+    "path": "moonlight-global-datapacks/novo-vigilia-progresso/data/novo_vigilia/functions/xp/chefes/legendary_monsters/shulker_mimic.mcfunction",
+    "original": null,
+    "updated": "bd00af98b2e8f60f441a63d8d4c6c2703dc645fe8f37f77d176c6a64a87e0363"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/aprendizes.snbt",
+    "original": "de7bcc2d7c86a32e5354a931e4ae2e29204d90f8d6453f2d2b1731d8bc444173",
+    "updated": "fe0d86575a6a1bd2a1c29a09b99ca4a4795b2220ddfd41cd8eb36bc2a20037ff"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/artifices.snbt",
+    "original": "ad331c7cc6e9559c774682d248318a9587ef6cfaf42944372450a8ed1d7d8a1d",
+    "updated": "a47830be278fa05aa49c295ab6fa9b471feb5347f8650afd14e5708929a354fc"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/cataclysm.snbt",
+    "original": "ace400470b19a39bcb7b00eca2f9b1215a061cef5cc633b0d15c6542f86a8f08",
+    "updated": "02b03b7067df608116e32e9adbc194dd637c9ad0493dde55ffb0efbfabbd0d9e"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/companhias.snbt",
+    "original": "671d981bab859c5a3c515594fa3a0b5b0c8ba1bec5936afc30b470819bd812cd",
+    "updated": "72e6013b7ad94410a452224a22fb006e9f1fcf2a96d7cbf4961a8d1d46925247"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/dragoes.snbt",
+    "original": "81702035a13c7a22be9124c2393da5cc1a0d20e8dcfca6ef30de5d9ad7475a57",
+    "updated": "46255ff86b7cdceca35b8da9d52111b0a3063b2c08615f14696b10393b799d80"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/expedicoes.snbt",
+    "original": "426fb36cec811f767bfad5b0964677961be3905df3dc36fd8149001b2cd74a18",
+    "updated": "0a8c62219a2f3ec191620a2aaf76db260ad461291ef10b222b91fbc4911e7de1"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/final.snbt",
+    "original": "a4dbd459d99a4dad6bfb0494b5b717b5419997ce50e61ba8dd031c2e9bc1bded",
+    "updated": "bd525f96c53e6d142f5bd96ca267e252d3275229e28cf5756328e8c91283ab86"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/lendas.snbt",
+    "original": "933e68dd7c0eca8dafa29d0de8d453f03b5b53e04d16798d44b96a44f1c98c2a",
+    "updated": "0417486077b83f96f8bb4753859f8090364c2097a6fd29daf1ff669db76f324b"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/mercado.snbt",
+    "original": "8c0e3b071539ebaeac6fad0ad76bd557ad4188aa717fa26b98286693e6655601",
+    "updated": "bd4f13adf293f86332c83a81e31bee47b61f5b3a21f3dd6a6c43b35ed91e56a3"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/primeiros_passos.snbt",
+    "original": "c0a64b63f654785f668ffbd937344ce574fcda439a1edea45887592625f9f2e1",
+    "updated": "2055052c3b288ec6669e3ca6b656cc70a06a63f6d5b0e9d3d2a0d37b48343bfa"
+  },
+  {
+    "path": "config/ftbquests/quests/chapters/relicario.snbt",
+    "original": "2556d161022508e9fb139dd10d67fc20d3d1beffa39943824ea1acb429d08d67",
+    "updated": "63037d9aab02dabfac36bdfb7ce1f0b3e147392cd3c9f7176805a3910ae4954b"
+  },
+  {
+    "path": "config/puffish_skills/categories/aventura/definitions.json",
+    "original": "e0b564c272780494def7aa958e90868f0f3af6344f21f2dcce0bfa41690687e7",
+    "updated": "79e02ed4f5ee0e9a7e4367127efc4d02a2598dce297160fa570bec4ba4c445f9"
+  }
+]

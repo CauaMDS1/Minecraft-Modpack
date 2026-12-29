@@ -1,0 +1,860 @@
+{
+	"id": "20713D19A1C3DFBB",
+	"filename": "dragoes",
+	"title": "A era dos dragões",
+	"icon": "iceandfire:bestiary",
+	"group": "6CB333CA276D76FD",
+	"order_index": 5,
+	"always_invisible": false,
+	"subtitle": [
+		"O bestiário vem antes da caçada. Aprenda a reconhecer o terreno, trazer amostras e transformar os recursos em equipamento."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "38F479D82003DDB9",
+			"title": "O bestiário",
+			"x": 0,
+			"y": 0,
+			"icon": "iceandfire:bestiary",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43"
+			],
+			"description": [
+				"Encontre manuscritos nos baús e consulte o Bestiário. Ele ensina onde buscar criaturas do Ice and Fire e como lidar com ovos, equipamento e forjas.",
+				"",
+				"Pré-requisitos: Primeira expedição"
+			],
+			"tasks": [
+				{
+					"id": "4784F859A4AAC945",
+					"type": "item",
+					"item": "iceandfire:bestiary"
+				}
+			],
+			"rewards": [
+				{
+					"id": "07948FA418645EDF",
+					"type": "item",
+					"item": "iceandfire:manuscript",
+					"count": 6
+				},
+				{
+					"id": "70E870FED64E2C90",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "18503EC8403D3061",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "75021404E2F70E79",
+			"title": "Caçada ao dragão de fogo",
+			"x": 2.65,
+			"y": -3.2249999999999996,
+			"icon": "iceandfire:dragonbone",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"38F479D82003DDB9",
+				"0DCD6A66306946AD"
+			],
+			"description": [
+				"Rastreie um dragão com o Dragonseeker ou procure covis pelo terreno queimado. Prepare resistência ao fogo e lute com espaço para recuar. Em dragões derrotados, o sangue deve ser coletado com frascos antes de colher todo o corpo.",
+				"",
+				"Pré-requisitos: O bestiário · Uma passagem para o Nether"
+			],
+			"tasks": [
+				{
+					"id": "06FFC1C9FF2E58CB",
+					"type": "kill",
+					"entity": "iceandfire:fire_dragon",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "42195D1DBD29138C",
+					"type": "item",
+					"item": "iceandfire:dragonbone",
+					"count": 8
+				},
+				{
+					"id": "5F2949D81FECEB43",
+					"type": "item",
+					"item": "iceandfire:fire_dragon_blood",
+					"count": 3
+				},
+				{
+					"id": "31FC805468ECDE46",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "41A5AF3D9F255A7E",
+			"title": "Do covil ao ovo",
+			"x": 5.3,
+			"y": -1.075,
+			"icon": "iceandfire:dragon_meal",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"75021404E2F70E79"
+			],
+			"description": [
+				"Dragões fêmeas de estágio 4 ou 5 podem fornecer ovos. Incube conforme o elemento do ovo, seguindo o Bestiário. Use comida de dragão para acelerar o crescimento e confira as teclas de montaria do Draconic Impulse.",
+				"",
+				"Pré-requisitos: Caçada ao dragão de fogo"
+			],
+			"tasks": [
+				{
+					"id": "424E5C013FBDC889",
+					"type": "advancement",
+					"advancement": "iceandfire:iceandfire/dragon_egg"
+				}
+			],
+			"rewards": [
+				{
+					"id": "220BAD9600FA5375",
+					"type": "item",
+					"item": "iceandfire:dragon_meal",
+					"count": 12
+				},
+				{
+					"id": "64FE9607BE04BF36",
+					"type": "item",
+					"item": "iceandfire:dragon_flute"
+				},
+				{
+					"id": "7F54CC516D850C14",
+					"type": "item",
+					"item": "iceandfire:summoning_crystal_fire"
+				},
+				{
+					"id": "1957708D05ACBE4C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "1AEF2358DDDC0737",
+			"title": "Forja de Dragonsteel",
+			"x": 7.949999999999999,
+			"y": 0,
+			"icon": "iceandfire:dragonforge_fire_core_disabled",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"41A5AF3D9F255A7E"
+			],
+			"description": [
+				"Monte a estrutura de Dragonforge de fogo de acordo com o Bestiário. A abertura precisa receber o sopro de um dragão de fogo. Coloque ferro e sangue de fogo no núcleo. Mantenha um núcleo no inventário ao concluir a etapa, antes de posicioná-lo.",
+				"",
+				"Pré-requisitos: Do covil ao ovo"
+			],
+			"tasks": [
+				{
+					"id": "59DD81635A094005",
+					"type": "item",
+					"item": "iceandfire:dragonforge_fire_core_disabled"
+				},
+				{
+					"id": "74669DF3FBDB1F1A",
+					"type": "item",
+					"item": "iceandfire:dragonforge_fire_input"
+				},
+				{
+					"id": "33B53D004B2EE4B9",
+					"type": "item",
+					"item": "iceandfire:dragonforge_fire_brick",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "55C49D7D2A3515AC",
+					"type": "item",
+					"item": "iceandfire:fire_dragon_blood",
+					"count": 4
+				},
+				{
+					"id": "4C1351C400F6A802",
+					"type": "item",
+					"item": "minecraft:iron_ingot",
+					"count": 16
+				},
+				{
+					"id": "2A3A7221E5C4E880",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "36BFBAC9A0F30A35",
+			"title": "O primeiro Dragonsteel",
+			"x": 10.6,
+			"y": 0,
+			"icon": "iceandfire:dragonsteel_fire_ingot",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1AEF2358DDDC0737"
+			],
+			"description": [
+				"Use o primeiro lingote para explorar as receitas de armas e armaduras. Ice and Fire: Spellbooks oferece equipamento de mago, e Spartan Weaponry oferece armas com alcances e estilos diferentes. Veja as receitas no JEI.",
+				"",
+				"Pré-requisitos: Forja de Dragonsteel"
+			],
+			"tasks": [
+				{
+					"id": "42DC5E6DFC1CA446",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot"
+				}
+			],
+			"rewards": [
+				{
+					"id": "2F41A2B05C13D221",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 4
+				},
+				{
+					"id": "20C00B55C4ECA45A",
+					"type": "item",
+					"item": "irons_spellbooks:fire_upgrade_orb"
+				},
+				{
+					"id": "4FD05B1BE259826B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "0A720FB860A83A10",
+			"title": "Predador do oceano profundo",
+			"x": 13.25,
+			"y": -2.15,
+			"icon": "iceandfire:dragonsteel_fire_ingot",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"36BFBAC9A0F30A35",
+				"1824ED6BFD132C8E"
+			],
+			"description": [
+				"Procure o Sea Dragon em oceanos profundos. Leve respiração aquática e prepare magias que funcionam debaixo d’água. O Ice and Fire: Expansion tem materiais e equipamentos próprios para as criaturas marinhas.",
+				"",
+				"Pré-requisitos: O primeiro Dragonsteel · Um mundo de biomas"
+			],
+			"tasks": [
+				{
+					"id": "494D84796A7656EF",
+					"type": "kill",
+					"entity": "waterdragons:water_dragon",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "0D2F70B56CF4301B",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 3
+				},
+				{
+					"id": "6CFFDC84C3B7F93F",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				},
+				{
+					"id": "2368D10ACAAACD9B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "5AA41350056AC5B1",
+			"title": "A caçada tóxica",
+			"x": 13.25,
+			"y": 0,
+			"icon": "irons_spellbooks:poisonward_ring",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"36BFBAC9A0F30A35"
+			],
+			"description": [
+				"Procure ninhos e escamas do Poison Dragons. Leve meios de se curar e evite permanecer nas áreas atingidas pelo ataque venenoso.",
+				"",
+				"Pré-requisitos: O primeiro Dragonsteel"
+			],
+			"tasks": [
+				{
+					"id": "13DFB9366E9D9596",
+					"type": "kill",
+					"entity": "poisondragons:poison_dragon",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "680535484BE00A84",
+					"type": "item",
+					"item": "irons_spellbooks:poisonward_ring"
+				},
+				{
+					"id": "0BA58843389BC9B7",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 3
+				},
+				{
+					"id": "32ABF77A0C654640",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "070DA238232B7D83",
+			"title": "Bestiário · Gelo que anda",
+			"x": 2.65,
+			"y": -1.075,
+			"icon": "iceandfire:ice_dragon_blood",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"38F479D82003DDB9",
+				"231D263825BDD774"
+			],
+			"description": [
+				"Busque covis em regiões frias. Leve um frasco para colher o sangue antes de esgotar a carcaça; a coleta faz parte do dossiê.",
+				"",
+				"Pré-requisitos: O bestiário · Rota de abastecimento"
+			],
+			"tasks": [
+				{
+					"id": "16B09B6BC38E7D74",
+					"type": "kill",
+					"entity": "iceandfire:ice_dragon",
+					"value": 1L
+				},
+				{
+					"id": "3518B151F1BEFC06",
+					"type": "item",
+					"item": "iceandfire:ice_dragon_blood"
+				}
+			],
+			"rewards": [
+				{
+					"id": "6BCC2AE8028D8ACF",
+					"type": "item",
+					"item": "iceandfire:ice_dragon_blood",
+					"count": 4
+				},
+				{
+					"id": "621A6CA2054D9232",
+					"type": "item",
+					"item": "iceandfire:dragonbone",
+					"count": 8
+				},
+				{
+					"id": "0381096E73A2103B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9
+				}
+			]
+		},
+		{
+			"id": "46911710D42874BB",
+			"title": "Bestiário · Trovoada de escamas",
+			"x": 5.3,
+			"y": 1.075,
+			"icon": "iceandfire:lightning_dragon_blood",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"75021404E2F70E79",
+				"1824ED6BFD132C8E"
+			],
+			"description": [
+				"Em campo aberto, mantenha distância das áreas de impacto e escolha cobertura sólida. Leve algum método de alcançar um covil alto ou escavar um subterrâneo.",
+				"",
+				"Pré-requisitos: Caçada ao dragão de fogo · Um mundo de biomas"
+			],
+			"tasks": [
+				{
+					"id": "50E60E821F462E39",
+					"type": "kill",
+					"entity": "iceandfire:lightning_dragon",
+					"value": 1L
+				},
+				{
+					"id": "631EB16F09E641A3",
+					"type": "item",
+					"item": "iceandfire:lightning_dragon_blood"
+				}
+			],
+			"rewards": [
+				{
+					"id": "1A35E5176775ABDE",
+					"type": "item",
+					"item": "iceandfire:lightning_dragon_blood",
+					"count": 4
+				},
+				{
+					"id": "65025F77BD3CF1A5",
+					"type": "item",
+					"item": "iceandfire:dragonbone",
+					"count": 8
+				},
+				{
+					"id": "3D833131477EC5B5",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9
+				}
+			]
+		},
+		{
+			"id": "679C9E854366D567",
+			"title": "Bestiário · Três forjas",
+			"x": 13.25,
+			"y": 2.15,
+			"icon": "iceandfire:dragonsteel_fire_ingot",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"36BFBAC9A0F30A35",
+				"070DA238232B7D83",
+				"46911710D42874BB"
+			],
+			"description": [
+				"Cada Dragonforge precisa de sopro e sangue do elemento correspondente. Mostre um lingote de cada tipo para comprovar domínio das três forjas.",
+				"",
+				"Pré-requisitos: O primeiro Dragonsteel · Bestiário · Gelo que anda · Bestiário · Trovoada de escamas"
+			],
+			"tasks": [
+				{
+					"id": "58B8B6EBE8919203",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot"
+				},
+				{
+					"id": "0D2F84DCB12CD73C",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_lightning_ingot"
+				},
+				{
+					"id": "3CB555355752EB57",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_ice_ingot"
+				}
+			],
+			"rewards": [
+				{
+					"id": "359BA36FB22366A3",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_ice_ingot",
+					"count": 3
+				},
+				{
+					"id": "702EB014973583E8",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_lightning_ingot",
+					"count": 3
+				},
+				{
+					"id": "56053B8616F799F9",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "7DC854E4F3696248",
+			"title": "Bestiário · Olhos cobertos",
+			"x": 2.65,
+			"y": 1.075,
+			"icon": "iceandfire:dragonbone",
+			"shape": "diamond",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"38F479D82003DDB9",
+				"0A96B98309700098"
+			],
+			"description": [
+				"Entre no templo da Górgona com proteção para os olhos. Consulte o Bestiário antes do encontro e mantenha distância quando ela se preparar para atacar.",
+				"",
+				"Pré-requisitos: O bestiário · Patrulha de três sinais"
+			],
+			"tasks": [
+				{
+					"id": "4B563FD4C263BF2D",
+					"type": "structure",
+					"structure": "iceandfire:gorgon_temple"
+				},
+				{
+					"id": "6B61738E13057B04",
+					"type": "kill",
+					"entity": "iceandfire:gorgon",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "2CE1F472ED978CCF",
+					"type": "item",
+					"item": "iceandfire:dragonbone"
+				},
+				{
+					"id": "14F675DCA2081DE6",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				},
+				{
+					"id": "4CC039DAAC50A44E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "5C87F14B20D58C7B",
+			"title": "Bestiário · Serpentes em alto-mar",
+			"x": 2.65,
+			"y": 3.2249999999999996,
+			"icon": "iceandfire:sea_serpent_fang",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"38F479D82003DDB9",
+				"04E23F385AE87686"
+			],
+			"description": [
+				"Ataque a serpente de uma posição com saída para terra. Presas próprias da criatura confirmam que o encontro rendeu material para o equipamento Tide Guardian.",
+				"",
+				"Pré-requisitos: O bestiário · Cartografia · Sal e prismarinho"
+			],
+			"tasks": [
+				{
+					"id": "1BF0D3CE76CB7584",
+					"type": "advancement",
+					"advancement": "iceandfire:iceandfire/kill_sea_serpent"
+				},
+				{
+					"id": "28C50804B336F26C",
+					"type": "item",
+					"item": "iceandfire:sea_serpent_fang"
+				}
+			],
+			"rewards": [
+				{
+					"id": "12E9FB48AC2AFDBA",
+					"type": "item",
+					"item": "iceandfire:sea_serpent_fang",
+					"count": 6
+				},
+				{
+					"id": "6BACBFD1DF641B43",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "346431157AF56DBB",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "55C7A0A51F9FADA4",
+			"title": "Bestiário · Faísca entre linhagens",
+			"x": 15.899999999999999,
+			"y": 0,
+			"icon": "iaf_hybrids:dragonegg_frostfire",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"679C9E854366D567",
+				"41A5AF3D9F255A7E"
+			],
+			"description": [
+				"Cruze um dragão de fogo com um de gelo de sexos opostos usando o núcleo indicado pelo Dragon Hybrids. Registre o ovo no inventário antes de incubá-lo sobre gelo azul ou fogueira das almas.",
+				"",
+				"Pré-requisitos: Bestiário · Três forjas · Do covil ao ovo"
+			],
+			"tasks": [
+				{
+					"id": "18D4254CE20400B7",
+					"type": "item",
+					"item": "iaf_hybrids:dragonegg_frostfire"
+				}
+			],
+			"rewards": [
+				{
+					"id": "6FA4FF8186BFFAB2",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 3
+				},
+				{
+					"id": "4C42920F0D7D92F8",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_ice_ingot",
+					"count": 3
+				},
+				{
+					"id": "2DFA57246C76ABDD",
+					"type": "item",
+					"item": "iceandfire:dragon_meal",
+					"count": 12
+				},
+				{
+					"id": "3DC32439EFA907F8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 13
+				}
+			]
+		}
+	]
+}

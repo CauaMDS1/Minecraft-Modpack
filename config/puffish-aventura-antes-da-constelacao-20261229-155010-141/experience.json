@@ -1,0 +1,40 @@
+{
+  "level_limit": 40,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "40 + min(level, 20) * 20 + max(level - 20, 0) * 12"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:kill_entity",
+      "data": {
+        "variables": {
+          "dropped_xp": {
+            "operations": [
+              {
+                "type": "get_dropped_experience"
+              }
+            ]
+          },
+          "max_health": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "get_max_health"
+              }
+            ]
+          }
+        },
+        "experience": "min(320, dropped_xp * 1.5 + max_health / 10)",
+        "anti_farming": {
+          "limit_per_chunk": 24,
+          "reset_after_seconds": 180
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Caminhos da Aventura",
+  "description": "Constelação da Vigília. Doze escolas independentes partem do Aventureiro. Use a roda do mouse para ampliar ou afastar e arraste para explorar os ramos. Os nós de coroa ficam no fim de cada escola.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:compass"
+    }
+  },
+  "background": {
+    "texture": "novo_vigilia:textures/constelacao/vale_da_vigilia.png",
+    "width": 1672,
+    "height": 941,
+    "position": "fill"
+  },
+  "unlocked_by_default": true,
+  "starting_points": 2,
+  "exclusive_root": false
+}

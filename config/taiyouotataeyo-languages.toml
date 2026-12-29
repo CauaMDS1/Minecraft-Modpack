@@ -1,0 +1,13 @@
+
+#サンナンのドラゴン - 言語設定（各プレイヤーが自分で設定します）。
+#Ice and Fire: New Dragons - language / 语言
+[languages]
+	#Language of every text of this mod: english, german, spanish, italian, korean, japanese or chinese.
+	#It is independent of the game's own language. Advancements keep their own wording in every language.
+	#Sprache aller Texte dieser Mod / Idioma de todos los textos del mod / Lingua di tutti i testi della mod
+	#이 모드의 모든 글의 언어 / このMODのすべての文章の言語 / 本模组所有文字的语言
+	language = "english"
+	#Internal: the last update that set the language back to English. Leave it alone.
+	#Range: 0 ~ 1000
+	language_reset = 1
+

@@ -1,0 +1,14 @@
+{
+	version: 1
+	uuid: "06712d572f7730af9986812feba0f9db"
+	name: "CauaApelao#06712d57"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

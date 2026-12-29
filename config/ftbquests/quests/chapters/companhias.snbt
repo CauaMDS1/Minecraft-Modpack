@@ -1,0 +1,861 @@
+{
+	"id": "422DFF57BFDEED56",
+	"filename": "companhias",
+	"title": "Companhias da Vigília",
+	"icon": "minecraft:compass",
+	"group": "4B2B4CB83E70B928",
+	"order_index": 2,
+	"always_invisible": false,
+	"subtitle": [
+		"Três formas de avançar. Complete o treinamento de uma companhia para receber a licença; as outras continuam disponíveis."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "122A8969A1592F2B",
+			"title": "Muralha · Formação",
+			"x": 0,
+			"y": -2.15,
+			"icon": "minecraft:iron_chestplate",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0A96B98309700098"
+			],
+			"description": [
+				"Sua função é segurar a linha de frente. Feche distância entre coberturas e só abaixe o escudo para atacar ou recuperar terreno.",
+				"",
+				"Pré-requisitos: Patrulha de três sinais"
+			],
+			"tasks": [
+				{
+					"id": "54E3BC4C0AB3AB3A",
+					"type": "item",
+					"item": "minecraft:iron_chestplate"
+				},
+				{
+					"id": "28BCB5B98D383AFA",
+					"type": "item",
+					"item": "minecraft:shield"
+				},
+				{
+					"id": "3F1EAACA035EE9A4",
+					"type": "kill",
+					"entity": "minecraft:pillager",
+					"value": 5L
+				}
+			],
+			"rewards": [
+				{
+					"id": "45A1D02AE2EF1408",
+					"type": "item",
+					"item": "irons_spellbooks:protection_upgrade_orb"
+				},
+				{
+					"id": "1CAD4700E1EBCDF4",
+					"type": "item",
+					"item": "minecraft:iron_ingot",
+					"count": 6
+				},
+				{
+					"id": "370BA13AF986FF0B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "06ED6774C6AE4557",
+			"title": "Muralha · Contra-ataque",
+			"x": 2.65,
+			"y": -2.15,
+			"icon": "spartanweaponry:iron_glaive",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"122A8969A1592F2B",
+				"0DCD6A66306946AD"
+			],
+			"description": [
+				"Ensaie o alcance da glaive na fortaleza. Use o escudo para abrir a troca de golpes e a arma longa para manter esqueletos do lado de fora.",
+				"",
+				"Pré-requisitos: Muralha · Formação · Uma passagem para o Nether"
+			],
+			"tasks": [
+				{
+					"id": "6A8BC9BB81833786",
+					"type": "item",
+					"item": "spartanweaponry:iron_glaive"
+				},
+				{
+					"id": "739311B5652AE258",
+					"type": "kill",
+					"entity": "minecraft:wither_skeleton",
+					"value": 4L
+				}
+			],
+			"rewards": [
+				{
+					"id": "6CF53D8EFEFED12E",
+					"type": "item",
+					"item": "cataclysm:bulwark_of_the_flame"
+				},
+				{
+					"id": "618AD4ECE2AE4940",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "3AA99C2F1D4A71BC",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "6AF58473B568B0E8",
+			"title": "Farol · Fogo à distância",
+			"x": 0,
+			"y": 0,
+			"icon": "minecraft:bow",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0A96B98309700098",
+				"1585A785534FBB49"
+			],
+			"description": [
+				"Mantenha um arco e munição de reserva. Lute em área aberta e guarde flechas para quando os fantasmas iniciarem o mergulho.",
+				"",
+				"Pré-requisitos: Patrulha de três sinais · Marque o caminho de volta"
+			],
+			"tasks": [
+				{
+					"id": "70832AFE7D6D451A",
+					"type": "item",
+					"item": "minecraft:bow"
+				},
+				{
+					"id": "38C9BBAC1AF44DF2",
+					"type": "item",
+					"item": "minecraft:arrow",
+					"count": 24
+				},
+				{
+					"id": "7739000FF81014A2",
+					"type": "kill",
+					"entity": "minecraft:phantom",
+					"value": 3L
+				}
+			],
+			"rewards": [
+				{
+					"id": "2BFC5418C3B72046",
+					"type": "item",
+					"item": "irons_spellbooks:ender_upgrade_orb"
+				},
+				{
+					"id": "2D5BCA32FDB802FF",
+					"type": "item",
+					"item": "minecraft:feather",
+					"count": 8
+				},
+				{
+					"id": "56D6587C1E84D0E7",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "0EC787F2CEB7EC74",
+			"title": "Farol · Franco-atirador",
+			"x": 2.65,
+			"y": 0,
+			"icon": "spartanweaponry:iron_longbow",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"6AF58473B568B0E8",
+				"0F8E90735AD3210A"
+			],
+			"description": [
+				"O arco longo do Spartan favorece ataques deliberados. Abra ângulos à distância e use cobertura para recarregar quando os Blazes dispararem.",
+				"",
+				"Pré-requisitos: Farol · Fogo à distância · Cartografia · Fortaleza de cinzas"
+			],
+			"tasks": [
+				{
+					"id": "4526B6B8B547AE21",
+					"type": "item",
+					"item": "spartanweaponry:iron_longbow"
+				},
+				{
+					"id": "2011E42F9C19E590",
+					"type": "kill",
+					"entity": "minecraft:blaze",
+					"value": 8L
+				}
+			],
+			"rewards": [
+				{
+					"id": "1EAC95B5C8A1A716",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "7D289418F13D349A",
+					"type": "item",
+					"item": "minecraft:spectral_arrow",
+					"count": 20
+				},
+				{
+					"id": "41FFE5DD606639A8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "5A7EF025BD3D6CE4",
+			"title": "Círculo · Mana e preparo",
+			"x": 0,
+			"y": 2.15,
+			"icon": "irons_spellbooks:mana_ring",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0A96B98309700098",
+				"500FEEB2C79F076B"
+			],
+			"description": [
+				"Use o anel no slot de Curios e compare o tempo de recarga e o custo de suas magias. Escolha um feitiço de resposta rápida para combates apertados.",
+				"",
+				"Pré-requisitos: Patrulha de três sinais · Da tinta ao feitiço"
+			],
+			"tasks": [
+				{
+					"id": "5E6CBA289C110DE6",
+					"type": "item",
+					"item": "irons_spellbooks:mana_ring"
+				},
+				{
+					"id": "1E036A0907436FBD",
+					"type": "item",
+					"item": "irons_spellbooks:scroll_forge"
+				},
+				{
+					"id": "5D96F49E96CFAE10",
+					"type": "item",
+					"item": "irons_spellbooks:arcane_essence",
+					"count": 12
+				}
+			],
+			"rewards": [
+				{
+					"id": "7081CAF7A8A58AE7",
+					"type": "item",
+					"item": "irons_spellbooks:cooldown_upgrade_orb"
+				},
+				{
+					"id": "107622E0B5D9F845",
+					"type": "item",
+					"item": "irons_spellbooks:rare_ink",
+					"count": 3
+				},
+				{
+					"id": "0C2D33C33353B154",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "65D9557C58804A0C",
+			"title": "Círculo · Reserva arcana",
+			"x": 2.65,
+			"y": 2.15,
+			"icon": "irons_spellbooks:diamond_spell_book",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5A7EF025BD3D6CE4",
+				"5401609880D12431"
+			],
+			"description": [
+				"Melhore o grimório antes de ir atrás de um chefe. Separe mana para defesa ou mobilidade e use a oficina para preencher lacunas de seu conjunto de feitiços.",
+				"",
+				"Pré-requisitos: Círculo · Mana e preparo · Especialize seu equipamento"
+			],
+			"tasks": [
+				{
+					"id": "03101226C5B4A3F3",
+					"type": "item",
+					"item": "irons_spellbooks:diamond_spell_book"
+				},
+				{
+					"id": "5ECD098542B85FD5",
+					"type": "item",
+					"item": "apprenticecodex:apprentice_desk"
+				},
+				{
+					"id": "24F6A7A844BDCDD5",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 2
+				}
+			],
+			"rewards": [
+				{
+					"id": "0F431DB8EF164AA0",
+					"type": "item",
+					"item": "irons_spellbooks:mana_upgrade_orb"
+				},
+				{
+					"id": "0885D60A8A5D5492",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink"
+				},
+				{
+					"id": "2A8CE611120B376B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "149ADAD202E40629",
+			"title": "Licença de campo",
+			"x": 5.3,
+			"y": -3.2249999999999996,
+			"icon": "explorerscompass:explorerscompass",
+			"shape": "diamond",
+			"size": 1.25,
+			"min_required_dependencies": 1,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"06ED6774C6AE4557",
+				"0EC787F2CEB7EC74",
+				"65D9557C58804A0C"
+			],
+			"description": [
+				"Uma companhia treinada é suficiente. A licença abre os dossiês avançados da Vigília e a segunda prateleira do mercado.",
+				"",
+				"Complete uma destas rotas: Muralha · Contra-ataque · Farol · Franco-atirador · Círculo · Reserva arcana",
+				"Conclusão de capítulo. Concede 400 XP da árvore de habilidades uma vez por jogador."
+			],
+			"tasks": [
+				{
+					"id": "049C0276A41AB5C1",
+					"type": "item",
+					"item": "explorerscompass:explorerscompass"
+				},
+				{
+					"id": "5AE71282E54FD8C1",
+					"type": "item",
+					"item": "sophisticatedbackpacks:backpack"
+				}
+			],
+			"rewards": [
+				{
+					"id": "21DE61A3DB2BF0BB",
+					"type": "item",
+					"item": "waystones:waystone",
+					"count": 2
+				},
+				{
+					"id": "36FA835DA6F6CE59",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 5
+				},
+				{
+					"id": "73D26A4399F831E8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				},
+				{
+					"id": "612AD9E4610EC747",
+					"type": "command",
+					"title": "+400 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/companhias",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": false,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "245C1D72065B714A",
+			"title": "Muralha · Vanguarda de prata",
+			"x": 5.3,
+			"y": -1.075,
+			"icon": "minecraft:diamond_chestplate",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"06ED6774C6AE4557"
+			],
+			"description": [
+				"Use passagens estreitas para lidar com os Vindicators um de cada vez. Consolide sua defesa antes de levar a companhia para uma arena aberta.",
+				"",
+				"Pré-requisitos: Muralha · Contra-ataque"
+			],
+			"tasks": [
+				{
+					"id": "2DA421CB75777D78",
+					"type": "item",
+					"item": "minecraft:diamond_chestplate"
+				},
+				{
+					"id": "3355F18809785035",
+					"type": "item",
+					"item": "iceandfire:silver_ingot",
+					"count": 6
+				},
+				{
+					"id": "2DA6935F84D81702",
+					"type": "kill",
+					"entity": "minecraft:vindicator",
+					"value": 5L
+				}
+			],
+			"rewards": [
+				{
+					"id": "359FACE72A5654D8",
+					"type": "item",
+					"item": "irons_spellbooks:protection_upgrade_orb",
+					"count": 2
+				},
+				{
+					"id": "24DCFB5FE203165D",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 5
+				},
+				{
+					"id": "7F247B248A5425B0",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "06366F2B629E8CDA",
+			"title": "Muralha · Defesa contra o cerco",
+			"x": 7.949999999999999,
+			"y": -1.075,
+			"icon": "cataclysm:bulwark_of_the_flame",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"245C1D72065B714A",
+				"01F3BC506F1D0C1B"
+			],
+			"description": [
+				"Teste escudo e arma longa contra Ravagers. Conheça o alcance da investida e prepare espaço de retirada entre os ataques.",
+				"",
+				"Pré-requisitos: Muralha · Vanguarda de prata · A pirâmide amaldiçoada"
+			],
+			"tasks": [
+				{
+					"id": "4B1FD16D7BB0ADB9",
+					"type": "item",
+					"item": "cataclysm:bulwark_of_the_flame"
+				},
+				{
+					"id": "48A2700C706A6539",
+					"type": "kill",
+					"entity": "minecraft:ravager",
+					"value": 2L
+				}
+			],
+			"rewards": [
+				{
+					"id": "6A78218FA9C3B515",
+					"type": "item",
+					"item": "cataclysm:ignitium_boots"
+				},
+				{
+					"id": "28B1A77F5AF350CE",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 3
+				},
+				{
+					"id": "43D0D7684DD57849",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "1236430F5879697A",
+			"title": "Farol · Trajetória sob pressão",
+			"x": 5.3,
+			"y": 1.075,
+			"icon": "minecraft:crossbow",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0EC787F2CEB7EC74"
+			],
+			"description": [
+				"Leve um arco de reposição e projéteis quando cruzar grandes lagos de lava. Use as flechas espectrais para acompanhar inimigos entre obstáculos.",
+				"",
+				"Pré-requisitos: Farol · Franco-atirador"
+			],
+			"tasks": [
+				{
+					"id": "19576EBB228A4802",
+					"type": "item",
+					"item": "minecraft:crossbow"
+				},
+				{
+					"id": "5B5516B13B774CEF",
+					"type": "item",
+					"item": "minecraft:spectral_arrow",
+					"count": 16
+				},
+				{
+					"id": "3CDC749983117A93",
+					"type": "kill",
+					"entity": "minecraft:ghast",
+					"value": 4L
+				}
+			],
+			"rewards": [
+				{
+					"id": "0944E526E287324D",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 5
+				},
+				{
+					"id": "6C998349DAD5610C",
+					"type": "item",
+					"item": "minecraft:spectral_arrow",
+					"count": 32
+				},
+				{
+					"id": "0992F72A2191ADBD",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "6976F878A84AE1D1",
+			"title": "Farol · Vigia das ilhas",
+			"x": 7.949999999999999,
+			"y": 1.075,
+			"icon": "spartancataclysm:cursium_longbow",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1236430F5879697A",
+				"7315E6252FB9CDA4"
+			],
+			"description": [
+				"Equipe o arco de Cursium e cace em cidades do End. Seja conservador com a mobilidade enquanto estiver sob o efeito de levitação.",
+				"",
+				"Pré-requisitos: Farol · Trajetória sob pressão · Cartografia · Ilhas exteriores"
+			],
+			"tasks": [
+				{
+					"id": "0E1BEECA18002EE5",
+					"type": "item",
+					"item": "spartancataclysm:cursium_longbow"
+				},
+				{
+					"id": "73E0A7C9F900914E",
+					"type": "kill",
+					"entity": "minecraft:shulker",
+					"value": 6L
+				}
+			],
+			"rewards": [
+				{
+					"id": "05B16352AC82C7A1",
+					"type": "item",
+					"item": "spartancataclysm:cursium_heavy_crossbow"
+				},
+				{
+					"id": "0819D70D82811FF1",
+					"type": "item",
+					"item": "minecraft:spectral_arrow",
+					"count": 40
+				},
+				{
+					"id": "70FE56C33616FCB7",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "46BF5B561C0898BE",
+			"title": "Círculo · Três escolas de resposta",
+			"x": 5.3,
+			"y": 3.2249999999999996,
+			"icon": "irons_spellbooks:fire_upgrade_orb",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"65D9557C58804A0C",
+				"056172037557BF0D"
+			],
+			"description": [
+				"Prepare alternativas para resistências diferentes. Reserve o orbe da escola favorita para sua peça principal e use as outras escolas em equipamento auxiliar.",
+				"",
+				"Pré-requisitos: Círculo · Reserva arcana · Biblioteca · Foco de conjuração"
+			],
+			"tasks": [
+				{
+					"id": "1D94F60F0A86813A",
+					"type": "item",
+					"item": "irons_spellbooks:fire_upgrade_orb"
+				},
+				{
+					"id": "311EDACE8F4956BE",
+					"type": "item",
+					"item": "irons_spellbooks:ice_upgrade_orb"
+				},
+				{
+					"id": "38F532F4ED1EE944",
+					"type": "item",
+					"item": "irons_spellbooks:lightning_upgrade_orb"
+				}
+			],
+			"rewards": [
+				{
+					"id": "0DDFF6CC28AA9D64",
+					"type": "item",
+					"item": "traveloptics:amulet_of_spectral_shift"
+				},
+				{
+					"id": "3F37F057B015D1D2",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 3
+				},
+				{
+					"id": "289834994051A53A",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		}
+	]
+}

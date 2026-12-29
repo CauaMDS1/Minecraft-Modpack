@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "concluido": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "novo_vigilia:xp/capitulo/aprendizes"
+  }
+}

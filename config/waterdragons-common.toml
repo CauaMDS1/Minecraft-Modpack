@@ -1,0 +1,34 @@
+
+[sea_dragons]
+	#Max health for sea dragons (reached at full growth)
+	#Range: 1.0 ~ 10000.0
+	seaDragonBaseHealth = 500.0
+	#Max attack damage for sea dragons (reached at full growth)
+	#Range: 1.0 ~ 1000.0
+	seaDragonAttackDamage = 12.0
+	#Roar cooldown in ticks for sea dragons
+	#Range: 0 ~ 10000
+	seaDragonRoarCooldown = 80
+
+[reaper_dragons]
+	#Base max health for reaper dragons
+	#Range: 1.0 ~ 10000.0
+	reaperDragonBaseHealth = 1250.0
+	#Base attack damage for reaper dragons
+	#Range: 1.0 ~ 1000.0
+	reaperDragonAttackDamage = 20.0
+	#Roar cooldown in ticks for reaper dragons
+	#Range: 0 ~ 10000
+	reaperDragonRoarCooldown = 100
+
+[eggs]
+	#Ticks for a water dragon egg to hatch (20 ticks = 1 second, 7200 = 6 minutes)
+	#Range: 1 ~ 1000000
+	waterDragonEggHatchTime = 7200
+	#Ticks for a reaper dragon egg to hatch (20 ticks = 1 second, 7200 = 6 minutes)
+	#Range: 1 ~ 1000000
+	reaperDragonEggHatchTime = 7200
+	#Ticks for an abyssal dragon egg to hatch (20 ticks = 1 second, 7200 = 6 minutes)
+	#Range: 1 ~ 1000000
+	abyssalDragonEggHatchTime = 7200
+

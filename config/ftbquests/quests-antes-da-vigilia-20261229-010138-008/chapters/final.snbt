@@ -1,0 +1,400 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "final"
+	group: ""
+	icon: "minecraft:dragon_head"
+	id: "2B831FD9C511E465"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1B842732546B67AE"
+				"0DB33E56448C1132"
+			]
+			description: [
+				"Encontre a fortaleza reformulada pelo YUNG com Olhos do Ender. Leve arco, água e forma de reduzir dano de queda, quebre os cristais e vença o dragão."
+				""
+				"Pré-requisitos: Tecnomancia do Harbinger · A arena de Ignis"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:netherite_spell_book"
+			id: "1C41C3026FCC9262"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6E7136C589D3421A"
+					item: "irons_spellbooks:netherite_spell_book"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0050EE2C9C70C16F"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "720AD2DA7ECC9779"
+					item: "waystones:end_stone_waystone"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "56FBC1710524DA92"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O dragão do End"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Procure a Ruined Citadel no End com o Eye of Void. Marque o caminho e leve mobilidade para se reposicionar na arena do Ender Guardian."
+				""
+				"Pré-requisitos: O dragão do End"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:gauntlet_of_guard"
+			id: "406AC58BAA5BADC0"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "2308DA6CB9FCADE5"
+					item: "cataclysm:gauntlet_of_guard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B8DEBD4F0D984AA"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "20DE9C82B2472A1E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Guardião do End"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0DB33E56448C1132"
+				"5F12042E6739679C"
+				"406AC58BAA5BADC0"
+			]
+			description: [
+				"Use o JEI para consultar Abyssal Ashes do Primed Soul e ofereça-as no Altar of Fire. Prepare armadura, cura e feitiços para uma luta mais longa que a de Ignis."
+				""
+				"Pré-requisitos: A arena de Ignis · O Leviatã · O Guardião do End"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "cataclysm_primed_soul:lavatein"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6DE26414883851A5"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5496965BE9323139"
+					item: {
+						Count: 1
+						id: "cataclysm_primed_soul:lavatein"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "06941D19CC83BD1E"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2960944EEFD0133E"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm_primed_soul:ignis_prime"
+				id: "4CECD3CDAB123A22"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ignis Prime"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["406AC58BAA5BADC0"]
+			description: [
+				"Consulte as receitas ligadas à espada do cavaleiro no JEI. A oferenda é feita na tumba antiga. Enfrente o cavaleiro e suas armas fantasmagóricas com espaço para se esquivar."
+				""
+				"Pré-requisitos: A prisão congelada · O Guardião do End"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:cursium_ingot"
+			id: "0E464374713693DD"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 8
+					id: "5D313B4481022DD4"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					id: "370D79AB533B116D"
+					item: "cataclysm_spellbooks:codex_of_malice_spell_book"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "435B03B5C2403C21"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "cataclysm_primed_soul:maledictus_prime"
+				id: "64EE9C20439CF8BC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maledictus Prime"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36BFBAC9A0F30A35"]
+			description: [
+				"Derrote o Gravemaster e recolha a Gravemaster’s Key. Use a chave no Dread Portal para entrar nas Dread Lands. A tarefa da chave valida a posse antes de usá-la."
+				""
+				"Pré-requisitos: A prisão congelada · O primeiro Dragonsteel"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:dread_key"
+			id: "02CE4AF4068ADDFD"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "604AED8B22C5BD2A"
+					item: "irons_spellbooks:frostward_ring"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4412AFCA64B83E48"
+					item: "irons_spellbooks:greater_healing_potion"
+					type: "item"
+				}
+				{
+					id: "0D82F40ABCD0A0B7"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "dreadlands:gravemaster"
+					id: "4197BFBF49A5F5D2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "0905A5529EDFA031"
+					item: "iceandfire:dread_key"
+					type: "item"
+				}
+			]
+			title: "A chave do Gravemaster"
+			x: 8.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DE26414883851A5"]
+			description: [
+				"Nas Dread Lands, explore os assentamentos congelados e procure a cidadela da rainha. Leve cura, pontos de retorno e opções de ataque à distância. A recompensa inclui as duas relíquias da rainha."
+				""
+				"Pré-requisitos: A chave do Gravemaster · Ignis Prime"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "iceandfire:dread_queen_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4A28D5D1EACFC9B6"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "4A57C27D8523B9A8"
+					item: {
+						Count: 1
+						id: "iceandfire:dread_queen_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "194868EA09D35F41"
+					item: "iceandfire:dread_queen_staff"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "728DF4E735805E5C"
+					item: "iceandfire:dread_shard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "27AC677881E75F26"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "dreadlands:dread_queen"
+				id: "05D194328639A0A1"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A rainha das Dread Lands"
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E464374713693DD"]
+			description: [
+				"Consulte o ritual do Dark Doppelganger no JEI. Ele copia seu equipamento e convoca aliados. Prepare uma arena e leve magias de ataque, defesa e mobilidade."
+				""
+				"Pré-requisitos: Maledictus Prime · Especialize seu equipamento"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:legendary_ink"
+			id: "5E6338DD14DB2C6F"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "0A912A4BDB050A02"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "4A17132D713E5DA3"
+					item: "irons_spellbooks:cooldown_upgrade_orb"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				advancement: "darkdoppelganger:kill"
+				criterion: ""
+				id: "028CEC5F84808469"
+				type: "advancement"
+			}]
+			title: "A última lição do espelho"
+			x: 13.200000000000001d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4A28D5D1EACFC9B6"
+				"0E464374713693DD"
+			]
+			description: [
+				"Você dominou magia, forjou Dragonsteel, atravessou o End e venceu as ameaças da campanha. Resgate sua recompensa e abra o mapa para escolher o próximo covil, templo ou expedição."
+				""
+				"Pré-requisitos: A rainha das Dread Lands · Maledictus Prime · A última lição do espelho · O Obliterator"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "cataclysm:ignitium_elytra_chestplate"
+			id: "57A1A07E47AC704A"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "467BF79BA68BDE4F"
+					item: "cataclysm:ignitium_elytra_chestplate"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "57370EBAE565DD81"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1D724785914BA6F2"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2A518B15E7F3213B"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "6D5F88679FC706A6"
+				type: "checkmark"
+			}]
+			title: "Lenda do Novo"
+			x: 15.400000000000002d
+			y: 0.0d
+		}
+	]
+	title: "O fim e as forças antigas"
+}

@@ -1,0 +1,1320 @@
+{
+	"id": "52C9AB1FADD75804",
+	"filename": "mercado",
+	"title": "Mercado da Vigília",
+	"icon": "minecraft:gold_nugget",
+	"group": "7F22A43BCDA07CD7",
+	"order_index": 10,
+	"always_invisible": false,
+	"subtitle": [
+		"Entregue Marcas da Vigília para comprar insumos. Encomendas raras exigem mais marcas e têm intervalo de reposição.",
+		"O primeiro pedido ou contrato concluído concede 80 XP de habilidade por jogador."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "3E471262AB2313D1",
+			"title": "Barraca · Rações de viagem",
+			"x": 0,
+			"y": 0,
+			"icon": "minecraft:cooked_beef",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"7D9D392D6FEA9ABB"
+			],
+			"description": [
+				"4 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Reabasteça antes de partir para dungeons ou covis.",
+				"",
+				"Pré-requisitos: Abrigo antes do anoitecer"
+			],
+			"tasks": [
+				{
+					"id": "5B48C398499DDB0D",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 4,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "4E2728E04395E32A",
+					"type": "item",
+					"item": "minecraft:cooked_beef",
+					"count": 12,
+					"team_reward": true
+				},
+				{
+					"id": "4F913C1E635412AC",
+					"type": "item",
+					"item": "minecraft:torch",
+					"count": 16,
+					"team_reward": true
+				},
+				{
+					"id": "66B80A6BAD48F5C6",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "25E430ECC1F2D0F3",
+			"title": "Escriba · Frascos para treino",
+			"x": 2.75,
+			"y": 0,
+			"icon": "irons_spellbooks:common_ink",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"2896E0787EC40CAD"
+			],
+			"description": [
+				"5 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Complete o estoque para experimentar novos pergaminhos.",
+				"",
+				"Pré-requisitos: Seu primeiro grimório"
+			],
+			"tasks": [
+				{
+					"id": "194FA5A4F9C286D2",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "7F67BA7D5D3D240F",
+					"type": "item",
+					"item": "irons_spellbooks:common_ink",
+					"count": 6,
+					"team_reward": true
+				},
+				{
+					"id": "6CD12B8D37279DE3",
+					"type": "item",
+					"item": "irons_spellbooks:arcane_essence",
+					"count": 10,
+					"team_reward": true
+				},
+				{
+					"id": "6400F64C6300C14C",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "4186ADE595F9D185",
+			"title": "Boticário · Cura de campo",
+			"x": 5.5,
+			"y": 0,
+			"icon": "irons_spellbooks:greater_healing_potion",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"149ADAD202E40629"
+			],
+			"description": [
+				"8 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Leve os frascos para uma caçada ou use-os como reserva na base.",
+				"",
+				"Pré-requisitos: Licença de campo"
+			],
+			"tasks": [
+				{
+					"id": "39A1FE9E6EDFD78A",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "78E84B7D209AFE5E",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 5,
+					"team_reward": true
+				},
+				{
+					"id": "6CEF6AD978AB8A93",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "7CE3EE2ED94DE3AC",
+			"title": "Caravaneiro · Novo posto",
+			"x": 8.25,
+			"y": 0,
+			"icon": "waystones:waystone",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"328C14A32F753065"
+			],
+			"description": [
+				"9 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Abasteça uma nova base, posto avançado ou entrada de dimensão.",
+				"",
+				"Pré-requisitos: A bandeira no posto"
+			],
+			"tasks": [
+				{
+					"id": "13E293C78BABD45E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "3794091B8467D33D",
+					"type": "item",
+					"item": "waystones:waystone",
+					"team_reward": true
+				},
+				{
+					"id": "1ACAEEC74CA0711C",
+					"type": "item",
+					"item": "create:andesite_alloy",
+					"count": 8,
+					"team_reward": true
+				},
+				{
+					"id": "6E2AA687D5FDD50E",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "4BAD1D2BAC77A4B3",
+			"title": "Ferreiro · Peças mecânicas",
+			"x": 11,
+			"y": 0,
+			"icon": "create:brass_ingot",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"48AC18FAF9796765"
+			],
+			"description": [
+				"11 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Peças para repor uma linha de produção ou ampliar a oficina.",
+				"",
+				"Pré-requisitos: Oficina · Latão sob calor"
+			],
+			"tasks": [
+				{
+					"id": "1068E4BCD8400123",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "198AEC01FA68536C",
+					"type": "item",
+					"item": "create:brass_ingot",
+					"count": 10,
+					"team_reward": true
+				},
+				{
+					"id": "3299CCE524020399",
+					"type": "item",
+					"item": "create:electron_tube",
+					"count": 4,
+					"team_reward": true
+				},
+				{
+					"id": "604A19DED9D610E7",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "191584F64B75D69C",
+			"title": "Tratador · Cuidado da montaria",
+			"x": 0,
+			"y": 2.5,
+			"icon": "iceandfire:dragon_meal",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"41A5AF3D9F255A7E"
+			],
+			"description": [
+				"12 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Comida para o crescimento da montaria e uma flauta de reposição.",
+				"",
+				"Pré-requisitos: Do covil ao ovo"
+			],
+			"tasks": [
+				{
+					"id": "72D9AE69C21611B3",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "0397DDFDB2DA1920",
+					"type": "item",
+					"item": "iceandfire:dragon_meal",
+					"count": 16,
+					"team_reward": true
+				},
+				{
+					"id": "6F84213B5312A1F3",
+					"type": "item",
+					"item": "iceandfire:dragon_flute",
+					"team_reward": true
+				},
+				{
+					"id": "69014D8016B7A198",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "6236154E343EF420",
+			"title": "Forja · Lingotes e tinta",
+			"x": 2.75,
+			"y": 2.5,
+			"icon": "iceandfire:dragonsteel_fire_ingot",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 2700,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"679C9E854366D567"
+			],
+			"description": [
+				"96 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 45 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"Recursos para fabricar um conjunto adicional depois de dominar as próprias forjas.",
+				"",
+				"Pré-requisitos: Bestiário · Três forjas"
+			],
+			"tasks": [
+				{
+					"id": "7463739790DF2055",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 96,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "383C686B3FC7C5A8",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 5,
+					"team_reward": true
+				},
+				{
+					"id": "6D85EFC635094C28",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 3,
+					"team_reward": true
+				},
+				{
+					"id": "6FDBE979A38BE17D",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "0C760EC89F28E5D7",
+			"title": "Arquivista · Tinta épica",
+			"x": 5.5,
+			"y": 2.5,
+			"icon": "irons_spellbooks:epic_ink",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 1800,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"3D65911C2EEF8B9B"
+			],
+			"description": [
+				"78 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 30 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"O arquivo reserva esses materiais para veteranos das arenas do Cataclysm.",
+				"",
+				"Pré-requisitos: Mesa de guerra"
+			],
+			"tasks": [
+				{
+					"id": "0B281EC04C0A5F9E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 78,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "13BF1913D2941C1A",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 6,
+					"team_reward": true
+				},
+				{
+					"id": "313A2A7B722A05CF",
+					"type": "item",
+					"item": "irons_spellbooks:blank_rune",
+					"count": 4,
+					"team_reward": true
+				},
+				{
+					"id": "649168F7DD4C8269",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "07EB97D7C29083F8",
+			"title": "Forja · Metal da prisão",
+			"x": 8.25,
+			"y": 2.5,
+			"icon": "cataclysm:cursium_ingot",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3600,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"793524DCF0146632"
+			],
+			"description": [
+				"180 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 60 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"Uma encomenda de metal para preparar conjuntos alternativos de fim de jogo.",
+				"",
+				"Pré-requisitos: Relicário · O aço das cidadelas"
+			],
+			"tasks": [
+				{
+					"id": "769FFCB13C0C4BC3",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 180,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "45F2244753B7DFDC",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 5,
+					"team_reward": true
+				},
+				{
+					"id": "2F65F609EA0CBABE",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 4,
+					"team_reward": true
+				},
+				{
+					"id": "60B566A7BD54A058",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "5E731391051730FE",
+			"title": "Arquivista · Encomenda lendária",
+			"x": 11,
+			"y": 2.5,
+			"icon": "irons_spellbooks:legendary_ink",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 5400,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"7DA6737A9D2F05F6"
+			],
+			"description": [
+				"240 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 90 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"A prateleira de honra abre após o desfecho da Vigília.",
+				"",
+				"Pré-requisitos: A Última Vigília"
+			],
+			"tasks": [
+				{
+					"id": "40D61FACD7EC18F6",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 240,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "2DD21031A491725A",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 6,
+					"team_reward": true
+				},
+				{
+					"id": "6794609C6807A118",
+					"type": "item",
+					"item": "legendary_monsters:portal_shard",
+					"count": 3,
+					"team_reward": true
+				},
+				{
+					"id": "6F9D1959191B08EA",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "6A09AAAE99D8F54D",
+			"title": "Ferrageiro · Peças de campo",
+			"x": 0,
+			"y": 5,
+			"icon": "create:shaft",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 3,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"438C8025C27AB1CE"
+			],
+			"description": [
+				"4 Marcas da Vigília por compra. Abra a tarefa, entregue as marcas pelo botão e resgate o pedido na coluna de recompensas.",
+				"Um estoque rápido para iniciar ou reparar uma linha de rotação.",
+				"",
+				"Pré-requisitos: Prontidão · Cinto de ferramentas"
+			],
+			"tasks": [
+				{
+					"id": "274E0F75A454C5D0",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 4,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "0F7F67BFDBD7FDCE",
+					"type": "item",
+					"item": "create:shaft",
+					"count": 8,
+					"team_reward": true
+				},
+				{
+					"id": "135F5DC38FF78932",
+					"type": "item",
+					"item": "create:andesite_alloy",
+					"count": 4,
+					"team_reward": true
+				},
+				{
+					"id": "65B195FC7CA02C04",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "0950F000355CB7F6",
+			"title": "Joalheiro · Reserva de mana",
+			"x": 2.75,
+			"y": 5,
+			"icon": "irons_spellbooks:mana_ring",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 900,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5A7EF025BD3D6CE4"
+			],
+			"description": [
+				"42 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 15 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"Um anel de reposição para manter conjuntos de exploração e combate separados.",
+				"",
+				"Pré-requisitos: Círculo · Mana e preparo"
+			],
+			"tasks": [
+				{
+					"id": "5CE77F64C89C46B1",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 42,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "496B5819564EE836",
+					"type": "item",
+					"item": "irons_spellbooks:mana_ring",
+					"team_reward": true
+				},
+				{
+					"id": "35398F8B4C4E65D9",
+					"type": "item",
+					"item": "irons_spellbooks:arcane_essence",
+					"count": 16,
+					"team_reward": true
+				},
+				{
+					"id": "6B78968607A91F69",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "28DB889DDA615D48",
+			"title": "Boticário · Expedição oceânica",
+			"x": 5.5,
+			"y": 5,
+			"icon": "minecraft:prismarine_crystals",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 1200,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"1133A92FDC53DCC2"
+			],
+			"description": [
+				"64 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 20 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"Leve peças para receitas abissais e um cajado de reserva.",
+				"",
+				"Pré-requisitos: Atlas · Na sala dos guardiões"
+			],
+			"tasks": [
+				{
+					"id": "56E0B3A12A4E21C5",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 64,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "3F4858365264BE30",
+					"type": "item",
+					"item": "minecraft:prismarine_crystals",
+					"count": 16,
+					"team_reward": true
+				},
+				{
+					"id": "5C2FBECC402F7441",
+					"type": "item",
+					"item": "cataclysm_spellbooks:coral_staff",
+					"team_reward": true
+				},
+				{
+					"id": "65368E9EFE12F0AA",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "48109143919303B2",
+			"title": "Mestre da forja · Pedido da última vigília",
+			"x": 8.25,
+			"y": 5,
+			"icon": "traveloptics:catalytic_weapon_parts",
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 7200,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"69A0A36EA8C1239F"
+			],
+			"description": [
+				"360 Marcas da Vigília por pedido. Entregue as marcas na tarefa e retire os itens na coluna de recompensas.",
+				"Reposição em 120 minutos após o resgate. Cada pedido entrega um lote por equipe.",
+				"Materiais finais para construir um conjunto alternativo depois de encerrar a campanha.",
+				"",
+				"Pré-requisitos: Epílogo · Os marcos voltam a arder"
+			],
+			"tasks": [
+				{
+					"id": "7BA4F1A81FE05CA0",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 360,
+					"consume_items": true,
+					"match_nbt": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "36695D7516D33D25",
+					"type": "item",
+					"item": "traveloptics:catalytic_weapon_parts",
+					"count": 6,
+					"team_reward": true
+				},
+				{
+					"id": "67721332410130D4",
+					"type": "item",
+					"item": "legendary_monsters:portal_shard",
+					"count": 5,
+					"team_reward": true
+				},
+				{
+					"id": "51D0960E74A8826D",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 8,
+					"team_reward": true
+				},
+				{
+					"id": "652773BED009C42C",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "65CEEA5ABF5178EC",
+			"title": "Contrato · Colheita do posto",
+			"x": 11,
+			"y": 5,
+			"icon": {
+				"id": "minecraft:gold_nugget",
+				"Count": 1,
+				"tag": {
+					"NovoVigilia": 1,
+					"display": {
+						"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+						"Lore": [
+							"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+						]
+					}
+				}
+			},
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 180,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"6FDF45D82669FC88"
+			],
+			"description": [
+				"Entregue fardos e cenoura. A cooperativa paga as Marcas para financiar as patrulhas.",
+				"Entregue os materiais pelo botão de cada tarefa. Resgate as Marcas para encerrar o pedido e aguarde o próximo contrato.",
+				"",
+				"Pré-requisitos: Prontidão · A despensa do posto"
+			],
+			"tasks": [
+				{
+					"id": "486A5C3C3747F5B8",
+					"type": "item",
+					"item": "minecraft:hay_block",
+					"count": 6,
+					"consume_items": true
+				},
+				{
+					"id": "71CCD418218E7ED2",
+					"type": "item",
+					"item": "minecraft:carrot",
+					"count": 32,
+					"consume_items": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "21106C9C3AADED1E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8,
+					"team_reward": true
+				},
+				{
+					"id": "6D5F79D8E10310D9",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "151B757A24F35B17",
+			"title": "Contrato · Minério para o posto",
+			"x": 0,
+			"y": 7.5,
+			"icon": {
+				"id": "minecraft:gold_nugget",
+				"Count": 1,
+				"tag": {
+					"NovoVigilia": 1,
+					"display": {
+						"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+						"Lore": [
+							"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+						]
+					}
+				}
+			},
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 240,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"2700DB18E7524B1E"
+			],
+			"description": [
+				"Entregue minério bruto antes de fundi-lo. A reserva do posto usa cobre e ferro para reposição e ferramentas.",
+				"Entregue os materiais pelo botão de cada tarefa. Resgate as Marcas para encerrar o pedido e aguarde o próximo contrato.",
+				"",
+				"Pré-requisitos: Prontidão · Primeira jazida"
+			],
+			"tasks": [
+				{
+					"id": "2FA20B19CB754893",
+					"type": "item",
+					"item": "minecraft:raw_copper",
+					"count": 32,
+					"consume_items": true
+				},
+				{
+					"id": "22EB611D2404CDA3",
+					"type": "item",
+					"item": "minecraft:raw_iron",
+					"count": 20,
+					"consume_items": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "1D1B08268D278CA9",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10,
+					"team_reward": true
+				},
+				{
+					"id": "6135EDBA3C213EB0",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "0FE1B83C14A06E65",
+			"title": "Contrato · Saque da ronda",
+			"x": 2.75,
+			"y": 7.5,
+			"icon": {
+				"id": "minecraft:gold_nugget",
+				"Count": 1,
+				"tag": {
+					"NovoVigilia": 1,
+					"display": {
+						"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+						"Lore": [
+							"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+						]
+					}
+				}
+			},
+			"shape": "square",
+			"can_repeat": true,
+			"repeat_cooldown": 300,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"149ADAD202E40629",
+				"0A96B98309700098"
+			],
+			"description": [
+				"Volte com materiais de três tipos de criaturas. A Vigília paga pelas entregas e repõe as armadilhas dos postos.",
+				"Entregue os materiais pelo botão de cada tarefa. Resgate as Marcas para encerrar o pedido e aguarde o próximo contrato.",
+				"",
+				"Pré-requisitos: Licença de campo · Patrulha de três sinais"
+			],
+			"tasks": [
+				{
+					"id": "17525346CBEDF04B",
+					"type": "item",
+					"item": "minecraft:bone",
+					"count": 32,
+					"consume_items": true
+				},
+				{
+					"id": "479AECD34CD066C2",
+					"type": "item",
+					"item": "minecraft:rotten_flesh",
+					"count": 32,
+					"consume_items": true
+				},
+				{
+					"id": "38397DE413160E18",
+					"type": "item",
+					"item": "minecraft:string",
+					"count": 24,
+					"consume_items": true
+				}
+			],
+			"rewards": [
+				{
+					"id": "72127EA5F25137CB",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12,
+					"team_reward": true
+				},
+				{
+					"id": "6DE398BC5E66898A",
+					"type": "command",
+					"title": "+80 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/mercado",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": true,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		}
+	]
+}

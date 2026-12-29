@@ -1,0 +1,14 @@
+{
+  "title": "Caminhos da Aventura",
+  "description": "Ganhe experiência de habilidade ao derrotar criaturas. Misture magia, espada, arco, defesa e crítico.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:compass"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true,
+  "starting_points": 2,
+  "exclusive_root": false
+}

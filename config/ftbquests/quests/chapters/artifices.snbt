@@ -1,0 +1,855 @@
+{
+	"id": "6207E4A193AEC0B4",
+	"filename": "artifices",
+	"title": "Guilda dos Artífices",
+	"icon": "create:mechanical_press",
+	"group": "31DD848C808A7990",
+	"order_index": 4,
+	"always_invisible": false,
+	"subtitle": [
+		"Construa uma oficina real. As missões sobem de mecanismos manuais a ligas avançadas e equipamento de expedição."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "60111CA02CC9898F",
+			"title": "Oficina · O primeiro torque",
+			"x": 0,
+			"y": 0,
+			"icon": "create:hand_crank",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67B71401BE676011"
+			],
+			"description": [
+				"Gire a manivela e acompanhe a rotação pelos eixos. Use engrenagens de tamanhos diferentes para aprender a mudar velocidade.",
+				"",
+				"Pré-requisitos: Reserva do posto"
+			],
+			"tasks": [
+				{
+					"id": "7657F69A3486526B",
+					"type": "item",
+					"item": "create:hand_crank"
+				},
+				{
+					"id": "690319A5D3A56968",
+					"type": "item",
+					"item": "create:shaft",
+					"count": 8
+				},
+				{
+					"id": "7018EF0EBA1258D1",
+					"type": "item",
+					"item": "create:cogwheel",
+					"count": 4
+				}
+			],
+			"rewards": [
+				{
+					"id": "552621C8CEE41B4E",
+					"type": "item",
+					"item": "create:andesite_alloy",
+					"count": 8
+				},
+				{
+					"id": "60DC603BA951E733",
+					"type": "item",
+					"item": "create:shaft",
+					"count": 6
+				},
+				{
+					"id": "44C72E6FE80E314F",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 4
+				}
+			]
+		},
+		{
+			"id": "3E090BA6DA5D0301",
+			"title": "Oficina · Uma fonte contínua",
+			"x": 2.65,
+			"y": 0,
+			"icon": "create:water_wheel",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"60111CA02CC9898F"
+			],
+			"description": [
+				"Alimente uma roda d’água, conecte uma prensa e coloque um depósito abaixo. Teste a prensagem de um lingote e marque a direção de rotação nas máquinas.",
+				"",
+				"Pré-requisitos: Oficina · O primeiro torque"
+			],
+			"tasks": [
+				{
+					"id": "62449A8F19176030",
+					"type": "item",
+					"item": "create:water_wheel"
+				},
+				{
+					"id": "1CDE864EA6EB818E",
+					"type": "item",
+					"item": "create:mechanical_press"
+				},
+				{
+					"id": "6827A0A0C96A831A",
+					"type": "item",
+					"item": "create:depot"
+				}
+			],
+			"rewards": [
+				{
+					"id": "41AAB2F35C20617E",
+					"type": "item",
+					"item": "create:iron_sheet",
+					"count": 6
+				},
+				{
+					"id": "144A4500E2B4A796",
+					"type": "item",
+					"item": "create:andesite_alloy",
+					"count": 8
+				},
+				{
+					"id": "52F09BE7235FE1A9",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "2FB574E67BAB1A60",
+			"title": "Oficina · Mistura em lote",
+			"x": 5.3,
+			"y": 0,
+			"icon": "create:mechanical_mixer",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"3E090BA6DA5D0301"
+			],
+			"description": [
+				"Dê velocidade suficiente ao misturador e use uma bacia para ingredientes a granel. No JEI, confira quais receitas exigem calor antes de ligar a linha.",
+				"",
+				"Pré-requisitos: Oficina · Uma fonte contínua"
+			],
+			"tasks": [
+				{
+					"id": "6961012215A9439F",
+					"type": "item",
+					"item": "create:mechanical_mixer"
+				},
+				{
+					"id": "614923F34588DDAA",
+					"type": "item",
+					"item": "create:basin"
+				},
+				{
+					"id": "0EE3791A20955174",
+					"type": "item",
+					"item": "create:copper_sheet",
+					"count": 4
+				}
+			],
+			"rewards": [
+				{
+					"id": "52AFC8D76F106463",
+					"type": "item",
+					"item": "create:brass_sheet",
+					"count": 5
+				},
+				{
+					"id": "2F45A1BD74244729",
+					"type": "item",
+					"item": "create:shaft",
+					"count": 8
+				},
+				{
+					"id": "7F7A6AC0E0BAB1C1",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 6
+				}
+			]
+		},
+		{
+			"id": "48AC18FAF9796765",
+			"title": "Oficina · Latão sob calor",
+			"x": 7.949999999999999,
+			"y": -1.075,
+			"icon": "create:blaze_burner",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"2FB574E67BAB1A60",
+				"0F8E90735AD3210A"
+			],
+			"description": [
+				"Capture um Blaze com o queimador vazio. Coloque o queimador embaixo da bacia e abasteça com combustível para fazer latão.",
+				"",
+				"Pré-requisitos: Oficina · Mistura em lote · Cartografia · Fortaleza de cinzas"
+			],
+			"tasks": [
+				{
+					"id": "779EEC7CB3246827",
+					"type": "item",
+					"item": "create:blaze_burner"
+				},
+				{
+					"id": "14C127788B04E3A4",
+					"type": "item",
+					"item": "create:brass_ingot",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "1FBA55E9B46C8B96",
+					"type": "item",
+					"item": "create:electron_tube",
+					"count": 5
+				},
+				{
+					"id": "72A1320EE55EB0CA",
+					"type": "item",
+					"item": "create:brass_sheet",
+					"count": 6
+				},
+				{
+					"id": "28DF66A006514C7A",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "4AD1F4D6F3042A2C",
+			"title": "Oficina · Peças de precisão",
+			"x": 10.6,
+			"y": 0,
+			"icon": "create:deployer",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"48AC18FAF9796765"
+			],
+			"description": [
+				"Monte a sequência no JEI e observe a peça passar por cada aplicação. Uma linha de fabricação facilita repor componentes e preparar suprimentos.",
+				"",
+				"Pré-requisitos: Oficina · Latão sob calor"
+			],
+			"tasks": [
+				{
+					"id": "5EDBD21EAD7CDC28",
+					"type": "item",
+					"item": "create:deployer"
+				},
+				{
+					"id": "0E6442724CC588CC",
+					"type": "item",
+					"item": "create:precision_mechanism"
+				}
+			],
+			"rewards": [
+				{
+					"id": "778EE3FAAF3C273A",
+					"type": "item",
+					"item": "create:precision_mechanism",
+					"count": 2
+				},
+				{
+					"id": "3DB88DCBCD755B02",
+					"type": "item",
+					"item": "create:brass_ingot",
+					"count": 8
+				},
+				{
+					"id": "2B612B6AA989CAFA",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
+		},
+		{
+			"id": "2DAE03C14C2C03AD",
+			"title": "Oficina · Ferreiros de dragão",
+			"x": 13.25,
+			"y": -2.15,
+			"icon": "iceandfire:dragonsteel_fire_ingot",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"4AD1F4D6F3042A2C",
+				"36BFBAC9A0F30A35"
+			],
+			"description": [
+				"Combine a linha de suprimentos com a forja dracônica. Separe um lingote para reposição e mantenha ferro e sangue à mão antes de iniciar grandes lotes de Dragonsteel.",
+				"",
+				"Pré-requisitos: Oficina · Peças de precisão · O primeiro Dragonsteel"
+			],
+			"tasks": [
+				{
+					"id": "6753CD48E55C693F",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 4
+				},
+				{
+					"id": "1C0E60BA8BC037EC",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_sword"
+				}
+			],
+			"rewards": [
+				{
+					"id": "050C7516F3B31051",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 5
+				},
+				{
+					"id": "7559822A096A46DA",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_pickaxe"
+				},
+				{
+					"id": "2EAFC9060337561B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 13
+				}
+			]
+		},
+		{
+			"id": "2A2A95156970ECF2",
+			"title": "Oficina · Metal de chefe",
+			"x": 15.899999999999999,
+			"y": -1.075,
+			"icon": "spartancataclysm:cursium_greatsword",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"2DAE03C14C2C03AD",
+				"6BEB359729330780"
+			],
+			"description": [
+				"Use o JEI para comparar armas de Cursium, Dragonsteel e os upgrades do Cataclysm Smithing. A coleção exige uma arma nova e metal suficiente para avançar a armadura.",
+				"",
+				"Pré-requisitos: Oficina · Ferreiros de dragão · A prisão congelada"
+			],
+			"tasks": [
+				{
+					"id": "0E1258EAD1A05F54",
+					"type": "item",
+					"item": "spartancataclysm:cursium_greatsword"
+				},
+				{
+					"id": "10D2DFFA72CA84C8",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 3
+				}
+			],
+			"rewards": [
+				{
+					"id": "5A2E7EFD5A453A3B",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 6
+				},
+				{
+					"id": "20AE5B3304FF5653",
+					"type": "item",
+					"item": "cataclysm:ignitium_helmet"
+				},
+				{
+					"id": "30BA2E1C70DF38EA",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 14
+				}
+			]
+		},
+		{
+			"id": "399B3EA54A5D0BBA",
+			"title": "Oficina · Dosador de líquidos",
+			"x": 7.949999999999999,
+			"y": 1.075,
+			"icon": "create:spout",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"2FB574E67BAB1A60"
+			],
+			"description": [
+				"Use a bomba para mover fluido e o bico para dosar no depósito. Consulte as aplicações no JEI antes de conectar o circuito.",
+				"",
+				"Pré-requisitos: Oficina · Mistura em lote"
+			],
+			"tasks": [
+				{
+					"id": "5F487356353D2CA3",
+					"type": "item",
+					"item": "create:spout"
+				},
+				{
+					"id": "674A96239FE3EB97",
+					"type": "item",
+					"item": "create:depot"
+				},
+				{
+					"id": "1F8A69138F819025",
+					"type": "item",
+					"item": "create:mechanical_pump"
+				}
+			],
+			"rewards": [
+				{
+					"id": "7CE1637531859811",
+					"type": "item",
+					"item": "create:copper_sheet",
+					"count": 8
+				},
+				{
+					"id": "62AE97BD1ACDD6A1",
+					"type": "item",
+					"item": "create:brass_ingot",
+					"count": 4
+				},
+				{
+					"id": "627FE6E8C10BBE79",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "48E142763EA13209",
+			"title": "Oficina · Triagem de minério",
+			"x": 13.25,
+			"y": 0,
+			"icon": "create:crushing_wheel",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"4AD1F4D6F3042A2C"
+			],
+			"description": [
+				"Gire as duas rodas uma contra a outra no sentido correto e recolha o material embaixo. O controlador permite acertar a rotação sem refazer a linha.",
+				"",
+				"Pré-requisitos: Oficina · Peças de precisão"
+			],
+			"tasks": [
+				{
+					"id": "735064F302C9D193",
+					"type": "item",
+					"item": "create:crushing_wheel",
+					"count": 2
+				},
+				{
+					"id": "33402A2372FAF8D2",
+					"type": "item",
+					"item": "create:rotation_speed_controller"
+				}
+			],
+			"rewards": [
+				{
+					"id": "575CC0063B53D427",
+					"type": "item",
+					"item": "create:brass_ingot",
+					"count": 12
+				},
+				{
+					"id": "7575A83C79187997",
+					"type": "item",
+					"item": "create:precision_mechanism",
+					"count": 2
+				},
+				{
+					"id": "5702E523E359042E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "3F203D28605BC01D",
+			"title": "Oficina · Carga desacoplada",
+			"x": 13.25,
+			"y": 2.15,
+			"icon": "create:portable_storage_interface",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"4AD1F4D6F3042A2C",
+				"399B3EA54A5D0BBA"
+			],
+			"description": [
+				"Reserve uma interface na estrutura móvel e outra em um ponto fixo. Teste a transferência com uma montagem pequena antes de refazer a oficina inteira.",
+				"",
+				"Pré-requisitos: Oficina · Peças de precisão · Oficina · Dosador de líquidos"
+			],
+			"tasks": [
+				{
+					"id": "7278F04CDDA5EBE0",
+					"type": "item",
+					"item": "create:portable_storage_interface",
+					"count": 2
+				},
+				{
+					"id": "16055796FE781896",
+					"type": "item",
+					"item": "create:mechanical_bearing"
+				}
+			],
+			"rewards": [
+				{
+					"id": "3192E2318195D655",
+					"type": "item",
+					"item": "create:electron_tube",
+					"count": 8
+				},
+				{
+					"id": "67148D3D55B9B09D",
+					"type": "item",
+					"item": "create:brass_sheet",
+					"count": 8
+				},
+				{
+					"id": "608AB367CBB94AF8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "73D8B8281E42B52F",
+			"title": "Oficina · A caldeira acesa",
+			"x": 15.899999999999999,
+			"y": 1.075,
+			"icon": "create:steam_engine",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"48E142763EA13209",
+				"399B3EA54A5D0BBA"
+			],
+			"description": [
+				"Use tanques, água, calor e um motor. Ligue o circuito em etapas e confira capacidade e consumo de rotação antes de pendurar novas máquinas.",
+				"",
+				"Pré-requisitos: Oficina · Triagem de minério · Oficina · Dosador de líquidos"
+			],
+			"tasks": [
+				{
+					"id": "3BC2EB04D836ECD0",
+					"type": "item",
+					"item": "create:steam_engine"
+				},
+				{
+					"id": "61A6E1183E8301A5",
+					"type": "item",
+					"item": "create:fluid_tank",
+					"count": 4
+				},
+				{
+					"id": "1431FF412290FDD2",
+					"type": "item",
+					"item": "create:blaze_burner"
+				}
+			],
+			"rewards": [
+				{
+					"id": "163BB47BE4116C50",
+					"type": "item",
+					"item": "create:mechanical_pump",
+					"count": 3
+				},
+				{
+					"id": "4AD5EE88BDFC7EE4",
+					"type": "item",
+					"item": "create:precision_mechanism",
+					"count": 3
+				},
+				{
+					"id": "6E1E828D2C3D266C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 14
+				}
+			]
+		},
+		{
+			"id": "420F623747216598",
+			"title": "Oficina · Mestre da oficina",
+			"x": 18.55,
+			"y": 0,
+			"icon": "create:precision_mechanism",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"73D8B8281E42B52F",
+				"3F203D28605BC01D",
+				"2A2A95156970ECF2"
+			],
+			"description": [
+				"Mostre que sua oficina consegue manter uma reserva de precisão enquanto você equipa a mineração de fim de jogo.",
+				"",
+				"Pré-requisitos: Oficina · A caldeira acesa · Oficina · Carga desacoplada · Oficina · Metal de chefe",
+				"Conclusão de capítulo. Concede 730 XP da árvore de habilidades uma vez por jogador."
+			],
+			"tasks": [
+				{
+					"id": "43CFB3A891549A24",
+					"type": "item",
+					"item": "create:precision_mechanism",
+					"count": 6
+				},
+				{
+					"id": "45E496ACCF7FB061",
+					"type": "item",
+					"item": "cataclysm_tools:cursium_pickaxe"
+				}
+			],
+			"rewards": [
+				{
+					"id": "54F41F724E4B6F2A",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 8
+				},
+				{
+					"id": "4A2DC26BE0BE28EB",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 5
+				},
+				{
+					"id": "2B7B31AB733A3E96",
+					"type": "item",
+					"item": "create:rotation_speed_controller"
+				},
+				{
+					"id": "6F5B2D1F0D441F77",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 20
+				},
+				{
+					"id": "69FB830C6E5BD13F",
+					"type": "command",
+					"title": "+730 XP de habilidade na primeira conclusão",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/artifices",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": false,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		}
+	]
+}

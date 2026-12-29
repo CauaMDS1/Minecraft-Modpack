@@ -1,0 +1,9 @@
+{
+	"version": 13,
+	"title": "Caminhos do Novo · A Vigília",
+	"icon": "minecraft:book",
+	"progression_mode": "linear",
+	"default_consume_items": false,
+	"default_quest_shape": "square",
+	"lock_message": "Conclua as missões anteriores para liberar esta etapa."
+}

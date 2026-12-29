@@ -1,0 +1,299 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragoes"
+	group: ""
+	icon: "iceandfire:bestiary"
+	id: "20713D19A1C3DFBB"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Encontre manuscritos nos baús e consulte o Bestiário. Ele ensina onde buscar criaturas do Ice and Fire e como lidar com ovos, equipamento e forjas."
+				""
+				"Pré-requisitos: Primeira expedição"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:bestiary"
+			id: "38F479D82003DDB9"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 6
+					id: "07948FA418645EDF"
+					item: "iceandfire:manuscript"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "70E870FED64E2C90"
+					item: "irons_spellbooks:greater_healing_potion"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "4784F859A4AAC945"
+				item: "iceandfire:bestiary"
+				type: "item"
+			}]
+			title: "O bestiário"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"38F479D82003DDB9"
+				"0DCD6A66306946AD"
+			]
+			description: [
+				"Rastreie um dragão com o Dragonseeker ou procure covis pelo terreno queimado. Prepare resistência ao fogo e lute com espaço para recuar. Em dragões derrotados, o sangue deve ser coletado com frascos antes de colher todo o corpo."
+				""
+				"Pré-requisitos: O bestiário · Uma passagem para o Nether"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:dragonbone"
+			id: "75021404E2F70E79"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 8
+					id: "42195D1DBD29138C"
+					item: "iceandfire:dragonbone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5F2949D81FECEB43"
+					item: "iceandfire:fire_dragon_blood"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "06FFC1C9FF2E58CB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Caçada ao dragão de fogo"
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["75021404E2F70E79"]
+			description: [
+				"Dragões fêmeas de estágio 4 ou 5 podem fornecer ovos. Incube conforme o elemento do ovo, seguindo o Bestiário. Use comida de dragão para acelerar o crescimento e confira as teclas de montaria do Draconic Impulse."
+				""
+				"Pré-requisitos: Caçada ao dragão de fogo"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:dragon_meal"
+			id: "41A5AF3D9F255A7E"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 12
+					id: "220BAD9600FA5375"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+				{
+					id: "64FE9607BE04BF36"
+					item: "iceandfire:dragon_flute"
+					type: "item"
+				}
+				{
+					id: "7F54CC516D850C14"
+					item: "iceandfire:summoning_crystal_fire"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				advancement: "iceandfire:iceandfire/dragon_egg"
+				criterion: ""
+				id: "424E5C013FBDC889"
+				type: "advancement"
+			}]
+			title: "Do covil ao ovo"
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Monte a estrutura de Dragonforge de fogo de acordo com o Bestiário. A abertura precisa receber o sopro de um dragão de fogo. Coloque ferro e sangue de fogo no núcleo. Mantenha um núcleo no inventário ao concluir a etapa, antes de posicioná-lo."
+				""
+				"Pré-requisitos: Do covil ao ovo"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:dragonforge_fire_core_disabled"
+			id: "1AEF2358DDDC0737"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "55C49D7D2A3515AC"
+					item: "iceandfire:fire_dragon_blood"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4C1351C400F6A802"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "59DD81635A094005"
+					item: "iceandfire:dragonforge_fire_core_disabled"
+					type: "item"
+				}
+				{
+					id: "74669DF3FBDB1F1A"
+					item: "iceandfire:dragonforge_fire_input"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "33B53D004B2EE4B9"
+					item: "iceandfire:dragonforge_fire_brick"
+					type: "item"
+				}
+			]
+			title: "Forja de Dragonsteel"
+			x: 6.6000000000000005d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1AEF2358DDDC0737"]
+			description: [
+				"Use o primeiro lingote para explorar as receitas de armas e armaduras. Ice and Fire: Spellbooks oferece equipamento de mago, e Spartan Weaponry oferece armas com alcances e estilos diferentes. Veja as receitas no JEI."
+				""
+				"Pré-requisitos: Forja de Dragonsteel"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:dragonsteel_fire_ingot"
+			id: "36BFBAC9A0F30A35"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 4
+					id: "2F41A2B05C13D221"
+					item: "iceandfire:dragonsteel_fire_ingot"
+					type: "item"
+				}
+				{
+					id: "20C00B55C4ECA45A"
+					item: "irons_spellbooks:fire_upgrade_orb"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "42DC5E6DFC1CA446"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			title: "O primeiro Dragonsteel"
+			x: 8.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36BFBAC9A0F30A35"]
+			description: [
+				"Procure o Sea Dragon em oceanos profundos. Leve respiração aquática e prepare magias que funcionam debaixo d’água. O Ice and Fire: Expansion tem materiais e equipamentos próprios para as criaturas marinhas."
+				""
+				"Pré-requisitos: O primeiro Dragonsteel · Um mundo de biomas"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "iceandfire:dragonsteel_fire_ingot"
+			id: "0A720FB860A83A10"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 3
+					id: "0D2F70B56CF4301B"
+					item: "iceandfire:dragonsteel_fire_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6CFFDC84C3B7F93F"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "waterdragons:water_dragon"
+				id: "494D84796A7656EF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Predador do oceano profundo"
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36BFBAC9A0F30A35"]
+			description: [
+				"Procure ninhos e escamas do Poison Dragons. Leve meios de se curar e evite permanecer nas áreas atingidas pelo ataque venenoso."
+				""
+				"Pré-requisitos: O primeiro Dragonsteel"
+			]
+			hide_details_until_startable: false
+			hide_text_until_complete: false
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: "irons_spellbooks:poisonward_ring"
+			id: "5AA41350056AC5B1"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "680535484BE00A84"
+					item: "irons_spellbooks:poisonward_ring"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0BA58843389BC9B7"
+					item: "iceandfire:dragonsteel_fire_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "poisondragons:poison_dragon"
+				id: "13DFB9366E9D9596"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A caçada tóxica"
+			x: 13.200000000000001d
+			y: 0.0d
+		}
+	]
+	title: "A era dos dragões"
+}

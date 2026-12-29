@@ -1,0 +1,75 @@
+
+[general]
+	#Range: 1.0 ~ 1000000.0
+	maxHealth = 600.0
+	#Range: 0.0 ~ 100000.0
+	attackDamage = 20.0
+	#Range: 0.0 ~ 100.0
+	armor = 12.0
+	#Range: 0.01 ~ 10.0
+	movementSpeed = 0.33
+	#Range: 0.0 ~ 1.0
+	knockbackResistance = 1.0
+	#Range: 0.0 ~ 100000.0
+	damageCap = 30.0
+	#Range: 0 ~ 100
+	customIFrameDuration = 0
+
+[combat]
+
+	[combat.damage]
+		#Range: 0.0 ~ 100000.0
+		jab1Damage = 14.0
+		#Range: 0.0 ~ 100000.0
+		jab2Damage = 13.0
+		#Range: 0.0 ~ 100000.0
+		jab3Damage = 26.0
+		#Range: 0.0 ~ 100000.0
+		exJab1Damage = 16.0
+		#Range: 0.0 ~ 100000.0
+		exJab2Damage = 30.0
+		#Range: 0.0 ~ 100000.0
+		exJab3Damage = 62.0
+		#Range: 0.0 ~ 100000.0
+		iceshockDamage = 28.0
+		#Range: 0.0 ~ 100000.0
+		spikeWaveDamage = 28.0
+		#Range: 0.0 ~ 100000.0
+		headBreakDamage = 68.0
+		#Range: 0.0 ~ 100000.0
+		excaliburShockwaveDamage = 70.0
+		#Range: 0.0 ~ 100000.0
+		excaliburLaserDamage = 65.0
+		#Range: 0.0 ~ 100000.0
+		pointBlankShockwaveDamage = 68.0
+		#Range: 0.0 ~ 100000.0
+		ultimateShockwaveDamage = 75.0
+
+	[combat.phantoms]
+		#Range: 0.0 ~ 100000.0
+		phantomBowDamage = 14.0
+		#Range: 0.0 ~ 100000.0
+		phantomSpearDamage = 26.0
+		#Range: 0.0 ~ 100000.0
+		phantomMaceDamage = 58.0
+
+[cooldowns]
+	#Range: 0 ~ 12000
+	jabCooldown = 60
+	#Range: 0 ~ 12000
+	chargeCooldown = 120
+	#Range: 0 ~ 12000
+	shockwaveCooldown = 160
+	#Range: 0 ~ 12000
+	excaliburCooldown = 240
+	#Range: 0 ~ 12000
+	exJabCooldown = 100
+	#Range: 0 ~ 12000
+	iceshockCooldown = 180
+	#Range: 0 ~ 12000
+	phantomCooldown = 200
+	#Range: 0 ~ 12000
+	backstepCooldown = 100
+	#Range: 0 ~ 72000
+	ultimateCooldown = 1200
+
