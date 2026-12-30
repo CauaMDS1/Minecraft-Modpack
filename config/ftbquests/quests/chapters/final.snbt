@@ -500,7 +500,7 @@
 			"description": [
 				"Você concluiu a campanha principal do Novo. Resgate suas recompensas de Lenda do Novo.",
 				"A Última Vigília e o epílogo continuam disponíveis para quem quiser investigar o que restou das Dread Lands e do laboratório.",
-				"Conclusão de capítulo. Concede 1100 XP da árvore de habilidades uma vez por jogador."
+				"Conclusão de capítulo. Concede 2600 XP da árvore de habilidades uma vez por jogador."
 			],
 			"tasks": [
 				{
@@ -553,7 +553,7 @@
 				{
 					"id": "6F083192972B67CD",
 					"type": "command",
-					"title": "+1100 XP de habilidade na primeira conclusão",
+					"title": "+2600 XP de habilidade na primeira conclusão",
 					"icon": "minecraft:experience_bottle",
 					"command": "advancement grant @s only novo_vigilia:capitulo/final",
 					"elevate_perms": true,

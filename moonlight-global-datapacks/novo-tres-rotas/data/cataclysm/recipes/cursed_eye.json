@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:gold_ingot"
+    },
+    "B": {
+      "item": "born_in_chaos_v1:nightmare_claw"
+    },
+    "C": {
+      "item": "born_in_chaos_v1:ethereal_spirit"
+    },
+    "D": {
+      "item": "minecraft:ender_eye"
+    },
+    "E": {
+      "item": "born_in_chaos_v1:monster_flesh"
+    }
+  },
+  "result": {
+    "item": "cataclysm:cursed_eye",
+    "count": 1
+  }
+}

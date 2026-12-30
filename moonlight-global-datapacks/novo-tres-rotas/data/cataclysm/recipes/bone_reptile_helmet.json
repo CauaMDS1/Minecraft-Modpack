@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "RSR",
+    "nHn",
+    "   "
+  ],
+  "key": {
+    "R": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "S": {
+      "item": "cataclysm:kobolediator_skull"
+    },
+    "n": {
+      "item": "cataclysm:koboleton_bone"
+    },
+    "H": {
+      "item": "born_in_chaos_v1:spiny_shell_armor_helmet"
+    }
+  },
+  "result": {
+    "item": "cataclysm:bone_reptile_helmet"
+  }
+}

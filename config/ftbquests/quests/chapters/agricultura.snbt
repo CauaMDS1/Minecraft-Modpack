@@ -1,0 +1,1651 @@
+{
+	"id": "5FC2752320EE981D",
+	"filename": "agricultura",
+	"title": "Agricultura da Vigília",
+	"icon": "mysticalagriculture:inferium_essence",
+	"group": "31DD848C808A7990",
+	"order_index": 12,
+	"subtitle": [
+		"Cultive recursos, aprenda os níveis de essência e escolha entre produção arcana e colheita automatizada."
+	],
+	"hide_quest_until_deps_visible": false,
+	"hide_quest_until_deps_complete": false,
+	"hide_quest_details_until_startable": false,
+	"quests": [
+		{
+			"id": "5920ADF3E7D6FE00",
+			"title": "Cultivo · A primeira essência",
+			"x": 0,
+			"y": 0,
+			"icon": "mysticalagriculture:inferium_essence",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"328C14A32F753065"
+			],
+			"description": [
+				"Inferium aparece na mineração e pode cair de criaturas. Guarde os fragmentos de Prosperity para preparar bases de sementes. Reserve um canteiro próximo da Waystone do posto.",
+				"",
+				"Pré-requisitos: A bandeira no posto"
+			],
+			"tasks": [
+				{
+					"id": "520DE9A02C34B348",
+					"type": "item",
+					"item": "mysticalagriculture:inferium_essence",
+					"count": 8
+				},
+				{
+					"id": "5DE23F5E012E31B6",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_shard",
+					"count": 4
+				}
+			],
+			"rewards": [
+				{
+					"id": "51ABF36769A753EC",
+					"type": "item",
+					"item": "mysticalagriculture:inferium_essence",
+					"count": 8
+				},
+				{
+					"id": "50C6B03A26F474C5",
+					"type": "item",
+					"item": "minecraft:wheat_seeds",
+					"count": 8
+				},
+				{
+					"id": "5093FF8453EE79F4",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "589979F02341E715",
+			"title": "Cultivo · Sementes e regador",
+			"x": 2.7,
+			"y": 0,
+			"icon": "mysticalagriculture:inferium_seeds",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5920ADF3E7D6FE00"
+			],
+			"description": [
+				"Fabrique sementes de Inferium e prepare o solo de essência. Encha o regador e observe o crescimento. Colha uma planta madura e reserve Inferium para expandir o cultivo.",
+				"",
+				"Pré-requisitos: Cultivo · A primeira essência"
+			],
+			"tasks": [
+				{
+					"id": "56ACF23723101EA9",
+					"type": "item",
+					"item": "mysticalagriculture:inferium_seeds",
+					"count": 1
+				},
+				{
+					"id": "5B31719B30DEE010",
+					"type": "item",
+					"item": "mysticalagriculture:watering_can",
+					"count": 1
+				},
+				{
+					"id": "5B2CD47793FBB550",
+					"type": "item",
+					"item": "mysticalagriculture:inferium_farmland",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "54F235097A454D4C",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 4
+				},
+				{
+					"id": "57284830D8BF3742",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_shard",
+					"count": 6
+				},
+				{
+					"id": "5E142EABC61E519E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 6
+				}
+			]
+		},
+		{
+			"id": "5ACB4618FACD4BB6",
+			"title": "Infusão · O círculo de oito pedestais",
+			"x": 5.4,
+			"y": 0,
+			"icon": "mysticalagriculture:infusion_altar",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"589979F02341E715"
+			],
+			"description": [
+				"Monte o Infusion Altar no centro dos oito pedestais. Consulte o arranjo no guia do Mystical Agriculture. Coloque a base de semente no altar, distribua os ingredientes e aplique redstone no altar.",
+				"",
+				"Pré-requisitos: Cultivo · Sementes e regador"
+			],
+			"tasks": [
+				{
+					"id": "53A6F64CDAF7932C",
+					"type": "item",
+					"item": "mysticalagriculture:infusion_altar",
+					"count": 1
+				},
+				{
+					"id": "5C78FC8EF37BD440",
+					"type": "item",
+					"item": "mysticalagriculture:infusion_pedestal",
+					"count": 8
+				},
+				{
+					"id": "58E141779A24899A",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_seed_base",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5A005BA28DAACA9A",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_shard",
+					"count": 10
+				},
+				{
+					"id": "54D19BB76B826D57",
+					"type": "item",
+					"item": "minecraft:redstone",
+					"count": 8
+				},
+				{
+					"id": "5C160F842A3D0075",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "5E671CBCAAEE8DAB",
+			"title": "Essências · Do Inferium ao Prudentium",
+			"x": 8.100000000000001,
+			"y": 0,
+			"icon": "mysticalagriculture:infusion_crystal",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5ACB4618FACD4BB6"
+			],
+			"description": [
+				"Use o cristal de infusão para condensar quatro essências por etapa. O cristal comum tem usos limitados. Organize o estoque por nível para saber quanto Inferium precisa reunir.",
+				"",
+				"Pré-requisitos: Infusão · O círculo de oito pedestais"
+			],
+			"tasks": [
+				{
+					"id": "5318C5D9B98EA372",
+					"type": "item",
+					"item": "mysticalagriculture:infusion_crystal",
+					"count": 1
+				},
+				{
+					"id": "50B4A98982E84B88",
+					"type": "item",
+					"item": "mysticalagriculture:prudentium_essence",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "593EC669D413862E",
+					"type": "item",
+					"item": "mysticalagriculture:inferium_essence",
+					"count": 24
+				},
+				{
+					"id": "58C223E30109E8CA",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 4
+				},
+				{
+					"id": "537657675310CE19",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "542D716C0DA80141",
+			"title": "Infusão · Ferro que se cultiva",
+			"x": 10.8,
+			"y": 0,
+			"icon": "mysticalagriculture:iron_seeds",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5E671CBCAAEE8DAB"
+			],
+			"description": [
+				"Consulte a receita de Iron Seeds no altar. Produza a semente, plante-a e reúna a primeira essência de ferro. Veja as receitas que transformam essa essência em metal para a oficina.",
+				"",
+				"Pré-requisitos: Essências · Do Inferium ao Prudentium"
+			],
+			"tasks": [
+				{
+					"id": "5EEA2F03E8E0BD3E",
+					"type": "item",
+					"item": "mysticalagriculture:iron_seeds",
+					"count": 1
+				},
+				{
+					"id": "57446A9CE6FE4F5C",
+					"type": "item",
+					"item": "mysticalagriculture:iron_essence",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "5BD85151ADBF43E8",
+					"type": "item",
+					"item": "mysticalagriculture:prudentium_essence",
+					"count": 4
+				},
+				{
+					"id": "55269F9D51F3448B",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_shard",
+					"count": 12
+				},
+				{
+					"id": "54A8B3B42D4BF53C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9
+				}
+			]
+		},
+		{
+			"id": "587BFF3720878432",
+			"title": "Cultivo · Água e alcance",
+			"x": 13.5,
+			"y": -2.7,
+			"icon": "mysticalagriculture:prudentium_watering_can",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"542D716C0DA80141"
+			],
+			"description": [
+				"Coloque o Growth Accelerator no eixo vertical abaixo do cultivo. Compare a área do regador com a da versão básica. Use o acelerador onde você passa mais tempo, para que o canteiro esteja em chunks ativos.",
+				"",
+				"Pré-requisitos: Infusão · Ferro que se cultiva"
+			],
+			"tasks": [
+				{
+					"id": "5094CAC0614CB489",
+					"type": "item",
+					"item": "mysticalagriculture:prudentium_watering_can",
+					"count": 1
+				},
+				{
+					"id": "59569AEB1314CC98",
+					"type": "item",
+					"item": "mysticalagriculture:inferium_growth_accelerator",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "52239F38B3E63DC5",
+					"type": "item",
+					"item": "mysticalagriculture:prudentium_growth_accelerator",
+					"count": 1
+				},
+				{
+					"id": "55F52887786EF33A",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 6
+				},
+				{
+					"id": "522FF6DE064A405E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
+		},
+		{
+			"id": "54C313BD1B65F24C",
+			"title": "Soulium · Primeira captura",
+			"x": 10.8,
+			"y": -5.4,
+			"icon": "mysticalagriculture:soulium_dagger",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5E671CBCAAEE8DAB",
+				"0DCD6A66306946AD"
+			],
+			"description": [
+				"Nas áreas com Soulstone, procure minério de Soulium. Prepare adaga e frascos. Derrote a criatura indicada com a adaga enquanto carrega um frasco para guardar a alma.",
+				"",
+				"Pré-requisitos: Essências · Do Inferium ao Prudentium · Uma passagem para o Nether"
+			],
+			"tasks": [
+				{
+					"id": "5362C8CE06868280",
+					"type": "item",
+					"item": "mysticalagriculture:soulium_dagger",
+					"count": 1
+				},
+				{
+					"id": "5F16096943947993",
+					"type": "item",
+					"item": "mysticalagriculture:soul_jar",
+					"count": 1
+				},
+				{
+					"id": "59654C885AB1B5C7",
+					"type": "item",
+					"item": "mysticalagriculture:soulium_ingot",
+					"count": 3
+				}
+			],
+			"rewards": [
+				{
+					"id": "5E43917EDCC00345",
+					"type": "item",
+					"item": "mysticalagriculture:soulium_ingot",
+					"count": 3
+				},
+				{
+					"id": "56279C92B06E236C",
+					"type": "item",
+					"item": "mysticalagriculture:soul_jar",
+					"count": 2
+				},
+				{
+					"id": "584A7D96EEAE1387",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
+		},
+		{
+			"id": "5B1CE94C10D74054",
+			"title": "Soulium · Cultivo de ossos",
+			"x": 13.5,
+			"y": -5.4,
+			"icon": "mysticalagriculture:skeleton_seeds",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"54C313BD1B65F24C"
+			],
+			"description": [
+				"Colete almas de esqueletos para a infusão. Troque a base Prosperity pela Soulium Seed Base, cumpra a receita dos pedestais e teste os usos da essência de esqueleto no JEI.",
+				"",
+				"Pré-requisitos: Soulium · Primeira captura"
+			],
+			"tasks": [
+				{
+					"id": "5140986EB25E3059",
+					"type": "item",
+					"item": "mysticalagriculture:skeleton_seeds",
+					"count": 1
+				},
+				{
+					"id": "5449BF0BCD41325A",
+					"type": "item",
+					"item": "mysticalagriculture:skeleton_essence",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "52386B7B97682677",
+					"type": "item",
+					"item": "mysticalagriculture:soulium_ingot",
+					"count": 5
+				},
+				{
+					"id": "5A7E3B7B5A98C4AE",
+					"type": "item",
+					"item": "mysticalagriculture:tertium_essence",
+					"count": 3
+				},
+				{
+					"id": "56E53251E096DF7B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12
+				}
+			]
+		},
+		{
+			"id": "53346EC03C4BE1B4",
+			"title": "Essências · Reserva de Tertium",
+			"x": 13.5,
+			"y": 0,
+			"icon": "mysticalagriculture:tertium_essence",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"542D716C0DA80141",
+				"0F8E90735AD3210A"
+			],
+			"description": [
+				"Separe um canteiro para Inferium e outro para recursos. Produza Tertium e prepare solo do mesmo nível. Compare a produção antes de gastar as próximas essências em equipamento.",
+				"",
+				"Pré-requisitos: Infusão · Ferro que se cultiva · Cartografia · Fortaleza de cinzas"
+			],
+			"tasks": [
+				{
+					"id": "5166CDEA016A3551",
+					"type": "item",
+					"item": "mysticalagriculture:tertium_essence",
+					"count": 12
+				},
+				{
+					"id": "5F3D78309684EB7A",
+					"type": "item",
+					"item": "mysticalagriculture:tertium_farmland",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5A94EEAED8E5562B",
+					"type": "item",
+					"item": "mysticalagriculture:prudentium_essence",
+					"count": 10
+				},
+				{
+					"id": "51934862A0278AB0",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 8
+				},
+				{
+					"id": "5D02DB73380529A5",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "554B8D653A2B4BF4",
+			"title": "Essências · Reserva de Imperium",
+			"x": 16.200000000000003,
+			"y": 0,
+			"icon": "mysticalagriculture:imperium_essence",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"53346EC03C4BE1B4"
+			],
+			"description": [
+				"Reúna Imperium em lotes. Compare o custo de transformar essência em lingotes com o de reservá-la para Supremium. Separe as gemas e lingotes nos filtros do seu armazém.",
+				"",
+				"Pré-requisitos: Essências · Reserva de Tertium"
+			],
+			"tasks": [
+				{
+					"id": "518E9B56896B1CC1",
+					"type": "item",
+					"item": "mysticalagriculture:imperium_essence",
+					"count": 8
+				},
+				{
+					"id": "504E9E42F6896F3C",
+					"type": "item",
+					"item": "mysticalagriculture:imperium_ingot",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5924121AFD4B4FE6",
+					"type": "item",
+					"item": "mysticalagriculture:tertium_essence",
+					"count": 12
+				},
+				{
+					"id": "5D21728E6E565DE0",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_ingot",
+					"count": 4
+				},
+				{
+					"id": "52F1AF3E74711B6B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 13
+				}
+			]
+		},
+		{
+			"id": "513FA7550B690150",
+			"title": "Essências · O cristal permanente",
+			"x": 18.900000000000002,
+			"y": 0,
+			"icon": "mysticalagriculture:supremium_essence",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"554B8D653A2B4BF4"
+			],
+			"description": [
+				"Fabrique o Master Infusion Crystal para condensar essências sem gastar durabilidade. Use Supremium para escolher entre equipamento, solo de alto nível e insumos do próximo ritual.",
+				"",
+				"Pré-requisitos: Essências · Reserva de Imperium"
+			],
+			"tasks": [
+				{
+					"id": "5DC162EB85FB3D3E",
+					"type": "item",
+					"item": "mysticalagriculture:supremium_essence",
+					"count": 8
+				},
+				{
+					"id": "5F3FC9998FB5EDA8",
+					"type": "item",
+					"item": "mysticalagriculture:master_infusion_crystal",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5680C35B24840336",
+					"type": "item",
+					"item": "mysticalagriculture:imperium_essence",
+					"count": 12
+				},
+				{
+					"id": "58ACACAC21783BF0",
+					"type": "item",
+					"item": "mysticalagriculture:supremium_ingot",
+					"count": 3
+				},
+				{
+					"id": "55DAC4EAB34B6DA7",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 16
+				}
+			]
+		},
+		{
+			"id": "5958CD5D923D236E",
+			"title": "Despertar · Os quatro vasos",
+			"x": 18.900000000000002,
+			"y": -4.050000000000001,
+			"icon": "mysticalagriculture:essence_vessel",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"554B8D653A2B4BF4"
+			],
+			"description": [
+				"Infunda as quatro sementes elementais e cultive dez essências de cada elemento. Fabrique quatro Essence Vessels. Cada vaso recebe apenas um elemento por vez. Use o JEI para planejar os insumos de cada semente.",
+				"",
+				"Pré-requisitos: Essências · Reserva de Imperium"
+			],
+			"tasks": [
+				{
+					"id": "5DC767EF42765094",
+					"type": "item",
+					"item": "mysticalagriculture:essence_vessel",
+					"count": 4
+				},
+				{
+					"id": "5BC4DDCDFD1AC1F8",
+					"type": "item",
+					"item": "mysticalagriculture:air_essence",
+					"count": 10
+				},
+				{
+					"id": "54D81F73588423C3",
+					"type": "item",
+					"item": "mysticalagriculture:earth_essence",
+					"count": 10
+				},
+				{
+					"id": "5823D5E40F94B6F9",
+					"type": "item",
+					"item": "mysticalagriculture:water_essence",
+					"count": 10
+				},
+				{
+					"id": "58D9C50E2719A004",
+					"type": "item",
+					"item": "mysticalagriculture:fire_essence",
+					"count": 10
+				}
+			],
+			"rewards": [
+				{
+					"id": "594A9934040ED5C6",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_ingot",
+					"count": 6
+				},
+				{
+					"id": "598A618572A2F2CE",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 8
+				},
+				{
+					"id": "574AD0DFC710B9DD",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 14
+				}
+			]
+		},
+		{
+			"id": "5722C89ABE898BFD",
+			"title": "Despertar · O bloco de Supremium",
+			"x": 24.3,
+			"y": 0,
+			"icon": "mysticalagriculture:awakening_altar",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"513FA7550B690150",
+				"5958CD5D923D236E",
+				"59EB05050AEDC85F",
+				"0DB33E56448C1132"
+			],
+			"description": [
+				"Siga as marcações do Awakening Altar para montar quatro pedestais e quatro vasos. Carregue 10 essências de cada elemento nos vasos, ponha uma Cognizant Dust em cada pedestal e o bloco de Supremium no altar. Acione com redstone e descompacte o resultado em essências.",
+				"",
+				"Pré-requisitos: Essências · O cristal permanente · Despertar · Os quatro vasos · Caçada · Poeira da consciência · A arena de Ignis"
+			],
+			"tasks": [
+				{
+					"id": "58A8DD4E6AC37242",
+					"type": "item",
+					"item": "mysticalagriculture:awakening_altar",
+					"count": 1
+				},
+				{
+					"id": "5892968B43492E9B",
+					"type": "item",
+					"item": "mysticalagriculture:awakening_pedestal",
+					"count": 4
+				},
+				{
+					"id": "5195F62B5C05A212",
+					"type": "item",
+					"item": "mysticalagriculture:awakened_supremium_essence",
+					"count": 4
+				}
+			],
+			"rewards": [
+				{
+					"id": "51CB2B1DA2EF3902",
+					"type": "item",
+					"item": "mysticalagriculture:supremium_essence",
+					"count": 6
+				},
+				{
+					"id": "53148B8FE08D0B1D",
+					"type": "item",
+					"item": "mysticalagriculture:awakened_supremium_ingot",
+					"count": 3
+				},
+				{
+					"id": "52F3FDB7C3611D26",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 19
+				}
+			]
+		},
+		{
+			"id": "59EB05050AEDC85F",
+			"title": "Caçada · Poeira da consciência",
+			"x": 21.6,
+			"y": -5.4,
+			"icon": "mysticalagriculture:cognizant_dust",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"513FA7550B690150",
+				"54EC1EA329B97E5F"
+			],
+			"description": [
+				"Use uma arma de essência com Mystical Enlightenment contra o Wither ou o Dragão do End. Dê o golpe final com a arma qualificada. A primeira poeira e as três da recompensa completam os quatro pedestais do Despertar.",
+				"",
+				"Pré-requisitos: Essências · O cristal permanente · A Estrela do Nether"
+			],
+			"tasks": [
+				{
+					"id": "51A7DF666B0E8D56",
+					"type": "item",
+					"item": "mysticalagriculture:cognizant_dust",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "597FCFC339D06320",
+					"type": "item",
+					"item": "mysticalagriculture:cognizant_dust",
+					"count": 3
+				},
+				{
+					"id": "58211699E07BC94F",
+					"type": "item",
+					"item": "irons_spellbooks:epic_ink",
+					"count": 3
+				},
+				{
+					"id": "51379A3CF6612A0A",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 18
+				}
+			]
+		},
+		{
+			"id": "56B9A9DC9E37C075",
+			"title": "Agradditions · O sexto nível",
+			"x": 21.6,
+			"y": 2.7,
+			"icon": "mysticalagradditions:insanium_essence",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"513FA7550B690150"
+			],
+			"description": [
+				"O Mystical Agradditions adiciona Insanium. Condense Supremium no cristal mestre e prepare Insanium Farmland. Algumas sementes de nível seis exigem uma Crux específica abaixo do solo.",
+				"",
+				"Pré-requisitos: Essências · O cristal permanente"
+			],
+			"tasks": [
+				{
+					"id": "5C713C7DBBFC50B7",
+					"type": "item",
+					"item": "mysticalagradditions:insanium_essence",
+					"count": 4
+				},
+				{
+					"id": "5CE5F9A6EC39FCE7",
+					"type": "item",
+					"item": "mysticalagradditions:insanium_farmland",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5B57C567658F7766",
+					"type": "item",
+					"item": "mysticalagriculture:supremium_essence",
+					"count": 6
+				},
+				{
+					"id": "5C742457DD9EC0C0",
+					"type": "item",
+					"item": "mysticalagradditions:insanium_ingot",
+					"count": 2
+				},
+				{
+					"id": "59465B09D256C411",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 18
+				}
+			]
+		},
+		{
+			"id": "5F113E2D3ADFFBEF",
+			"title": "Agradditions · Uma estrela no solo",
+			"x": 24.3,
+			"y": 2.7,
+			"icon": "mysticalagradditions:nether_star_crux",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"56B9A9DC9E37C075",
+				"54EC1EA329B97E5F"
+			],
+			"description": [
+				"Cace o Wither para reunir Estrelas do Nether e Withering Souls. Consulte no JEI os materiais restantes da Crux e os da semente. Coloque a Crux logo abaixo do solo e aguarde o crescimento da safra de nível seis.",
+				"",
+				"Pré-requisitos: Agradditions · O sexto nível · A Estrela do Nether"
+			],
+			"tasks": [
+				{
+					"id": "555DB248F36986D1",
+					"type": "item",
+					"item": "mysticalagradditions:nether_star_crux",
+					"count": 1
+				},
+				{
+					"id": "564BD8B3144F6237",
+					"type": "item",
+					"item": "mysticalagriculture:nether_star_seeds",
+					"count": 1
+				},
+				{
+					"id": "5F4B2A6EA9F505FB",
+					"type": "item",
+					"item": "mysticalagriculture:nether_star_essence",
+					"count": 4
+				}
+			],
+			"rewards": [
+				{
+					"id": "54385C05F51FFAD9",
+					"type": "item",
+					"item": "mysticalagradditions:insanium_ingot",
+					"count": 4
+				},
+				{
+					"id": "56599DEFAABF9F68",
+					"type": "item",
+					"item": "mysticalagriculture:awakened_supremium_essence",
+					"count": 4
+				},
+				{
+					"id": "56DCFA43DC51BCBD",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 25
+				}
+			]
+		},
+		{
+			"id": "530BE45FA3105A64",
+			"title": "Agradditions · Botânica nas ilhas do End",
+			"x": 24.3,
+			"y": 5.4,
+			"icon": "mysticalagradditions:dragon_scale",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"56B9A9DC9E37C075",
+				"1C41C3026FCC9262"
+			],
+			"description": [
+				"As escamas deste ramo vêm do Dragão do End. Guarde algumas para a Crux do ovo. Compare no JEI os componentes do Cultivo de Dragão com os da Estrela do Nether antes de comprometer todo o saque.",
+				"",
+				"Pré-requisitos: Agradditions · O sexto nível · O dragão do End"
+			],
+			"tasks": [
+				{
+					"id": "58733186AEE0954F",
+					"type": "item",
+					"item": "mysticalagradditions:dragon_scale",
+					"count": 1
+				},
+				{
+					"id": "541D07E1CDB2F0FD",
+					"type": "item",
+					"item": "mysticalagradditions:dragon_egg_crux",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "580BF1E11B13D3B0",
+					"type": "item",
+					"item": "mysticalagradditions:dragon_scale",
+					"count": 3
+				},
+				{
+					"id": "5DDAF397882B595F",
+					"type": "item",
+					"item": "mysticalagradditions:insanium_essence",
+					"count": 4
+				},
+				{
+					"id": "5026EFBAE061D66C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 22
+				}
+			]
+		},
+		{
+			"id": "51D217316D69161A",
+			"title": "Automação · O plantio corre sozinho",
+			"x": 16.200000000000003,
+			"y": 5.4,
+			"icon": "industrialforegoing:plant_sower",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"542D716C0DA80141",
+				"5F3489D4D3A8E88A"
+			],
+			"description": [
+				"Teste Plant Sower e Plant Gatherer numa horta comum. Use o visor da área de trabalho e ajuste a posição de cada máquina. Antes de trocar por sementes místicas, confira quais plantas são aceitas e onde a colheita sai.",
+				"",
+				"Pré-requisitos: Infusão · Ferro que se cultiva · Industrial Foregoing · Extração de látex"
+			],
+			"tasks": [
+				{
+					"id": "51AD3DB3321455BD",
+					"type": "item",
+					"item": "industrialforegoing:plant_sower",
+					"count": 1
+				},
+				{
+					"id": "571AB095674C7303",
+					"type": "item",
+					"item": "industrialforegoing:plant_gatherer",
+					"count": 1
+				},
+				{
+					"id": "5F99C075C80709C8",
+					"type": "item",
+					"item": "industrialforegoing:range_addon0",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5E4980A54E85C71E",
+					"type": "item",
+					"item": "industrialforegoing:plastic",
+					"count": 8
+				},
+				{
+					"id": "582968BA84FE6C4E",
+					"type": "item",
+					"item": "mekanism:basic_logistical_transporter",
+					"count": 12
+				},
+				{
+					"id": "5B7DE102813CBE59",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 13
+				}
+			]
+		},
+		{
+			"id": "538E4FB3C69A5A5D",
+			"title": "Automação · Do curral ao adubo",
+			"x": 18.900000000000002,
+			"y": 5.4,
+			"icon": "industrialforegoing:sewer",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"51D217316D69161A"
+			],
+			"description": [
+				"Use o Sewer sob os animais, leve o esgoto por tubos ao Sewage Composter e use o adubo no Plant Fertilizer. Teste em plantas comuns para medir alcance e consumo antes de automatizar a fazenda mística.",
+				"",
+				"Pré-requisitos: Automação · O plantio corre sozinho"
+			],
+			"tasks": [
+				{
+					"id": "5DC6A2EBD1F9DD5A",
+					"type": "item",
+					"item": "industrialforegoing:sewer",
+					"count": 1
+				},
+				{
+					"id": "54EE693F78610AAE",
+					"type": "item",
+					"item": "industrialforegoing:sewage_composter",
+					"count": 1
+				},
+				{
+					"id": "5DAE4A50E3032FE0",
+					"type": "item",
+					"item": "industrialforegoing:plant_fertilizer",
+					"count": 1
+				},
+				{
+					"id": "5BBA5EF1C31328D6",
+					"type": "item",
+					"item": "industrialforegoing:fertilizer",
+					"count": 8
+				}
+			],
+			"rewards": [
+				{
+					"id": "58BE6DEC22A6C57A",
+					"type": "item",
+					"item": "industrialforegoing:plastic",
+					"count": 10
+				},
+				{
+					"id": "5D21EED28F42B59E",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 10
+				},
+				{
+					"id": "5DFDA2C76B5FDA47",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 15
+				}
+			]
+		},
+		{
+			"id": "5383465B7159E639",
+			"title": "Automação · Rota da colheita",
+			"x": 21.6,
+			"y": 5.4,
+			"icon": "refinedstorage:importer",
+			"shape": "square",
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"538E4FB3C69A5A5D",
+				"5C629CA853D4AA12"
+			],
+			"description": [
+				"Separe sementes de reposição antes de ligar o baú de saída ao Importer. Teste uma colheita, confirme que as sementes chegam de volta ao canteiro e que só o excedente segue ao Grid.",
+				"",
+				"Pré-requisitos: Automação · Do curral ao adubo · Rede digital · O primeiro terminal"
+			],
+			"tasks": [
+				{
+					"id": "51251BBCC75EA254",
+					"type": "item",
+					"item": "refinedstorage:importer",
+					"count": 1
+				},
+				{
+					"id": "5357001D5AB02053",
+					"type": "item",
+					"item": "mysticalagriculture:iron_essence",
+					"count": 32
+				},
+				{
+					"id": "5AB397E76B4C1B41",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "502CB88E620863FD",
+					"type": "item",
+					"item": "refinedstorage:cable",
+					"count": 24
+				},
+				{
+					"id": "5CADE550A657A877",
+					"type": "item",
+					"item": "refinedstorage:4k_storage_disk",
+					"count": 1
+				},
+				{
+					"id": "5D4ACA92890E27EB",
+					"type": "item",
+					"item": "mysticalagriculture:supremium_essence",
+					"count": 3
+				},
+				{
+					"id": "54C7484F66C3437D",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 17
+				}
+			]
+		},
+		{
+			"id": "5894DA298D479366",
+			"title": "Cultivo · Catálogo do servidor",
+			"x": 13.5,
+			"y": 2.7,
+			"icon": "mysticalagriculture:prosperity_shard",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"542D716C0DA80141"
+			],
+			"description": [
+				"Abra o catálogo do Mystical Agriculture no JEI e compare duas sementes de níveis diferentes. Mystical Customization controla quais cultivos, níveis e componentes o administrador disponibiliza no perfil. Consulte as receitas que aparecem no seu mundo.",
+				"",
+				"Pré-requisitos: Infusão · Ferro que se cultiva"
+			],
+			"tasks": [
+				{
+					"id": "56CDD9896D60E405",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "5628774214939F4C",
+					"type": "item",
+					"item": "mysticalagriculture:prosperity_shard",
+					"count": 8
+				},
+				{
+					"id": "50E2D3513B1A55D4",
+					"type": "item",
+					"item": "mysticalagriculture:fertilized_essence",
+					"count": 4
+				},
+				{
+					"id": "5A019E886DA5AB47",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "5B8747A28CDB1BA4",
+			"title": "Cultivo · Selo da colheita",
+			"x": 27,
+			"y": 0,
+			"icon": "mysticalagriculture:supremium_essence",
+			"shape": "diamond",
+			"size": 1.25,
+			"min_required_dependencies": 1,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5722C89ABE898BFD",
+				"5383465B7159E639"
+			],
+			"description": [
+				"Conclua uma especialização. A via arcana desperta Supremium e a industrial entrega a colheita em rede. As duas usam as essências cultivadas nos primeiros canteiros.",
+				"Conclusão de capítulo. Concede 720 XP da árvore de habilidades uma vez por jogador.",
+				"",
+				"Complete uma destas rotas: Despertar · O bloco de Supremium · Automação · Rota da colheita"
+			],
+			"tasks": [
+				{
+					"id": "5A3D43CE6A208516",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "54B1D761209D8EA8",
+					"type": "item",
+					"item": "mysticalagriculture:supremium_essence",
+					"count": 8
+				},
+				{
+					"id": "54E686DD956B6F2A",
+					"type": "item",
+					"item": "mysticalagriculture:awakened_supremium_ingot",
+					"count": 2
+				},
+				{
+					"id": "52849375421C4C2C",
+					"type": "item",
+					"item": "industrialforegoing:plastic",
+					"count": 12
+				},
+				{
+					"id": "5E6425B10EBB4EB0",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 22
+				},
+				{
+					"id": "5DD4816870C87B8A",
+					"type": "command",
+					"title": "+720 XP de habilidade",
+					"icon": "minecraft:experience_bottle",
+					"command": "advancement grant @s only novo_vigilia:capitulo/agricultura",
+					"elevate_perms": true,
+					"silent": true,
+					"team_reward": false,
+					"auto": "no_toast",
+					"exclude_from_claim_all": false
+				}
+			]
+		},
+		{
+			"id": "51CD8FFC91845FE9",
+			"title": "Cultivo · Os dois lados da fazenda",
+			"x": 29.700000000000003,
+			"y": 0,
+			"icon": "mysticalagradditions:awakened_supremium_paxel",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5B8747A28CDB1BA4",
+				"5722C89ABE898BFD",
+				"5383465B7159E639",
+				"5F113E2D3ADFFBEF",
+				"530BE45FA3105A64",
+				"5B1CE94C10D74054"
+			],
+			"description": [
+				"Complete as duas especializações e registre sua produção de recursos de criaturas e chefes. Confira o estoque e deixe o circuito de replantio pronto para a próxima expedição.",
+				"",
+				"Pré-requisitos: Cultivo · Selo da colheita · Despertar · O bloco de Supremium · Automação · Rota da colheita · Agradditions · Uma estrela no solo · Agradditions · Botânica nas ilhas do End · Soulium · Cultivo de ossos"
+			],
+			"tasks": [
+				{
+					"id": "5C1A266D23703CFD",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "53429D842C0CD95F",
+					"type": "item",
+					"item": "mysticalagradditions:awakened_supremium_paxel",
+					"count": 1
+				},
+				{
+					"id": "59D15FCAF9DE9DAB",
+					"type": "item",
+					"item": "mysticalagradditions:insanium_essence",
+					"count": 10
+				},
+				{
+					"id": "5BE63B1B7320C574",
+					"type": "item",
+					"item": "irons_spellbooks:legendary_ink",
+					"count": 4
+				},
+				{
+					"id": "525C635B05D53E8C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 28
+				}
+			]
+		}
+	]
+}

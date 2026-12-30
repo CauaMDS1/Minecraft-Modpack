@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " /#",
+    "/#/",
+    "N/ "
+  ],
+  "key": {
+    "/": {
+      "item": "minecraft:blaze_rod"
+    },
+    "#": {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    "N": {
+      "item": "born_in_chaos_v1:darkwarblade"
+    }
+  },
+  "result": {
+    "item": "cataclysm:the_incinerator",
+    "count": 1
+  }
+}

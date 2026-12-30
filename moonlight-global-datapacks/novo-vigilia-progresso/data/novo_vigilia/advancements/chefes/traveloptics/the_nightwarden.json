@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "traveloptics:the_nightwarden"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/traveloptics/the_nightwarden"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

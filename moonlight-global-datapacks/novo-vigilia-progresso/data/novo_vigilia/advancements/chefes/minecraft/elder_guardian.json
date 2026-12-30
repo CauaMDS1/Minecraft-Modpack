@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "minecraft:elder_guardian"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/minecraft/elder_guardian"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

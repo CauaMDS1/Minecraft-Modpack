@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "B": {
+      "item": "minecraft:lightning_rod"
+    },
+    "C": {
+      "item": "minecraft:diamond"
+    },
+    "D": {
+      "item": "minecraft:ender_eye"
+    },
+    "E": {
+      "item": "born_in_chaos_v1:spiny_shell"
+    },
+    "F": {
+      "item": "born_in_chaos_v1:sea_terror_stomach"
+    }
+  },
+  "result": {
+    "item": "cataclysm:storm_eye",
+    "count": 1
+  }
+}

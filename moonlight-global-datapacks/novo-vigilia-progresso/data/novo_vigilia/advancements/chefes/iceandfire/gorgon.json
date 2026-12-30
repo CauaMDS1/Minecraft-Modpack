@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "iceandfire:gorgon"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/iceandfire/gorgon"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

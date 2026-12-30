@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "cataclysm:ender_guardian"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/cataclysm/ender_guardian"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

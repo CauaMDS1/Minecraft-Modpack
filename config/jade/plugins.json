@@ -61,6 +61,19 @@
     "arcanum_in_a_jar": true,
     "search_beacon": true
   },
+  "mekanism": {
+    "infuse_type": true,
+    "gas": true,
+    "remove_builtin": true,
+    "pigment": true,
+    "fluid": true,
+    "slurry": true,
+    "energy": true,
+    "tooltip_renderer": true
+  },
+  "mysticalagradditions": {
+    "infused_farmland": true
+  },
   "supplementaries": {
     "hat_stand": true
   },
@@ -75,7 +88,21 @@
   "waystones": {
     "waystone": true
   },
+  "corpse": {
+    "corpse": true
+  },
+  "mysticalagriculture": {
+    "infused_farmland": true,
+    "crop": true,
+    "inferium_crop": true
+  },
   "balm": {
     "jade": true
+  },
+  "storagedrawers": {
+    "display.stacklimit": true,
+    "main": true,
+    "display.content": true,
+    "display.status": true
   }
 }

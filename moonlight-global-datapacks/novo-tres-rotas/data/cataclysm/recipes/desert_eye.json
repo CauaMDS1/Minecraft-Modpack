@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GBH"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:gold_ingot"
+    },
+    "B": {
+      "item": "minecraft:chiseled_sandstone"
+    },
+    "C": {
+      "item": "minecraft:emerald"
+    },
+    "D": {
+      "item": "born_in_chaos_v1:marigolds"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "F": {
+      "item": "minecraft:cactus"
+    },
+    "G": {
+      "item": "born_in_chaos_v1:smoked_flesh"
+    },
+    "H": {
+      "item": "born_in_chaos_v1:fused_bone"
+    }
+  },
+  "result": {
+    "item": "cataclysm:desert_eye",
+    "count": 1
+  }
+}

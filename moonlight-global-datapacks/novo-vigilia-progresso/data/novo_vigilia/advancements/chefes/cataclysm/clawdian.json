@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "cataclysm:clawdian"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/cataclysm/clawdian"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

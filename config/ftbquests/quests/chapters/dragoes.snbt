@@ -1193,6 +1193,1061 @@
 					"count": 18
 				}
 			]
+		},
+		{
+			"id": "571C02D38973E8B1",
+			"title": "Arsenal · A primeira lâmina",
+			"x": 5.3,
+			"y": -8.7,
+			"icon": "dungeons_and_combat:dragon_dagger_bone",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"75021404E2F70E79"
+			],
+			"description": [
+				"Fabrique uma adaga com dois ossos de dragão e um osso de Wither. Use R no JEI para conferir a posição dos ingredientes na bancada.",
+				"Se faltarem ossos de Wither, procure esqueletos Wither na fortaleza do Nether e confira as fontes do item no JEI. Guarde a adaga para a infusão de gelo.",
+				"",
+				"Pré-requisitos: Caçada ao dragão de fogo"
+			],
+			"tasks": [
+				{
+					"id": "575B36D0497DA50B",
+					"type": "item",
+					"item": "dungeons_and_combat:dragon_dagger_bone",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "576BB9FF383044F3",
+					"type": "item",
+					"item": "iceandfire:dragonbone",
+					"count": 3
+				},
+				{
+					"id": "57B012E355DBDF1E",
+					"type": "item",
+					"item": "iceandfire:witherbone",
+					"count": 1
+				},
+				{
+					"id": "578313057238EA92",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "5724A08BAC6D2D03",
+			"title": "Arsenal · Espadão de osso",
+			"x": 8,
+			"y": -6.55,
+			"icon": "dungeons_and_combat:dragon_greatsword_bone",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"571C02D38973E8B1"
+			],
+			"description": [
+				"Modele um espadão com quatro ossos de dragão e um osso de Wither. Planeje o espaço e o tempo entre os golpes antes de entrar num covil.",
+				"Separe esse espadão para a infusão de fogo. A receita consome a arma de osso.",
+				"",
+				"Pré-requisitos: Arsenal · A primeira lâmina"
+			],
+			"tasks": [
+				{
+					"id": "5710A75376D4CA42",
+					"type": "item",
+					"item": "dungeons_and_combat:dragon_greatsword_bone",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57FDD7A596CAE5E8",
+					"type": "item",
+					"item": "iceandfire:dragonbone",
+					"count": 2
+				},
+				{
+					"id": "5712201B391DD848",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "57848A98788FF61F",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "575D06AB818366AF",
+			"title": "Arsenal · Lança de osso",
+			"x": 8,
+			"y": -10.85,
+			"icon": "dungeons_and_combat:dragon_lance_bone",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"571C02D38973E8B1"
+			],
+			"description": [
+				"Use três ossos de dragão e dois ossos de Wither para fabricar a lança. Experimente o alcance em terreno aberto e leve a arma para a rota de raio.",
+				"",
+				"Pré-requisitos: Arsenal · A primeira lâmina"
+			],
+			"tasks": [
+				{
+					"id": "57337C8B3A85B208",
+					"type": "item",
+					"item": "dungeons_and_combat:dragon_lance_bone",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "570F20AFACF19536",
+					"type": "item",
+					"item": "iceandfire:dragon_meal",
+					"count": 4
+				},
+				{
+					"id": "57453CB9A16CAD18",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "57DD1B5651E7EAAC",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "57F3264D84E83CC7",
+			"title": "Arsenal · Sangue de fogo",
+			"x": 11,
+			"y": -6.55,
+			"icon": "dungeons_and_combat:dragon_greatsword_fire",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5724A08BAC6D2D03"
+			],
+			"description": [
+				"Combine o espadão de osso com um frasco de sangue de dragão de fogo na bancada. Recolha o sangue da carcaça com frascos antes de terminar a coleta de ossos e escamas.",
+				"O JEI também mostra as infusões de fogo para adagas e lanças. Reserve parte do sangue para produzir Dragonsteel.",
+				"",
+				"Pré-requisitos: Arsenal · Espadão de osso"
+			],
+			"tasks": [
+				{
+					"id": "57A621232019468A",
+					"type": "item",
+					"item": "dungeons_and_combat:dragon_greatsword_fire",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57F5C06EA7B2E5B0",
+					"type": "item",
+					"item": "iceandfire:fire_dragon_blood",
+					"count": 1
+				},
+				{
+					"id": "57EE85D4F5217CE3",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "572B629E182EAC00",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "57F6429FD1B6A836",
+			"title": "Arsenal · Sangue de gelo",
+			"x": 11,
+			"y": -8.7,
+			"icon": "dungeons_and_combat:dragon_dagger_ice",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"571C02D38973E8B1",
+				"070DA238232B7D83"
+			],
+			"description": [
+				"Depois de concluir a caçada de gelo do Bestiário, use o sangue de dragão de gelo na adaga de osso. A bancada transforma a adaga na versão de gelo.",
+				"Para repetir o processo com lanças ou espadões, procure as outras infusões no JEI.",
+				"",
+				"Pré-requisitos: Arsenal · A primeira lâmina · Bestiário · Gelo que anda"
+			],
+			"tasks": [
+				{
+					"id": "575DD89E8548937D",
+					"type": "item",
+					"item": "dungeons_and_combat:dragon_dagger_ice",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "579FA05A6F696765",
+					"type": "item",
+					"item": "iceandfire:ice_dragon_blood",
+					"count": 1
+				},
+				{
+					"id": "5761A0EA6E1D6166",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "575EB31DEDF6A9BA",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "574A98B7C1E0B9A4",
+			"title": "Arsenal · Sangue de raio",
+			"x": 11,
+			"y": -10.85,
+			"icon": "dungeons_and_combat:dragon_lance_lightning",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"575D06AB818366AF",
+				"46911710D42874BB"
+			],
+			"description": [
+				"Depois de concluir Trovoada de escamas, infunda a lança de osso com um frasco de sangue de dragão de raio.",
+				"O JEI mostra como usar o mesmo sangue em adagas e espadões. Guarde uma parte para a forja de raio.",
+				"",
+				"Pré-requisitos: Arsenal · Lança de osso · Bestiário · Trovoada de escamas"
+			],
+			"tasks": [
+				{
+					"id": "572908D5F275B092",
+					"type": "item",
+					"item": "dungeons_and_combat:dragon_lance_lightning",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57AC0B22053EAB1A",
+					"type": "item",
+					"item": "iceandfire:lightning_dragon_blood",
+					"count": 1
+				},
+				{
+					"id": "57FEA233F183FAC5",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "57571FA3CE30E15B",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "5776BB37E555E1B9",
+			"title": "Dragonsteel · Espada longa de fogo",
+			"x": 15.3,
+			"y": -6.55,
+			"icon": "dungeons_and_combat:dragonsteel_fire_long_sword",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"57F3264D84E83CC7",
+				"36BFBAC9A0F30A35"
+			],
+			"description": [
+				"Produza os lingotes na forja de fogo com ferro, sangue e o sopro do dragão correspondente. A espada longa usa quatro lingotes de Dragonsteel de fogo e um osso de Wither.",
+				"A espada longa é montada do zero na bancada. Você pode guardar o espadão infundido para outras lutas.",
+				"",
+				"Pré-requisitos: Arsenal · Sangue de fogo · O primeiro Dragonsteel"
+			],
+			"tasks": [
+				{
+					"id": "57166FB051F2AF8C",
+					"type": "item",
+					"item": "dungeons_and_combat:dragonsteel_fire_long_sword",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57B25A675E7727A6",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 1
+				},
+				{
+					"id": "57BD5535D400F1C2",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "57764FFD556DA94F",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "57C7BFD5097B8984",
+			"title": "Dragonsteel · Katana de gelo",
+			"x": 15.3,
+			"y": -8.7,
+			"icon": "dungeons_and_combat:dragonsteel_ice_katana",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"57F6429FD1B6A836",
+				"679C9E854366D567"
+			],
+			"description": [
+				"Use dois lingotes da forja de gelo e um osso de Wither para fabricar a katana na bancada. A etapa Três forjas do Bestiário pede que você apresente um lingote de cada elemento antes de avançar.",
+				"A katana é uma forma econômica de testar o Dragonsteel de gelo. Procure no JEI as variantes de outros elementos e estilos de arma.",
+				"",
+				"Pré-requisitos: Arsenal · Sangue de gelo · Bestiário · Três forjas"
+			],
+			"tasks": [
+				{
+					"id": "575A9A6FA8B01AA4",
+					"type": "item",
+					"item": "dungeons_and_combat:dragonsteel_ice_katana",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57F3727975A9B504",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_ice_ingot",
+					"count": 1
+				},
+				{
+					"id": "57C09C77BCF48E8E",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "57901BCDE086CE10",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "572D0FB9CEB4737D",
+			"title": "Dragonsteel · Espadão de raio",
+			"x": 15.3,
+			"y": -10.85,
+			"icon": "dungeons_and_combat:dragonsteel_lightning_greatsword",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"574A98B7C1E0B9A4",
+				"679C9E854366D567"
+			],
+			"description": [
+				"Fabrique o espadão na bancada com seis lingotes de Dragonsteel de raio e um osso de Wither. Você vai precisar abastecer a forja de raio algumas vezes.",
+				"Use R no JEI sobre o espadão para conferir o molde. Compare a arma com o espadão de osso que você usou no início do arsenal.",
+				"",
+				"Pré-requisitos: Arsenal · Sangue de raio · Bestiário · Três forjas"
+			],
+			"tasks": [
+				{
+					"id": "576BE379001619DB",
+					"type": "item",
+					"item": "dungeons_and_combat:dragonsteel_lightning_greatsword",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57FACF6BD76FB933",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_lightning_ingot",
+					"count": 1
+				},
+				{
+					"id": "5780289F7C88552C",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "573E4E3D6F7715F8",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "5717FEB79ADDB3DC",
+			"title": "Mestre do arsenal dracônico",
+			"x": 19.25,
+			"y": -8.7,
+			"icon": "dungeons_and_combat:dragonsteel_fire_long_sword",
+			"shape": "diamond",
+			"size": 1.25,
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5776BB37E555E1B9",
+				"57C7BFD5097B8984",
+				"572D0FB9CEB4737D"
+			],
+			"description": [
+				"Apresente a espada longa de fogo, a katana de gelo e o espadão de raio. Cada arma documenta um elemento, um formato e a passagem do osso para a forja.",
+				"Com os lingotes da recompensa, experimente uma segunda arma, um escudo ou outra peça de Dragonsteel pelo JEI.",
+				"",
+				"Pré-requisitos: Dragonsteel · Espada longa de fogo · Dragonsteel · Katana de gelo · Dragonsteel · Espadão de raio"
+			],
+			"tasks": [
+				{
+					"id": "57E980E0761AFCE7",
+					"type": "item",
+					"item": "dungeons_and_combat:dragonsteel_fire_long_sword",
+					"consume_items": false
+				},
+				{
+					"id": "5736BBE198C3ED7F",
+					"type": "item",
+					"item": "dungeons_and_combat:dragonsteel_ice_katana",
+					"consume_items": false
+				},
+				{
+					"id": "576BCD74590AF901",
+					"type": "item",
+					"item": "dungeons_and_combat:dragonsteel_lightning_greatsword",
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "57F7007745D1AA0F",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_fire_ingot",
+					"count": 2
+				},
+				{
+					"id": "571AF68769AAAE0A",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_ice_ingot",
+					"count": 2
+				},
+				{
+					"id": "572038BC55FF2708",
+					"type": "item",
+					"item": "iceandfire:dragonsteel_lightning_ingot",
+					"count": 2
+				},
+				{
+					"id": "5727C083D492EE19",
+					"type": "item",
+					"item": "iceandfire:dragon_meal",
+					"count": 8
+				},
+				{
+					"id": "578E180BFD9BEEFF",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12
+				}
+			]
+		},
+		{
+			"id": "58BD0D29C00B2D4E",
+			"title": "Nightfall · O mapa da noite",
+			"x": 10.6,
+			"y": 5.6,
+			"icon": "nightfall:vampire_map",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"36BFBAC9A0F30A35"
+			],
+			"description": [
+				"Explore novas regiões do mundo normal. Procure Ruínas Vampíricas ou uma Mansão Vampírica na Bússola do Explorador. Os baús dessas estruturas podem conter o mapa.",
+				"Use o mapa vampírico para procurar o Castelo do Lorde. Guarde o mapa e leve suprimentos para a viagem.",
+				"",
+				"Pré-requisitos: O primeiro Dragonsteel"
+			],
+			"tasks": [
+				{
+					"id": "58EDA64A060FC025",
+					"type": "item",
+					"item": "nightfall:vampire_map",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "58D9597CD82766C0",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "58ED2B7B57DFC829",
+					"type": "item",
+					"item": "nightfall:lunarium_ingot",
+					"count": 1
+				},
+				{
+					"id": "58D2F5B989B191EB",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 4
+				}
+			]
+		},
+		{
+			"id": "58D70F519371D591",
+			"title": "Nightfall · Lâmina de Lunarium",
+			"x": 13.65,
+			"y": 7.75,
+			"icon": "nightfall:lunarium_dagger",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58BD0D29C00B2D4E"
+			],
+			"description": [
+				"Extraia Lunarium do minério ou procure o metal nos baús vampíricos. Funda o Lunarium bruto e combine um lingote com um graveto para fazer uma adaga.",
+				"",
+				"Pré-requisitos: Nightfall · O mapa da noite"
+			],
+			"tasks": [
+				{
+					"id": "58D931027AFB2C0D",
+					"type": "item",
+					"item": "nightfall:lunarium_dagger",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "5860A3FD8108F5B3",
+					"type": "item",
+					"item": "nightfall:lunarium_ingot",
+					"count": 2
+				},
+				{
+					"id": "5854E526B9758102",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "58A5B70232EA4D3C",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 4
+				}
+			]
+		},
+		{
+			"id": "58E6AEFE9FBD1DB6",
+			"title": "Nightfall · Caçada de asas rubras",
+			"x": 16.7,
+			"y": 7.75,
+			"icon": "nightfall:vampire_dragon_scales",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58D70F519371D591"
+			],
+			"description": [
+				"Procure um Dragão Vampiro no mundo normal. Lute longe da base e tenha uma alternativa de combate à distância.",
+				"Recolha escamas e sangue. Os baús da Mansão Vampírica também podem complementar a reserva de escamas.",
+				"",
+				"Pré-requisitos: Nightfall · Lâmina de Lunarium"
+			],
+			"tasks": [
+				{
+					"id": "58DD14216CD7602B",
+					"type": "kill",
+					"entity": "nightfall:vampire_dragon",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "58AEEAC1F461142A",
+					"type": "item",
+					"item": "nightfall:vampire_dragon_scales",
+					"count": 4
+				},
+				{
+					"id": "581C53E5796DB7FF",
+					"type": "item",
+					"item": "nightfall:vampire_dragon_blood",
+					"count": 1
+				},
+				{
+					"id": "58F1180DD6C8EF14",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "583AB05043DD75F7",
+			"title": "Nightfall · Forja vampírica",
+			"x": 20,
+			"y": 7.75,
+			"icon": "nightfall:vampiric_dagger",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58E6AEFE9FBD1DB6"
+			],
+			"description": [
+				"Faça um bloco com nove lingotes de Lunarium e outro com nove escamas de Dragão Vampiro. Ponha o bloco de metal sobre o de escamas na bancada para fabricar a adaga vampírica.",
+				"",
+				"Pré-requisitos: Nightfall · Caçada de asas rubras"
+			],
+			"tasks": [
+				{
+					"id": "585619E84C6377E3",
+					"type": "item",
+					"item": "nightfall:vampiric_dagger",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "585C3E8903BBBE3D",
+					"type": "item",
+					"item": "nightfall:lunarium_ingot",
+					"count": 3
+				},
+				{
+					"id": "58EBCA5AC3A14ECB",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "586828CEC8506CB4",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 7
+				}
+			]
+		},
+		{
+			"id": "58E306282121E4CB",
+			"title": "Nightfall · Senhor da noite",
+			"x": 17,
+			"y": 4.75,
+			"icon": "nightfall:heart_of_the_night",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58BD0D29C00B2D4E",
+				"58D70F519371D591"
+			],
+			"description": [
+				"Siga o mapa até o Castelo do Lorde e enfrente Sanguinarch. Prepare cura, mobilidade e espaço para reagir às investidas.",
+				"Recolha o Coração da Noite. Guarde-o se quiser despertar um Blood Wyrm a partir de um ovo.",
+				"",
+				"Pré-requisitos: Nightfall · O mapa da noite · Nightfall · Lâmina de Lunarium"
+			],
+			"tasks": [
+				{
+					"id": "589C2CD5A97482C5",
+					"type": "kill",
+					"entity": "nightfall:sanguinarch",
+					"value": 1L
+				}
+			],
+			"rewards": [
+				{
+					"id": "58C63DD65888A22F",
+					"type": "item",
+					"item": "nightfall:lunarium_block",
+					"count": 1
+				},
+				{
+					"id": "587D2B7F558450A1",
+					"type": "item",
+					"item": "nightfall:vampire_dragon_scales",
+					"count": 4
+				},
+				{
+					"id": "58A66400DEFE2969",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "58C94307BFE97E24",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 11
+				}
+			]
+		},
+		{
+			"id": "58767C849036B4F4",
+			"title": "Nightfall · Tesouros da noite",
+			"x": 23.1,
+			"y": 6.25,
+			"icon": "nightfall:heart_of_the_night",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"583AB05043DD75F7",
+				"58E306282121E4CB"
+			],
+			"description": [
+				"Apresente sua adaga vampírica e o Coração da Noite. Se encontrar um Ovo de Blood Wyrm, use o coração para despertar a criatura aliada.",
+				"",
+				"Pré-requisitos: Nightfall · Forja vampírica · Nightfall · Senhor da noite"
+			],
+			"tasks": [
+				{
+					"id": "5893341DF7B722C7",
+					"type": "item",
+					"item": "nightfall:vampiric_dagger",
+					"count": 1,
+					"consume_items": false
+				},
+				{
+					"id": "580CB99FDEBFBC52",
+					"type": "item",
+					"item": "nightfall:heart_of_the_night",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "5881F901E256DF38",
+					"type": "item",
+					"item": "nightfall:block_of_vampire_dragon_scales",
+					"count": 1
+				},
+				{
+					"id": "58A499998F469F61",
+					"type": "item",
+					"item": "nightfall:lunarium_block",
+					"count": 1
+				},
+				{
+					"id": "5873146A324FB4EC",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
 		}
 	]
 }

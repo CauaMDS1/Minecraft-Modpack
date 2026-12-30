@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "cataclysm:ignited_revenant"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/cataclysm/ignited_revenant"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

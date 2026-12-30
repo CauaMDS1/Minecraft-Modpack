@@ -1154,6 +1154,573 @@
 					"exclude_from_claim_all": false
 				}
 			]
+		},
+		{
+			"id": "58F50422A624680B",
+			"title": "Caos · Metal das criaturas",
+			"x": 5.3,
+			"y": -8.55,
+			"icon": "born_in_chaos_v1:dark_metal_ingot",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"0DCD6A66306946AD"
+			],
+			"description": [
+				"Procure no JEI as fontes dos materiais de Dark Metal de Born in Chaos. Separe lingotes para a armadura e para o Olho Monstruoso.",
+				"O Olho Monstruoso desta campanha usa Dark Metal, pó de fogo de Born in Chaos, olho do End e baldes de lava. Ele aponta para a forja da Monstruosidade.",
+				"",
+				"Pré-requisitos: Uma passagem para o Nether"
+			],
+			"tasks": [
+				{
+					"id": "585A46CF851F6E4A",
+					"type": "item",
+					"item": "born_in_chaos_v1:dark_metal_ingot",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "58072F02F2B304DB",
+					"type": "item",
+					"item": "born_in_chaos_v1:dark_metal_ingot",
+					"count": 2
+				},
+				{
+					"id": "5801DF1A077896D0",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 2
+				},
+				{
+					"id": "585E005FB35A5F44",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 4
+				}
+			]
+		},
+		{
+			"id": "58C39675BCC745E9",
+			"title": "Caos · A couraça de Dark Metal",
+			"x": 8.5,
+			"y": -8.55,
+			"icon": "born_in_chaos_v1:dark_metal_armor_chestplate",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58F50422A624680B"
+			],
+			"description": [
+				"Na mesa de ferraria, combine o molde de Dark Metal, o peitoral de netherita e uma placa de Dark Metal. Guarde o peitoral para a transformação em Cursium.",
+				"Para o capacete, a receita do Caos usa o Elmo Monstruoso. O chifre da Monstruosidade é necessário para fazer esse elmo.",
+				"",
+				"Pré-requisitos: Caos · Metal das criaturas"
+			],
+			"tasks": [
+				{
+					"id": "585A2E3E639E635F",
+					"type": "item",
+					"item": "born_in_chaos_v1:dark_metal_armor_chestplate",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "58D0A637B9E988B7",
+					"type": "item",
+					"item": "born_in_chaos_v1:dark_metal_ingot",
+					"count": 3
+				},
+				{
+					"id": "581EEBB8381247CA",
+					"type": "item",
+					"item": "cataclysm:black_steel_ingot",
+					"count": 2
+				},
+				{
+					"id": "58448BD77AF59B39",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 6
+				}
+			]
+		},
+		{
+			"id": "5858C1C575DE8F2A",
+			"title": "Caos · O olho da prisão",
+			"x": 8.5,
+			"y": -11.35,
+			"icon": "cataclysm:cursed_eye",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58F50422A624680B"
+			],
+			"description": [
+				"Fabrique o Olho Amaldiçoado com ouro, garra de pesadelo, espíritos etéreos, olho do End e carne de monstro. Use-o para encontrar a prisão de Maledictus.",
+				"",
+				"Pré-requisitos: Caos · Metal das criaturas"
+			],
+			"tasks": [
+				{
+					"id": "58A0E2489CF5705A",
+					"type": "item",
+					"item": "cataclysm:cursed_eye",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "584CFB2E7B37FB2D",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "5823A909FF6BD38F",
+					"type": "item",
+					"item": "minecraft:gold_ingot",
+					"count": 4
+				},
+				{
+					"id": "5871153C70216A71",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "58CCE087A90CD54B",
+			"title": "Caos · Quebre a maldição",
+			"x": 11.7,
+			"y": -11.35,
+			"icon": "cataclysm:cursium_ingot",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"5858C1C575DE8F2A"
+			],
+			"description": [
+				"Vença Maledictus e recolha Cursium. A conquista do Cataclysm of Chaos registra a vitória. Reserve um lingote para transformar o peitoral.",
+				"",
+				"Pré-requisitos: Caos · O olho da prisão"
+			],
+			"tasks": [
+				{
+					"id": "58DDF25A0BD670E6",
+					"type": "advancement",
+					"advancement": "cataclysm_of_chaos:lay_the_curse_to_rest"
+				}
+			],
+			"rewards": [
+				{
+					"id": "581D69FFABD921E2",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 1
+				},
+				{
+					"id": "587DDC6F5C668B43",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "586CAC7368A89538",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 9
+				}
+			]
+		},
+		{
+			"id": "58B97627E2F15A56",
+			"title": "Caos · A couraça de Cursium",
+			"x": 14.9,
+			"y": -8.55,
+			"icon": "cataclysm:cursium_chestplate",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58C39675BCC745E9",
+				"58CCE087A90CD54B"
+			],
+			"description": [
+				"Faça o molde de Cursium com ouro, aço negro e o molde de Dark Metal. Na ferraria, combine o novo molde, o peitoral de Dark Metal e um lingote de Cursium.",
+				"",
+				"Pré-requisitos: Caos · A couraça de Dark Metal · Caos · Quebre a maldição"
+			],
+			"tasks": [
+				{
+					"id": "588A727A425BBCE6",
+					"type": "item",
+					"item": "cataclysm:cursium_chestplate",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "582AEB45C2AA1D7C",
+					"type": "item",
+					"item": "cataclysm:black_steel_ingot",
+					"count": 4
+				},
+				{
+					"id": "5827028197F25DF6",
+					"type": "item",
+					"item": "cataclysm:cursium_ingot",
+					"count": 1
+				},
+				{
+					"id": "58D6B6BBCF58031E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
+		},
+		{
+			"id": "58C87E3B29B5F7D5",
+			"title": "Caos · O olho das cinzas",
+			"x": 8.5,
+			"y": -5.8,
+			"icon": "cataclysm:flame_eye",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58F50422A624680B"
+			],
+			"description": [
+				"Faça o Olho de Chamas com pó de blaze, Sementes do Caos, brasas infernais fumegantes, olho do End e areia das almas. Use-o para localizar a arena de Ignis e prepare a oferenda da guarda local.",
+				"",
+				"Pré-requisitos: Caos · Metal das criaturas"
+			],
+			"tasks": [
+				{
+					"id": "58B5682826A1CC01",
+					"type": "item",
+					"item": "cataclysm:flame_eye",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "58F82EF6419890F7",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "5846455C509EA081",
+					"type": "item",
+					"item": "minecraft:blaze_rod",
+					"count": 3
+				},
+				{
+					"id": "58B7C5FC7F33A3C4",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "58E5ADEA49FECAB5",
+			"title": "Caos · Apague a chama",
+			"x": 11.7,
+			"y": -5.8,
+			"icon": "cataclysm:ignitium_ingot",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58C87E3B29B5F7D5"
+			],
+			"description": [
+				"Derrote Ignis e recolha Ignitium. A conquista do Cataclysm of Chaos registra a vitória. Guarde pelo menos um lingote para a ferraria e dois se quiser a Incineradora.",
+				"",
+				"Pré-requisitos: Caos · O olho das cinzas"
+			],
+			"tasks": [
+				{
+					"id": "58D7C0570D18E19C",
+					"type": "advancement",
+					"advancement": "cataclysm_of_chaos:extinguished"
+				}
+			],
+			"rewards": [
+				{
+					"id": "583AC8D8E70E7D0B",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 1
+				},
+				{
+					"id": "581C1B2B3DAF6647",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "58647CAB11F8C1FE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
+		},
+		{
+			"id": "58704BE37FD39EB0",
+			"title": "Caos · A couraça de Ignitium",
+			"x": 18.1,
+			"y": -8.55,
+			"icon": "cataclysm:ignitium_chestplate",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58B97627E2F15A56",
+				"58E5ADEA49FECAB5"
+			],
+			"description": [
+				"Faça o molde de Ignitium com tijolos do Nether, pó de blaze e o molde de Dark Metal. Use-o com o peitoral de Cursium e um lingote de Ignitium na mesa de ferraria.",
+				"",
+				"Pré-requisitos: Caos · A couraça de Cursium · Caos · Apague a chama"
+			],
+			"tasks": [
+				{
+					"id": "581D0FAE08D69F0F",
+					"type": "item",
+					"item": "cataclysm:ignitium_chestplate",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "581B167689F65457",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 1
+				},
+				{
+					"id": "58BC76AAE56BBB04",
+					"type": "item",
+					"item": "cataclysm:ignitium_upgrade_smithing_template",
+					"count": 1
+				},
+				{
+					"id": "58D8DD7E2DD71036",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 10
+				}
+			]
+		},
+		{
+			"id": "58B146DCE2FA47E9",
+			"title": "Caos · A Incineradora",
+			"x": 21.3,
+			"y": -8.55,
+			"icon": "cataclysm:the_incinerator",
+			"shape": "diamond",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"58704BE37FD39EB0"
+			],
+			"description": [
+				"Leve a Dark Warblade de Born in Chaos, dois lingotes de Ignitium e quatro varas de blaze à bancada. Teste a habilidade da Incineradora com espaço para mirar.",
+				"",
+				"Pré-requisitos: Caos · A couraça de Ignitium"
+			],
+			"tasks": [
+				{
+					"id": "5847D48559F18D8C",
+					"type": "item",
+					"item": "cataclysm:the_incinerator",
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "5857E7EA76B3D0CE",
+					"type": "item",
+					"item": "cataclysm:ignitium_ingot",
+					"count": 2
+				},
+				{
+					"id": "58B8720E37140D1A",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "58CA670B8AF70DDC",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 12
+				}
+			]
 		}
 	]
 }

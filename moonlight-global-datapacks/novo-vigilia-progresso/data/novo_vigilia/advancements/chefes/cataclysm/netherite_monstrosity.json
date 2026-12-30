@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "cataclysm:netherite_monstrosity"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/cataclysm/netherite_monstrosity"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

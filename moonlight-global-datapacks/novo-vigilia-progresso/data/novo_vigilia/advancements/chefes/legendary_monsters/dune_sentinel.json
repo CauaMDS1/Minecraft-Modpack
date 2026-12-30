@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "legendary_monsters:dune_sentinel"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/legendary_monsters/dune_sentinel"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

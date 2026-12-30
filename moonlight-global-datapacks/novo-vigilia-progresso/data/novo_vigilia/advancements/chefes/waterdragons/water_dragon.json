@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "waterdragons:water_dragon"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/waterdragons/water_dragon"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

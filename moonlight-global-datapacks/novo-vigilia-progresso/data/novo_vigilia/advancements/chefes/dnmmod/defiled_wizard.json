@@ -1,15 +1,1 @@
-{
-  "criteria": {
-    "vitoria": {
-      "trigger": "minecraft:player_killed_entity",
-      "conditions": {
-        "entity": {
-          "type": "dnmmod:defiled_wizard"
-        }
-      }
-    }
-  },
-  "rewards": {
-    "function": "novo_vigilia:xp/chefes/dnmmod/defiled_wizard"
-  }
-}
+{"criteria":{"vitoria":{"trigger":"minecraft:impossible"}}}

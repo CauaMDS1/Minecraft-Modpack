@@ -1194,6 +1194,208 @@
 					"exclude_from_claim_all": false
 				}
 			]
+		},
+		{
+			"id": "57CBC04518023AB1",
+			"title": "Cartografia · Um baú para cada aventureiro",
+			"x": 0,
+			"y": 8.175,
+			"icon": "minecraft:torch",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43"
+			],
+			"description": [
+				"Encontre e abra um baú de Lootr em uma estrutura. Em equipe, cada jogador pode abrir a mesma caixa para ver seu próprio saque. Deixe a caixa no local para os próximos exploradores.",
+				"",
+				"Pré-requisitos: Primeira expedição"
+			],
+			"tasks": [
+				{
+					"id": "516752FECE7CC964",
+					"type": "advancement",
+					"advancement": "lootr:1chest"
+				}
+			],
+			"rewards": [
+				{
+					"id": "54A4E53E96228E6B",
+					"type": "item",
+					"item": "minecraft:torch",
+					"count": 24
+				},
+				{
+					"id": "54B468DB80F8F4FB",
+					"type": "item",
+					"item": "irons_spellbooks:uncommon_ink",
+					"count": 3
+				},
+				{
+					"id": "573700A8730366AD",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "5B8C3622E181D0A4",
+			"title": "Cartografia · Plano de recuperação",
+			"x": 2.7,
+			"y": 8.175,
+			"icon": "minecraft:compass",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"67481D66A062FF43",
+				"1585A785534FBB49"
+			],
+			"description": [
+				"Consulte nos Controles a tecla do histórico de mortes do Corpse. Marque a entrada da masmorra e prepare um kit de retorno. Se cair, volte ao cadáver para recuperar o inventário.",
+				"",
+				"Pré-requisitos: Primeira expedição · Marque o caminho de volta"
+			],
+			"tasks": [
+				{
+					"id": "58A04BFBDE8FC7E0",
+					"type": "item",
+					"item": "minecraft:compass",
+					"count": 1
+				},
+				{
+					"id": "51E00C9ACEE8A604",
+					"type": "item",
+					"item": "minecraft:torch",
+					"count": 16
+				},
+				{
+					"id": "59CD52639B76C8CB",
+					"type": "checkmark"
+				}
+			],
+			"rewards": [
+				{
+					"id": "5396F2E72316770B",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 3
+				},
+				{
+					"id": "55C80390C8DCD18B",
+					"type": "item",
+					"item": "minecraft:cooked_beef",
+					"count": 12
+				},
+				{
+					"id": "554D14DEA1473B51",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 5
+				}
+			]
+		},
+		{
+			"id": "5DBE48AB3558E965",
+			"title": "Ocorrência · O computador da vigília",
+			"x": 5.4,
+			"y": 8.175,
+			"icon": "smile:computer",
+			"shape": "square",
+			"optional": true,
+			"hide_until_deps_visible": false,
+			"hide_until_deps_complete": false,
+			"hide_details_until_startable": false,
+			"hide_text_until_complete": false,
+			"progression_mode": "linear",
+			"dependencies": [
+				"57CBC04518023AB1",
+				"0A96B98309700098"
+			],
+			"description": [
+				"Investigue o addon The Smile. O avanço do mod aparece ao obter vidro e libera a receita do computador. Consulte o bloco no JEI e prepare iluminação e uma rota de retorno para as expedições noturnas.",
+				"",
+				"Pré-requisitos: Cartografia · Um baú para cada aventureiro · Patrulha de três sinais"
+			],
+			"tasks": [
+				{
+					"id": "534F18C54EFB1AD8",
+					"type": "advancement",
+					"advancement": "smile:p_rotection_servicee"
+				},
+				{
+					"id": "5C9FC8B9B1761922",
+					"type": "item",
+					"item": "smile:computer",
+					"count": 1
+				}
+			],
+			"rewards": [
+				{
+					"id": "5F9C14B28DEEEA53",
+					"type": "item",
+					"item": "irons_spellbooks:greater_healing_potion",
+					"count": 4
+				},
+				{
+					"id": "51CA94B4585BB5FD",
+					"type": "item",
+					"item": "waystones:waystone",
+					"count": 1
+				},
+				{
+					"id": "5798EA7603ACEAB7",
+					"type": "item",
+					"item": {
+						"id": "minecraft:gold_nugget",
+						"Count": 1,
+						"tag": {
+							"NovoVigilia": 1,
+							"display": {
+								"Name": "{\"text\":\"Marca da Vigília\",\"color\":\"gold\",\"italic\":false}",
+								"Lore": [
+									"{\"text\":\"Emitida pelo livro de missões. Use no Mercado da Vigília.\",\"color\":\"gray\",\"italic\":false}"
+								]
+							}
+						}
+					},
+					"count": 8
+				}
+			]
 		}
 	]
 }
